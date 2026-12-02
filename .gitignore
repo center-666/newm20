@@ -25,7 +25,7 @@
 **/videos/
 
 # Compressed project snapshots may bundle checkpoints
-*.zip
+**/sim2sim_checkpoint*.zip
 *.tar
 *.tar.gz
 *.tgz
