@@ -1,0 +1,16 @@
+{
+  "last_iterations": [
+    "11803/13400",
+    "11804/13400",
+    "11805/13400"
+  ],
+  "latest_checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_B1_route_gate_B2_swing_2000_resume11400_20261120_202250/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-20_12-25-33_stair_B1_route_gate_B2_swing_2000_resume11400_20261120_202250/model_11800.pt",
+  "latest_saved_iteration": 11800,
+  "checkpoint_sha256": "2a3918fc7f5850ee1bfb60afca1bfcfe30f71df81830f9dd1953570d39f37c2b",
+  "containers": [
+    "zxmulu-m20-python-20261120-122457-408090"
+  ],
+  "traceback": false,
+  "tail": "/v11_descent_rear_follow_gap_steps: 2.4979\n Curriculum/v11_descent_rear_roll_error: 0.0290\nCurriculum/v11_descent_three_plus_contact_rate: 0.6202\n          Curriculum/v11_turn_yaw_error: 0.2331\n           Curriculum/v11_turn_xy_speed: 0.1615\n       Curriculum/v11_turn_action_delta: 0.5876\n     Metrics/base_velocity/error_vel_xy: 0.3179\n    Metrics/base_velocity/error_vel_yaw: 0.2911\n           Metrics/base_velocity/base_z: 0.6933\n         Metrics/base_velocity/knee_pos: 0.6694\n           Episode_Termination/time_out: 0.7222\n    Episode_Termination/illegal_contact: 0.0026\n  Episode_Termination/bad_orientation_2: 0.0331\nEpisode_Termination/front_riser_collision: 0.1031\nEpisode_Termination/high_platform_bounds: 0.1394\n Transition/descent/edge_armed_fraction: 0.6815\nHighPlatform/gate/non_platform_env_count: 7046.0000\nHighPlatform/gate/non_platform_mean_level: 4.4050\n  HighPlatform/gate/required_mean_level: 4.0000\n             HighPlatform/gate/unlocked: 1.0000\n--------------------------------------------------------------------------------\n                         Iteration time: 5.08s\n                           Time elapsed: 00:36:12\n                                    ETA: 02:22:09\n\n",
+  "checked_beijing": "2026-11-20T21:03:51.480353+08:00"
+}

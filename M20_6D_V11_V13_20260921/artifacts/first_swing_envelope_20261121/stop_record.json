@@ -1,0 +1,25 @@
+{
+  "stopped": [
+    "/zxmulu-m20-python-20261121-044331-424833"
+  ],
+  "job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_B1_descent_feedback_resume21800_20261121_124111",
+  "last_iteration": "24954/30000",
+  "checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_B1_descent_feedback_resume21800_20261121_124111/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-21_04-43-56_stair_B1_descent_feedback_resume21800_20261121_124111/model_24800.pt",
+  "sha256": "b1b7a336a014fe5b676866acd7ad7270529a9cc8ee5ebf3da63d0bf71b3549d0",
+  "candidates_11800": [
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/m20_v11_6d_20260921/training/logs/rsl_rl/M20-V11-Continuous-Landing/2026-11-15_04-25-20_v11_6d_env8192_fresh_30000/model_11800.pt",
+      "sha256": "6ccedc852e36d073d25a26897fee6008430cf6991a2700493dfe7412b514ef23"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_descent_support_expanded_resume11800_20261120_20261120_211458/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-20_13-17-37_stair_descent_support_expanded_resume11800_20261120_20261120_211458/model_11800.pt",
+      "sha256": "ff5e45e35506601134c1ca0bfe68879ee13ac33d9f7f05ceb77761a2103a4118"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_support_repaired_resume11400_20261120_133233/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-20_05-37-36_stair_support_repaired_resume11400_20261120_133233/model_11800.pt",
+      "sha256": "47ff99ea6695025710e24b62d66f22b075817d903fc81b0c0a89d56b0d9d4550"
+    }
+  ],
+  "deleted": false,
+  "checked": "2026-11-21T17:22:44.764097+08:00"
+}

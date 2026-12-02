@@ -1,0 +1,14 @@
+{
+  "stopped": true,
+  "last_iteration": "48381/50000",
+  "checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/b1_entry_50_40_30_resume33200_20261122_105119/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-22_02-58-44_b1_entry_50_40_30_resume33200_20261122_105119/model_48200.pt",
+  "iteration": 48200,
+  "sha256": "7ebc0ad773f7e275c61233dc52b2f5a476de50c608b30906799c13b48d8e1599",
+  "config_hashes": {
+    "env.yaml": "f1fe2dedafa855f5d99d45ab5a53ff420b2aec0646c80d26b18e93887c34d361",
+    "agent.yaml": "3e5b82ccf5919e3ba8889dc2c774edbc0813877e528be4ca49dbb64110c1d18b"
+  },
+  "bundle": "C:\\Users\\zhongxin\\shixidoc\\DeepRobotics_M20\\M20_V11_HighPlatform_50_80cm_rough5cm_resume\\sim2sim_artifacts\\model_b1_course_48200_20261123",
+  "run": "b1_entry_50_40_30_resume33200_20261122_105119",
+  "checked": "2026-11-23T10:30:37.823297+08:00"
+}

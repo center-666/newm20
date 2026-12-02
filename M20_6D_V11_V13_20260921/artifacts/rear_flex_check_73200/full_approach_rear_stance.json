@@ -1,0 +1,615 @@
+{
+  "seed": 42,
+  "start": "episode start",
+  "samples": "per rear wheel loaded >5 N on approach floor until first confirmed raised tread",
+  "cases": [
+    {
+      "iteration": 72600,
+      "depth": 0.3,
+      "height": 0.18,
+      "speed": 0.6,
+      "B1": 41,
+      "B2": 55,
+      "rear_arrival": [
+        119,
+        112
+      ],
+      "stats": {
+        "all": {
+          "n": 185,
+          "ok": 105,
+          "reach95": 34.1,
+          "knee95": 164.2
+        },
+        "approach": {
+          "n": 71,
+          "ok": 39,
+          "reach95": 31.1,
+          "knee95": 168.1
+        },
+        "B1_B2": {
+          "n": 23,
+          "ok": 10,
+          "reach95": 36.9,
+          "knee95": 166.8
+        },
+        "after_B2": {
+          "n": 91,
+          "ok": 56,
+          "reach95": 31.7,
+          "knee95": 159.6
+        }
+      }
+    },
+    {
+      "iteration": 72600,
+      "depth": 0.3,
+      "height": 0.18,
+      "speed": 0.9,
+      "B1": 31,
+      "B2": 46,
+      "rear_arrival": [
+        89,
+        83
+      ],
+      "stats": {
+        "all": {
+          "n": 127,
+          "ok": 69,
+          "reach95": 35.1,
+          "knee95": 165.2
+        },
+        "approach": {
+          "n": 49,
+          "ok": 21,
+          "reach95": 32.5,
+          "knee95": 169.3
+        },
+        "B1_B2": {
+          "n": 24,
+          "ok": 11,
+          "reach95": 37.0,
+          "knee95": 161.5
+        },
+        "after_B2": {
+          "n": 54,
+          "ok": 37,
+          "reach95": 31.7,
+          "knee95": 161.7
+        }
+      }
+    },
+    {
+      "iteration": 72600,
+      "depth": 0.3,
+      "height": 0.2,
+      "speed": 0.6,
+      "B1": 39,
+      "B2": 54,
+      "rear_arrival": [
+        116,
+        110
+      ],
+      "stats": {
+        "all": {
+          "n": 175,
+          "ok": 99,
+          "reach95": 34.3,
+          "knee95": 164.8
+        },
+        "approach": {
+          "n": 67,
+          "ok": 36,
+          "reach95": 31.0,
+          "knee95": 168.3
+        },
+        "B1_B2": {
+          "n": 22,
+          "ok": 10,
+          "reach95": 37.2,
+          "knee95": 157.4
+        },
+        "after_B2": {
+          "n": 86,
+          "ok": 53,
+          "reach95": 31.5,
+          "knee95": 162.8
+        }
+      }
+    },
+    {
+      "iteration": 72600,
+      "depth": 0.3,
+      "height": 0.2,
+      "speed": 0.9,
+      "B1": 31,
+      "B2": 45,
+      "rear_arrival": [
+        89,
+        83
+      ],
+      "stats": {
+        "all": {
+          "n": 123,
+          "ok": 65,
+          "reach95": 35.7,
+          "knee95": 166.7
+        },
+        "approach": {
+          "n": 48,
+          "ok": 20,
+          "reach95": 32.3,
+          "knee95": 169.9
+        },
+        "B1_B2": {
+          "n": 24,
+          "ok": 10,
+          "reach95": 37.2,
+          "knee95": 169.4
+        },
+        "after_B2": {
+          "n": 51,
+          "ok": 35,
+          "reach95": 32.3,
+          "knee95": 162.6
+        }
+      }
+    },
+    {
+      "iteration": 72600,
+      "depth": 0.4,
+      "height": 0.18,
+      "speed": 0.6,
+      "B1": 40,
+      "B2": 57,
+      "rear_arrival": [
+        118,
+        110
+      ],
+      "stats": {
+        "all": {
+          "n": 172,
+          "ok": 90,
+          "reach95": 36.4,
+          "knee95": 166.2
+        },
+        "approach": {
+          "n": 67,
+          "ok": 37,
+          "reach95": 31.6,
+          "knee95": 168.1
+        },
+        "B1_B2": {
+          "n": 27,
+          "ok": 10,
+          "reach95": 38.8,
+          "knee95": 169.7
+        },
+        "after_B2": {
+          "n": 78,
+          "ok": 43,
+          "reach95": 34.0,
+          "knee95": 155.4
+        }
+      }
+    },
+    {
+      "iteration": 72600,
+      "depth": 0.4,
+      "height": 0.18,
+      "speed": 0.9,
+      "B1": 32,
+      "B2": 47,
+      "rear_arrival": [
+        88,
+        81
+      ],
+      "stats": {
+        "all": {
+          "n": 112,
+          "ok": 58,
+          "reach95": 36.5,
+          "knee95": 168.8
+        },
+        "approach": {
+          "n": 50,
+          "ok": 21,
+          "reach95": 32.6,
+          "knee95": 169.3
+        },
+        "B1_B2": {
+          "n": 24,
+          "ok": 9,
+          "reach95": 38.0,
+          "knee95": 170.3
+        },
+        "after_B2": {
+          "n": 38,
+          "ok": 28,
+          "reach95": 34.1,
+          "knee95": 149.8
+        }
+      }
+    },
+    {
+      "iteration": 72600,
+      "depth": 0.4,
+      "height": 0.2,
+      "speed": 0.6,
+      "B1": 39,
+      "B2": 56,
+      "rear_arrival": [
+        116,
+        108
+      ],
+      "stats": {
+        "all": {
+          "n": 166,
+          "ok": 87,
+          "reach95": 36.8,
+          "knee95": 165.9
+        },
+        "approach": {
+          "n": 65,
+          "ok": 35,
+          "reach95": 31.5,
+          "knee95": 168.4
+        },
+        "B1_B2": {
+          "n": 30,
+          "ok": 13,
+          "reach95": 38.6,
+          "knee95": 169.8
+        },
+        "after_B2": {
+          "n": 71,
+          "ok": 39,
+          "reach95": 35.0,
+          "knee95": 154.3
+        }
+      }
+    },
+    {
+      "iteration": 72600,
+      "depth": 0.4,
+      "height": 0.2,
+      "speed": 0.9,
+      "B1": 31,
+      "B2": 45,
+      "rear_arrival": [
+        89,
+        82
+      ],
+      "stats": {
+        "all": {
+          "n": 110,
+          "ok": 55,
+          "reach95": 36.6,
+          "knee95": 168.2
+        },
+        "approach": {
+          "n": 47,
+          "ok": 20,
+          "reach95": 31.9,
+          "knee95": 170.0
+        },
+        "B1_B2": {
+          "n": 21,
+          "ok": 7,
+          "reach95": 38.4,
+          "knee95": 169.8
+        },
+        "after_B2": {
+          "n": 42,
+          "ok": 28,
+          "reach95": 34.1,
+          "knee95": 152.8
+        }
+      }
+    },
+    {
+      "iteration": 73200,
+      "depth": 0.3,
+      "height": 0.18,
+      "speed": 0.6,
+      "B1": 41,
+      "B2": 57,
+      "rear_arrival": [
+        120,
+        115
+      ],
+      "stats": {
+        "all": {
+          "n": 193,
+          "ok": 122,
+          "reach95": 32.9,
+          "knee95": 162.2
+        },
+        "approach": {
+          "n": 72,
+          "ok": 43,
+          "reach95": 32.1,
+          "knee95": 169.5
+        },
+        "B1_B2": {
+          "n": 23,
+          "ok": 9,
+          "reach95": 34.0,
+          "knee95": 157.2
+        },
+        "after_B2": {
+          "n": 98,
+          "ok": 70,
+          "reach95": 28.1,
+          "knee95": 154.8
+        }
+      }
+    },
+    {
+      "iteration": 73200,
+      "depth": 0.3,
+      "height": 0.18,
+      "speed": 0.9,
+      "B1": 31,
+      "B2": 47,
+      "rear_arrival": [
+        89,
+        83
+      ],
+      "stats": {
+        "all": {
+          "n": 135,
+          "ok": 71,
+          "reach95": 33.5,
+          "knee95": 166.2
+        },
+        "approach": {
+          "n": 53,
+          "ok": 21,
+          "reach95": 33.7,
+          "knee95": 169.2
+        },
+        "B1_B2": {
+          "n": 26,
+          "ok": 11,
+          "reach95": 35.4,
+          "knee95": 161.1
+        },
+        "after_B2": {
+          "n": 56,
+          "ok": 39,
+          "reach95": 25.7,
+          "knee95": 157.3
+        }
+      }
+    },
+    {
+      "iteration": 73200,
+      "depth": 0.3,
+      "height": 0.2,
+      "speed": 0.6,
+      "B1": 41,
+      "B2": 57,
+      "rear_arrival": [
+        120,
+        112
+      ],
+      "stats": {
+        "all": {
+          "n": 187,
+          "ok": 117,
+          "reach95": 31.9,
+          "knee95": 160.6
+        },
+        "approach": {
+          "n": 71,
+          "ok": 41,
+          "reach95": 30.8,
+          "knee95": 169.4
+        },
+        "B1_B2": {
+          "n": 23,
+          "ok": 9,
+          "reach95": 33.1,
+          "knee95": 154.3
+        },
+        "after_B2": {
+          "n": 93,
+          "ok": 67,
+          "reach95": 26.0,
+          "knee95": 155.4
+        }
+      }
+    },
+    {
+      "iteration": 73200,
+      "depth": 0.3,
+      "height": 0.2,
+      "speed": 0.9,
+      "B1": 30,
+      "B2": 46,
+      "rear_arrival": [
+        89,
+        84
+      ],
+      "stats": {
+        "all": {
+          "n": 129,
+          "ok": 69,
+          "reach95": 33.8,
+          "knee95": 166.0
+        },
+        "approach": {
+          "n": 49,
+          "ok": 20,
+          "reach95": 33.5,
+          "knee95": 168.7
+        },
+        "B1_B2": {
+          "n": 26,
+          "ok": 11,
+          "reach95": 35.8,
+          "knee95": 163.3
+        },
+        "after_B2": {
+          "n": 54,
+          "ok": 38,
+          "reach95": 26.5,
+          "knee95": 157.6
+        }
+      }
+    },
+    {
+      "iteration": 73200,
+      "depth": 0.4,
+      "height": 0.18,
+      "speed": 0.6,
+      "B1": 41,
+      "B2": 60,
+      "rear_arrival": [
+        116,
+        110
+      ],
+      "stats": {
+        "all": {
+          "n": 174,
+          "ok": 113,
+          "reach95": 33.8,
+          "knee95": 164.0
+        },
+        "approach": {
+          "n": 71,
+          "ok": 41,
+          "reach95": 31.6,
+          "knee95": 166.3
+        },
+        "B1_B2": {
+          "n": 30,
+          "ok": 12,
+          "reach95": 35.6,
+          "knee95": 163.6
+        },
+        "after_B2": {
+          "n": 73,
+          "ok": 60,
+          "reach95": 28.3,
+          "knee95": 151.9
+        }
+      }
+    },
+    {
+      "iteration": 73200,
+      "depth": 0.4,
+      "height": 0.18,
+      "speed": 0.9,
+      "B1": 32,
+      "B2": 48,
+      "rear_arrival": [
+        86,
+        81
+      ],
+      "stats": {
+        "all": {
+          "n": 119,
+          "ok": 63,
+          "reach95": 34.4,
+          "knee95": 166.6
+        },
+        "approach": {
+          "n": 54,
+          "ok": 21,
+          "reach95": 33.9,
+          "knee95": 169.3
+        },
+        "B1_B2": {
+          "n": 25,
+          "ok": 10,
+          "reach95": 36.1,
+          "knee95": 160.3
+        },
+        "after_B2": {
+          "n": 40,
+          "ok": 32,
+          "reach95": 28.6,
+          "knee95": 150.2
+        }
+      }
+    },
+    {
+      "iteration": 73200,
+      "depth": 0.4,
+      "height": 0.2,
+      "speed": 0.6,
+      "B1": 41,
+      "B2": 59,
+      "rear_arrival": [
+        123,
+        118
+      ],
+      "stats": {
+        "all": {
+          "n": 183,
+          "ok": 112,
+          "reach95": 33.8,
+          "knee95": 163.6
+        },
+        "approach": {
+          "n": 71,
+          "ok": 39,
+          "reach95": 31.8,
+          "knee95": 167.2
+        },
+        "B1_B2": {
+          "n": 28,
+          "ok": 12,
+          "reach95": 35.8,
+          "knee95": 157.8
+        },
+        "after_B2": {
+          "n": 84,
+          "ok": 61,
+          "reach95": 28.2,
+          "knee95": 156.4
+        }
+      }
+    },
+    {
+      "iteration": 73200,
+      "depth": 0.4,
+      "height": 0.2,
+      "speed": 0.9,
+      "B1": 31,
+      "B2": 47,
+      "rear_arrival": [
+        86,
+        81
+      ],
+      "stats": {
+        "all": {
+          "n": 124,
+          "ok": 61,
+          "reach95": 34.8,
+          "knee95": 166.4
+        },
+        "approach": {
+          "n": 50,
+          "ok": 20,
+          "reach95": 33.6,
+          "knee95": 169.6
+        },
+        "B1_B2": {
+          "n": 26,
+          "ok": 10,
+          "reach95": 36.9,
+          "knee95": 165.0
+        },
+        "after_B2": {
+          "n": 48,
+          "ok": 31,
+          "reach95": 28.6,
+          "knee95": 152.8
+        }
+      }
+    }
+  ]
+}

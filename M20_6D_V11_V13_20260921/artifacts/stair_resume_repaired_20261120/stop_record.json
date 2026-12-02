@@ -1,0 +1,11 @@
+{
+  "state": "STOPPED_FOR_REGRESSION_AUDIT",
+  "stopped_beijing": "2026-11-20T14:36:52.803854+08:00",
+  "container": "zxmulu-m20-python-20261120-053708-397510",
+  "last_logged_iteration": "12040/30000",
+  "latest_saved_checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_support_repaired_resume11400_20261120_133233/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-20_05-37-36_stair_support_repaired_resume11400_20261120_133233/model_12000.pt",
+  "latest_saved_iteration": 12000,
+  "checkpoint_sha256": "32ac74d2ecb9e00a737bccbdbc97ce544e576de4941f769659245ed7c21752e0",
+  "saved_models_preserved": 4,
+  "logs_preserved": true
+}

@@ -1,0 +1,437 @@
+{
+  "project": "M20 V11 High Platform 50-80 cm",
+  "date": "2026-11-14",
+  "python_package": "m20_v11",
+  "baseline_directory": "M20_6D_V11_V13_20260921",
+  "baseline_manifest_sha256": "5f28ab0a9b8e934442e7199ec3899f9e0333e8060c7944aa507d6e9783e7e0e5",
+  "geometry": {
+    "kind": "isolated high_platform terrain class; lower approach followed by a continuous raised deck",
+    "terrain_class": "high_platform",
+    "mixed_with_stairs_gravel_rough_ground_or_slopes": false,
+    "height_levels_m": [
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8
+    ],
+    "tile_size_m": [
+      8,
+      6
+    ],
+    "platform_size_m": [
+      4.5,
+      6
+    ],
+    "platform_leading_face_x_m": 3.0,
+    "platform_trailing_edge_x_m": 7.5,
+    "reset_surface": "lower ground",
+    "episode_goal": "climb onto the raised deck and maintain stable four-wheel support; terminate before deck traversal",
+    "descent_task_included": false
+  },
+  "policy_contract": {
+    "actor_observations": 63,
+    "actions": 16,
+    "ray_grid": [
+      21,
+      15
+    ],
+    "robot_usd": "same as baseline; no changes to actuator or joint limits"
+  },
+  "curriculum": {
+    "start_height_m": 0.5,
+    "consecutive_successes_to_promote": 2,
+    "consecutive_failures_to_demote": 3,
+    "final_height_m": 0.8,
+    "random_wrap_at_top": false
+  },
+  "training_setup": {
+    "terrain_generator_sub_terrains": [
+      "high_platform"
+    ],
+    "terrain_columns_tagged_as_high_platform": 4,
+    "stair_terrain_ids": [],
+    "stair_specific_commands": false,
+    "stair_progress_and_alternation_rewards": false,
+    "high_platform_phase_rewards": true,
+    "num_envs": 256,
+    "episode_length_s": 20.0,
+    "command_forward_speed_mps": [
+      0.15,
+      0.35
+    ],
+    "push_randomization": false
+  },
+  "verification": {
+    "cpu_geometry_and_outcome_tests": "17/17 passed locally with Python 3.11 and cached CPU torch",
+    "synthetic_cpu_ppo_and_checkpoint": "63D baseline CPU test rerun in current session",
+    "syntax_and_internal_references": "checked after edits",
+    "baseline_file_checksums": "original V11 source checkout was not modified; project runner was adapted for the new 83D task",
+    "simulator_run": "not performed",
+    "learned_climbing_policy": "not trained",
+    "multi_terrain_tensor_tests": "8/8 passed, including platform pair lift exclusion and partial reset debounce preservation",
+    "one_policy_cpu_tests": "8/8 including same-step per-environment history reset",
+    "one_policy_synthetic_cpu_ppo": "Passed again with synthetic 83D observations and local RSL-RL 5.4.2; real GPU target 5.0.1 remains unverified",
+    "curriculum_cpu_tests": "5/5 passed, including exact 16cm gate, stage checkpoint and inherited gait strength synchronization",
+    "heading_cpu_tests": "9/9 passed, including partial reset without advancing another environment heading twice",
+    "command_cpu_tests": "5/5 passed: profile modes, phase latches, acceleration limits, actual command adapter, rectangular reset across all four tread depths",
+    "cpu_unit_tests_this_revision": 75,
+    "elevation_6d_cpu_tests": "16/16 passed including direct original V11 temporal sequence parity, signed additive noise order, generic normalization/shift math, frame hold, sample hold and reset/cache tests; synthetic CPU, not PhysX",
+    "centimetre_noise_characterization": {
+      "seed": 42,
+      "samples_per_scene": 256,
+      "raw_single_frame": true,
+      "flat_B1_rate": 0.0273,
+      "slope_0_2_B1_rate": 0.7773,
+      "slope_0_4_B1_rate": 1.0,
+      "calibration_in_this_probe": "zero",
+      "note": "No temporal confirmation or policy in this probe; slopes contain no steps.",
+      "applies_to": "Historical pre-original-temporal-order revision only; not a benchmark of current full pipeline"
+    },
+    "deployment_archive_tests": "7/7 passed offline: hashes, complete manifest, exclusive releases, unsafe archive paths, symlinks and busy GPU guard"
+  },
+  "local_test_environment": {
+    "python": "3.11.18",
+    "torch": "2.7.1+cpu",
+    "rsl_source_version_for_cpu_ppo": "5.4.2",
+    "target_rsl_runtime_version": "5.0.1 (server verification pending)"
+  },
+  "target_runtime": {
+    "python": "3.11",
+    "isaac_sim": "5.1.0",
+    "isaac_lab": "2.3.2",
+    "rsl_rl": "5.0.1"
+  },
+  "notes": [
+    "No server connection, upload or long training was performed.",
+    "Independent package and task names; source baseline remains unchanged.",
+    "The V11 baseline task keeps its own multi-terrain setup and is registered only as a separate comparison task; it is not mixed into high-platform terrain sampling or high-platform rewards.",
+    "Pure tensor tests and API doubles do not validate real PhysX behavior.",
+    "Unified one-policy task is implemented but not yet validated in Isaac Sim/PhysX or on the server; a single checkpoint has not yet been trained."
+  ],
+  "perception": {
+    "six_dimensional_actor_contract": "unchanged V11 [B1,H1,D1,B2,H2,D2]; first riser tuple geometrically describes the platform edge and the second tuple is empty; this encoding does not classify the terrain as stairs",
+    "actor_observation_function": "unchanged v11_actor_perception",
+    "only_detection_bound_change": "single-edge maximum extended to 0.85 m to admit 0.50-0.80 m platform ledges",
+    "phase_state_exposed_to_actor": false
+  },
+  "action_rewards": {
+    "terrain_specific": true,
+    "legacy_stair_progression_rewards_enabled": false,
+    "sequence": [
+      "rear load share <=50% yields zero front-lift reward; 50%-55% scales linearly; >=55% yields full reward",
+      "bilateral front platform support confirmed for >=0.06 s",
+      "rear lift reward opens only while the front pair remains supported",
+      "all four wheels maintain platform support for 0.40 s to succeed"
+    ],
+    "premature_rear_lift_penalty": true,
+    "front_support_loss_penalty": true,
+    "motor_limits_modified": false
+  },
+  "one_policy": {
+    "task": "M20-OnePolicy-V11-History-v0",
+    "terrain_types": [
+      "flat",
+      "ascending_stairs",
+      "descending_stairs",
+      "boxes",
+      "random_rough",
+      "slopes",
+      "high_platform"
+    ],
+    "terrain_columns": 20,
+    "high_platform_columns": 4,
+    "terrain_rows": 7,
+    "actor_observations": 83,
+    "terrain_history": "three 6D frames at 0.10, 0.20 and 0.30 seconds before the current frame",
+    "actions": 16,
+    "actor_hidden_dims": [
+      1024,
+      512,
+      256,
+      128
+    ],
+    "critic_hidden_dims": [
+      1024,
+      512,
+      256,
+      128
+    ],
+    "policy_checkpoint_compatible_with_v11_63d": false,
+    "simulation_verified": false,
+    "stair_heights_m": [
+      0.08,
+      0.1,
+      0.12,
+      0.14,
+      0.16,
+      0.19,
+      0.22
+    ],
+    "curriculum": "Eight stages; exact 16 cm ascent at least 32 episodes, >=65% clean top completion unlocks 5% platform; platform rises 5%,10%,20%; training statistics, not independent evaluation.",
+    "platform_reward_weights": {
+      "front_lift": 3,
+      "front_support": 3,
+      "rear_lift": 3,
+      "success": 8,
+      "front_support_loss": -3,
+      "premature_rear_lift": -1.5,
+      "failure": -5
+    },
+    "stair_heading_observation": "2D sin/cos heading error; target held on zero-turn ascent commands and smoothly integrated for commanded turns",
+    "stair_heading_deadband_deg": 2.0,
+    "stair_heading_penalty_scale_deg": 5.0,
+    "stair_heading_max_target_acceleration_rad_s2": 1.5,
+    "stair_depths_m": [
+      0.25,
+      0.3,
+      0.35,
+      0.4
+    ],
+    "curriculum_groups": [
+      "flat",
+      "rough",
+      "slope",
+      "stairs",
+      "platform"
+    ],
+    "stage_probabilities": [
+      [
+        0.8,
+        0.2,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.6,
+        0.35,
+        0.05,
+        0.0,
+        0.0
+      ],
+      [
+        0.4,
+        0.35,
+        0.2,
+        0.05,
+        0.0
+      ],
+      [
+        0.25,
+        0.3,
+        0.2,
+        0.25,
+        0.0
+      ],
+      [
+        0.2,
+        0.25,
+        0.15,
+        0.4,
+        0.0
+      ],
+      [
+        0.2,
+        0.25,
+        0.15,
+        0.35,
+        0.05
+      ],
+      [
+        0.15,
+        0.25,
+        0.15,
+        0.35,
+        0.1
+      ],
+      [
+        0.15,
+        0.2,
+        0.15,
+        0.3,
+        0.2
+      ]
+    ],
+    "stage_level_caps": [
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        4,
+        3,
+        3,
+        0
+      ],
+      [
+        0,
+        6,
+        6,
+        6,
+        0
+      ],
+      [
+        0,
+        6,
+        6,
+        6,
+        1
+      ],
+      [
+        0,
+        6,
+        6,
+        6,
+        3
+      ],
+      [
+        0,
+        6,
+        6,
+        6,
+        6
+      ]
+    ],
+    "stage_gates": [
+      [
+        [
+          "flat",
+          24,
+          0.65
+        ]
+      ],
+      [
+        [
+          "flat",
+          24,
+          0.65
+        ],
+        [
+          "rough",
+          24,
+          0.6
+        ]
+      ],
+      [
+        [
+          "slope",
+          24,
+          0.6
+        ],
+        [
+          "stairs08",
+          24,
+          0.55
+        ]
+      ],
+      [
+        [
+          "stairs12",
+          24,
+          0.6
+        ]
+      ],
+      [
+        [
+          "stairs16",
+          32,
+          0.65
+        ]
+      ],
+      [
+        [
+          "platform",
+          24,
+          0.5
+        ]
+      ],
+      [
+        [
+          "platform",
+          32,
+          0.65
+        ]
+      ]
+    ],
+    "command_resampling_s": [
+      2,
+      4
+    ],
+    "command_modes": "free/slope/approach/stair climb/platform climb/recovery; command changes are acceleration limited; approach allows pure lateral and yaw from stage3; climbs receive forward targets only",
+    "high_platform_pair_lift_allowed": true,
+    "continuous_mixed_route_implemented": false,
+    "archive_contains_current_revision": true,
+    "elevation_6d_settings": {
+      "randomization": true,
+      "normalize_map": true,
+      "xy_grid_shift": 0.0,
+      "update_period_steps": 1,
+      "map_latency_steps": 0,
+      "point_noise_std": 0.01,
+      "height_bias_max": 0.0,
+      "xy_bias_max": 0.0,
+      "yaw_bias_max": 0.0,
+      "dropout_probability": 0.03,
+      "patch_probability": 0.0,
+      "patch_size": 3,
+      "outlier_probability": 0.0,
+      "outlier_max": 0.03,
+      "height_quantization": 0.0,
+      "feature_noise_enabled": true,
+      "feature_height_noise_std": 0.01,
+      "feature_distance_noise_std": 0.02,
+      "corridor_half_width": 0.2,
+      "min_height": 0.05,
+      "max_height": 0.85,
+      "height_valid_tolerance": 0.002,
+      "passed_distance": -0.3,
+      "min_distance": 0.02,
+      "max_distance": 1.5,
+      "min_separation": 0.15,
+      "confirmation_frames": 2,
+      "hysteresis_frames": 2,
+      "frame_hold_probability": 0.02,
+      "latency_steps": 2,
+      "require_forward_command": true,
+      "forward_command_threshold": 0.05
+    },
+    "perception_pipeline": "Private map local-min normalization and optional generic-map augmentation; original V11 point extractor/projection; original confirmation/hysteresis -> 2% last-published-feature hold -> signed additive Gaussian H/D noise -> 2-step feature latency -> B masking. Extra map latency, XY shifts, calibration bias, quantization and patch noise disabled by default."
+  },
+  "section_scope": "geometry, policy_contract, training_setup, perception and action_rewards describe standalone baseline; one_policy describes the current shared task",
+  "primary_task": "M20-OnePolicy-V11-History-v0",
+  "deployment": {
+    "archive": "M20_V11_OnePolicy_reviewed_20261114_123803.zip",
+    "ssh_target": "root@10.12.92.139:2222",
+    "upload_status": "not performed; connection denied before authentication by execution environment",
+    "remote_training_status": "not started",
+    "gpu_smoke_executed": false,
+    "remote_helper": "scripts/tools/server_training.py",
+    "smoke_script": "scripts/tools/smoke_one_policy.py",
+    "default_num_envs": 256,
+    "default_iterations": 30000,
+    "seed": 42,
+    "existing_server_project_overwritten": false,
+    "password_stored": false
+  }
+}

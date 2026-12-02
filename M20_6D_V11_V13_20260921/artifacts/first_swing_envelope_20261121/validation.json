@@ -1,0 +1,13 @@
+{
+  "v11_cpu_tests": 125,
+  "metric_tests": 3,
+  "speed_and_descent_functions_unchanged": true,
+  "offline_skip_cases": 6,
+  "offline_detected_B2_cases": 6,
+  "isaac_smoke_passed": true,
+  "checkpoint_reload_passed": true,
+  "new_task_running": true,
+  "target_iteration": 40000,
+  "resume_iteration": 21800,
+  "tensorboard_verified": true
+}

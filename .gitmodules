@@ -1,0 +1,11 @@
+[submodule "elevation_mapping_gpu_ros2"]
+	path = elevation_mapping_gpu_ros2
+	url = https://github.com/iit-DLSLab/elevation_mapping_gpu_ros2.git
+
+[submodule "rl_training"]
+	path = rl_training
+	url = https://github.com/DeepRoboticsLab/rl_training.git
+
+[submodule "T26_teacher_student/repository"]
+	path = T26_teacher_student/repository
+	url = https://github.com/center-666/arcus-shixi-project.git

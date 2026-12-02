@@ -1,0 +1,278 @@
+{
+  "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921": [
+    {
+      "name": "LICENSE-robot_lab",
+      "type": "file"
+    },
+    {
+      "name": "LICENSE",
+      "type": "file"
+    },
+    {
+      "name": ".gitattributes",
+      "type": "file"
+    },
+    {
+      "name": "requirements-training.txt",
+      "type": "file"
+    },
+    {
+      "name": "source",
+      "type": "dir"
+    },
+    {
+      "name": "README.md",
+      "type": "file"
+    },
+    {
+      "name": ".gitignore",
+      "type": "file"
+    },
+    {
+      "name": "deep_robotics_model",
+      "type": "dir"
+    },
+    {
+      "name": "source_bundle.tar.gz",
+      "type": "file"
+    },
+    {
+      "name": "scripts",
+      "type": "dir"
+    },
+    {
+      "name": "SHA256SUMS",
+      "type": "file"
+    }
+  ],
+  "/mnt/afs2/zxmulu/isaac/m20_training": [
+    {
+      "name": "VERSION",
+      "type": "file"
+    },
+    {
+      "name": "LICENSE-robot_lab",
+      "type": "file"
+    },
+    {
+      "name": "docs",
+      "type": "dir"
+    },
+    {
+      "name": "tree.txt",
+      "type": "file"
+    },
+    {
+      "name": "LICENSE",
+      "type": "file"
+    },
+    {
+      "name": ".vscode",
+      "type": "dir"
+    },
+    {
+      "name": ".gitattributes",
+      "type": "file"
+    },
+    {
+      "name": "CONTRIBUTORS.md",
+      "type": "file"
+    },
+    {
+      "name": ".gitmodules",
+      "type": "file"
+    },
+    {
+      "name": "source",
+      "type": "dir"
+    },
+    {
+      "name": "README.md",
+      "type": "file"
+    },
+    {
+      "name": "pyproject.toml",
+      "type": "file"
+    },
+    {
+      "name": ".gitignore",
+      "type": "file"
+    },
+    {
+      "name": "deep_robotics_model",
+      "type": "dir"
+    },
+    {
+      "name": ".git",
+      "type": "dir"
+    },
+    {
+      "name": "scripts",
+      "type": "dir"
+    }
+  ],
+  "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411": [
+    {
+      "name": "previous_tensorboard.json",
+      "type": "file"
+    },
+    {
+      "name": "outputs",
+      "type": "dir"
+    },
+    {
+      "name": "logs",
+      "type": "dir"
+    },
+    {
+      "name": "fresh_from_zero_reapply_20261118_222356",
+      "type": "dir"
+    },
+    {
+      "name": "credit_assignment_20261117_140240",
+      "type": "dir"
+    },
+    {
+      "name": "tensorboard_view",
+      "type": "dir"
+    },
+    {
+      "name": "stair_review_20261118_115124",
+      "type": "dir"
+    },
+    {
+      "name": "v11_high_platform_cfg.py.before",
+      "type": "file"
+    },
+    {
+      "name": "source_fix_20261117",
+      "type": "dir"
+    },
+    {
+      "name": "credit_assignment_20261117_135822",
+      "type": "dir"
+    },
+    {
+      "name": "launch.py",
+      "type": "file"
+    },
+    {
+      "name": "platform_fresh_20261117_190701",
+      "type": "dir"
+    },
+    {
+      "name": "tensorboard.log",
+      "type": "file"
+    },
+    {
+      "name": "training.log",
+      "type": "file"
+    },
+    {
+      "name": "cleanup.json",
+      "type": "file"
+    },
+    {
+      "name": "v11_high_platform.py.before",
+      "type": "file"
+    },
+    {
+      "name": "platform_resume_20261117_185909",
+      "type": "dir"
+    },
+    {
+      "name": "recover_console_tensorboard.py",
+      "type": "file"
+    },
+    {
+      "name": "stair_review_reapply_20261118_221326",
+      "type": "dir"
+    },
+    {
+      "name": "platform_fresh_20261117_194852",
+      "type": "dir"
+    },
+    {
+      "name": "credit_assignment_20261117_134929",
+      "type": "dir"
+    },
+    {
+      "name": "dashboard_layout.json",
+      "type": "file"
+    },
+    {
+      "name": "status.json",
+      "type": "file"
+    }
+  ],
+  "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_platform_resume8000_20261119_153921": [
+    {
+      "name": "retention_plan.json",
+      "type": "file"
+    },
+    {
+      "name": "outputs",
+      "type": "dir"
+    },
+    {
+      "name": "logs",
+      "type": "dir"
+    },
+    {
+      "name": "ppo_smoke",
+      "type": "dir"
+    },
+    {
+      "name": "smoke.pt",
+      "type": "file"
+    },
+    {
+      "name": "retired_tensorboard_views",
+      "type": "dir"
+    },
+    {
+      "name": "launch.py",
+      "type": "file"
+    },
+    {
+      "name": "smoke.json",
+      "type": "file"
+    },
+    {
+      "name": "training.log",
+      "type": "file"
+    },
+    {
+      "name": "retention_completed.json",
+      "type": "file"
+    },
+    {
+      "name": "source_manifest.json",
+      "type": "file"
+    },
+    {
+      "name": "smoke.log",
+      "type": "file"
+    },
+    {
+      "name": "previous_training.json",
+      "type": "file"
+    },
+    {
+      "name": "training_status.json",
+      "type": "file"
+    },
+    {
+      "name": "source_before",
+      "type": "dir"
+    },
+    {
+      "name": "source_snapshot",
+      "type": "dir"
+    },
+    {
+      "name": "validate.py",
+      "type": "file"
+    }
+  ]
+}

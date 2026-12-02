@@ -1,0 +1,23 @@
+{
+  "removed": [
+    {
+      "directory": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_B1_bonus4_skip3_trial100_resume11600_20261120_151621",
+      "models_removed": 4,
+      "event_files_removed": 2,
+      "tensorboard_aliases_removed": [
+        "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/tensorboard_view/stair_B1_bonus4_skip3_trial100_resume11600_20261120_151621"
+      ]
+    },
+    {
+      "directory": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_B1_chain_trial500_resume11600_20261120_154701",
+      "models_removed": 6,
+      "event_files_removed": 2,
+      "tensorboard_aliases_removed": [
+        "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/tensorboard_view/stair_B1_chain_trial500_resume11600_20261120_154701"
+      ]
+    }
+  ],
+  "current_training_preserved": true,
+  "source_checkpoint_preserved": true,
+  "checked_beijing": "2026-11-20T16:55:48.399604+08:00"
+}

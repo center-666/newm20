@@ -1,0 +1,18 @@
+{
+  "state": "RUNNING",
+  "run_dir": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/b1_entry_50_40_30_resume33200_20261122_105119/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-22_02-58-44_b1_entry_50_40_30_resume33200_20261122_105119",
+  "container": "zxmulu-m20-python-20261122-025817-427692",
+  "last_logged_iteration": 33212,
+  "tensorboard_alias": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/tensorboard_view/b1_entry_50_40_30_resume33200_20261122_105119",
+  "deleted_directory": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_B1_surface_credit_resume25000_20261121_223123",
+  "removed_model_paths": 44,
+  "removed_event_files": 2,
+  "removed_aliases": [
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/tensorboard_view/stair_B1_surface_credit_resume25000_20261121_223123"
+  ],
+  "source_independently_preserved": true,
+  "checkpoints": [
+    "model_33200.pt"
+  ],
+  "checked_beijing": "2026-11-22T11:00:53.490931+08:00"
+}

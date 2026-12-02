@@ -1,0 +1,41 @@
+{
+  "scope": "Known physical B1 bounds; saved 21200 traces; no replay of Isaac force/target state",
+  "cases": [
+    {
+      "case": "stairs-up_16cm_v0.6",
+      "positive_frames": 1,
+      "negative_frames": 3,
+      "weighted_sum": -0.1072084903717041
+    },
+    {
+      "case": "stairs-up_16cm_v0.9",
+      "positive_frames": 1,
+      "negative_frames": 2,
+      "weighted_sum": -0.10592525452375412
+    },
+    {
+      "case": "stairs-up_18cm_v0.6",
+      "positive_frames": 1,
+      "negative_frames": 3,
+      "weighted_sum": -0.08822178095579147
+    },
+    {
+      "case": "stairs-up_18cm_v0.9",
+      "positive_frames": 1,
+      "negative_frames": 3,
+      "weighted_sum": -0.06141652911901474
+    },
+    {
+      "case": "stairs-up_20cm_v0.6",
+      "positive_frames": 1,
+      "negative_frames": 3,
+      "weighted_sum": -0.09640698879957199
+    },
+    {
+      "case": "stairs-up_20cm_v0.9",
+      "positive_frames": 1,
+      "negative_frames": 3,
+      "weighted_sum": -0.05792434886097908
+    }
+  ]
+}

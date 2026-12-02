@@ -1,0 +1,62 @@
+{
+  "checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_attributed_widths_mild_speed_resume_20261124/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-24_12-44-55_stair_attributed_widths_mild_speed_resume_20261124/model_69999.pt",
+  "sha256": "bdd135500835612661f75694d07bd49500c602c7a14d6967f64d40290678b3ba",
+  "bytes": 7946498,
+  "new_job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_ascent_transfer_resume69999_to72000_20261125",
+  "new_release": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/stair_ascent_transfer_resume69999_to72000_20261125",
+  "resume": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_ascent_transfer_resume69999_to72000_20261125/logs/rsl_rl/M20-V11-Platform-Foundation/resume_source/model_69999.pt",
+  "source_manifest": [
+    {
+      "path": "source/rl_training/rl_training/v11_platform_transition.py",
+      "before_sha256": "f1097ec5f7e115adf7349413720082ae18cc96cfd2df70d4b3838e350be25d6e",
+      "after_sha256": "611b6a3929739b4aa6be58f5bc8b1a3688d6e9a31b37f7ddaa6bfa89c4de3004"
+    },
+    {
+      "path": "source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/config/wheeled/deeprobotics_m20/v11_platform_foundation_env_cfg.py",
+      "before_sha256": "51d3bac37d31555f65829b93582963b2e8ce0f08d6a0435125f3346c3c2d0d34",
+      "after_sha256": "1b9f0475d719c23b067f4167f601ec09d3c8f63cd75d533e00ab78df44e3c7fd"
+    },
+    {
+      "path": "scripts/tools/smoke_v11_platform_foundation.py",
+      "before_sha256": "b9d9698c9e00819990f05e7069140530b7e29b03b8ab89874f70511a3477b45b",
+      "after_sha256": "283a5d971a7ba14bb13b3e945d6049b661160209cca4af6c16c18e673208b718"
+    },
+    {
+      "path": "scripts/tools/test_v11_platform_transition.py",
+      "before_sha256": "5188825b40744b9a847cc59519f6d370249907dd0b394e09bd80d73c59525c51",
+      "after_sha256": "9132ec2fe58624f408f04c0c87362cc785c7bed3a0b7f8292456a1ca9c6d7df0"
+    }
+  ],
+  "run_name": "stair_ascent_transfer_resume69999_to72000_20261125",
+  "smoke": {
+    "status": "SMOKE_PASS",
+    "ppo_updates": 1,
+    "critic_dim": 568
+  },
+  "resume_smoke": {
+    "status": "RESUME_SMOKE_PASS",
+    "checkpoint_iteration": 69999
+  },
+  "status": "TRAINING_RUNNING",
+  "pid": 461367,
+  "iteration": 70000,
+  "target": 72000,
+  "run_dir": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_ascent_transfer_resume69999_to72000_20261125/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-25_02-58-09_stair_ascent_transfer_resume69999_to72000_20261125",
+  "tensorboard_alias": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/tensorboard_view/stair_ascent_transfer_resume69999_to72000_20261125",
+  "state": "RUNNING",
+  "job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_ascent_transfer_resume69999_to72000_20261125",
+  "release": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/stair_ascent_transfer_resume69999_to72000_20261125",
+  "source_run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_attributed_widths_mild_speed_resume_20261124/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-24_12-44-55_stair_attributed_widths_mild_speed_resume_20261124",
+  "resume_iteration": 69999,
+  "target_iteration": 72000,
+  "planned_updates": 2001,
+  "num_envs": 8192,
+  "seed": 42,
+  "task": "M20-HighPlatform-V11-Foundation-v0",
+  "checkpoint_path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_attributed_widths_mild_speed_resume_20261124/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-24_12-44-55_stair_attributed_widths_mild_speed_resume_20261124/model_69999.pt",
+  "tensorboard": {
+    "url": "http://127.0.0.1:16006/#scalars",
+    "run_name": "stair_ascent_transfer_resume69999_to72000_20261125",
+    "alias": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/tensorboard_view/stair_ascent_transfer_resume69999_to72000_20261125"
+  }
+}

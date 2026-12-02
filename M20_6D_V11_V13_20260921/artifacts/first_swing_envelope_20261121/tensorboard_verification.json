@@ -1,0 +1,22 @@
+{
+  "run": "stair_first_swing_envelope_resume21800_20261121_173017",
+  "tag_count": 422,
+  "http_ok": true,
+  "values": {
+    "Episode_Reward/first_swing_height": [
+      1795253971.209753,
+      21817,
+      -0.0017883171094581485
+    ],
+    "Episode_Reward/first_swing_landing": [
+      1795253971.2101746,
+      21817,
+      -0.006229727994650602
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/quality/first_swing_detection_coverage": [
+      1795253971.2881672,
+      21817,
+      0.5714285969734192
+    ]
+  }
+}

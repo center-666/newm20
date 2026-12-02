@@ -1,0 +1,26 @@
+[
+  {
+    "path": "source/rl_training/rl_training/v11_platform_transition.py",
+    "sha256": "828f7057cd11b2aea64ff5d8801fe264a0a626de5ac9842a93b6b25153e992ab"
+  },
+  {
+    "path": "source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/mdp/v11_continuous.py",
+    "sha256": "739f8bd0b5c35fac0e95484c60b11d3d84c0567f04b4f2f61d75e974d1543256"
+  },
+  {
+    "path": "source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/config/wheeled/deeprobotics_m20/v11_platform_foundation_env_cfg.py",
+    "sha256": "dcb7d7aeb44ab4ef9dc874aa5d208364d48874d74678e8f290bef3ec367a9d19"
+  },
+  {
+    "path": "source/rl_training/rl_training/v11_stair_episode_metrics.py",
+    "sha256": "10c0bd03c8573304fce90216f76dc1b3cc7f40db6ede383ce9d16b679db10698"
+  },
+  {
+    "path": "scripts/tools/test_v11_stair_credit_transfer.py",
+    "sha256": "b1be6e6affc2ec46b6e14274930dd90df2a254bd2821e2537adc87dfa7491f01"
+  },
+  {
+    "path": "scripts/tools/smoke_v11_platform_foundation.py",
+    "sha256": "3bcef4fcca6ad01d4b79a81a6b58d975e531b58f8cf5a0ab37aac8fcd6f199b5"
+  }
+]

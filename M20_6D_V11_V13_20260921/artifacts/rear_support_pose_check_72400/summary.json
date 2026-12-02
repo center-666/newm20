@@ -1,0 +1,166 @@
+{
+  "iteration": 72400,
+  "seed": 42,
+  "cases": [
+    {
+      "depth": 0.3,
+      "h": 0.18,
+      "v": 0.6,
+      "outcome": "THREE_SECONDS_AFTER_EXIT",
+      "first": [
+        1,
+        1
+      ],
+      "drop_cm": 1.6,
+      "reach_cm": 31.8,
+      "peak_cm": [
+        2.5,
+        1.7
+      ],
+      "excursions": [
+        1,
+        0
+      ]
+    },
+    {
+      "depth": 0.3,
+      "h": 0.18,
+      "v": 0.9,
+      "outcome": "THREE_SECONDS_AFTER_EXIT",
+      "first": [
+        1,
+        1
+      ],
+      "drop_cm": 1.1,
+      "reach_cm": 34.5,
+      "peak_cm": [
+        3.4,
+        1.0
+      ],
+      "excursions": [
+        1,
+        0
+      ]
+    },
+    {
+      "depth": 0.3,
+      "h": 0.2,
+      "v": 0.6,
+      "outcome": "THREE_SECONDS_AFTER_EXIT",
+      "first": [
+        1,
+        1
+      ],
+      "drop_cm": 1.5,
+      "reach_cm": 31.7,
+      "peak_cm": [
+        5.3,
+        1.7
+      ],
+      "excursions": [
+        1,
+        0
+      ]
+    },
+    {
+      "depth": 0.3,
+      "h": 0.2,
+      "v": 0.9,
+      "outcome": "THREE_SECONDS_AFTER_EXIT",
+      "first": [
+        1,
+        1
+      ],
+      "drop_cm": 0.9,
+      "reach_cm": 33.9,
+      "peak_cm": [
+        2.8,
+        3.0
+      ],
+      "excursions": [
+        1,
+        1
+      ]
+    },
+    {
+      "depth": 0.4,
+      "h": 0.18,
+      "v": 0.6,
+      "outcome": "THREE_SECONDS_AFTER_EXIT",
+      "first": [
+        1,
+        1
+      ],
+      "drop_cm": 2.4,
+      "reach_cm": 33.6,
+      "peak_cm": [
+        0.3,
+        0.4
+      ],
+      "excursions": [
+        0,
+        0
+      ]
+    },
+    {
+      "depth": 0.4,
+      "h": 0.18,
+      "v": 0.9,
+      "outcome": "THREE_SECONDS_AFTER_EXIT",
+      "first": [
+        1,
+        1
+      ],
+      "drop_cm": 2.0,
+      "reach_cm": 36.6,
+      "peak_cm": [
+        0.3,
+        0.5
+      ],
+      "excursions": [
+        0,
+        0
+      ]
+    },
+    {
+      "depth": 0.4,
+      "h": 0.2,
+      "v": 0.6,
+      "outcome": "THREE_SECONDS_AFTER_EXIT",
+      "first": [
+        1,
+        1
+      ],
+      "drop_cm": 2.3,
+      "reach_cm": 34.5,
+      "peak_cm": [
+        0.3,
+        0.4
+      ],
+      "excursions": [
+        0,
+        0
+      ]
+    },
+    {
+      "depth": 0.4,
+      "h": 0.2,
+      "v": 0.9,
+      "outcome": "THREE_SECONDS_AFTER_EXIT",
+      "first": [
+        1,
+        1
+      ],
+      "drop_cm": 1.7,
+      "reach_cm": 36.8,
+      "peak_cm": [
+        0.4,
+        0.5
+      ],
+      "excursions": [
+        0,
+        0
+      ]
+    }
+  ]
+}

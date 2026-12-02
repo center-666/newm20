@@ -1,0 +1,11 @@
+{
+  "job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411",
+  "patch": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/platform_fresh_20261117_194852",
+  "run_name": "v11_platform_fresh_20261117_194852",
+  "pid": 302799,
+  "resume": false,
+  "iterations": 30000,
+  "num_envs": 8192,
+  "save_interval": 200,
+  "started_utc": "2026-11-17T11:50:48Z"
+}

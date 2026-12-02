@@ -1,0 +1,415 @@
+{
+  "/mnt/afs2/zxmulu": [
+    {
+      "name": "m20_training_current_upload.tar.gz",
+      "type": "file",
+      "bytes": 431689379
+    },
+    {
+      "name": "isaac",
+      "type": "directory",
+      "bytes": 4096
+    }
+  ],
+  "/mnt/afs2/zxmulu/isaac": [
+    {
+      "name": "docker-runtime",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "run_m20_docker_v2.sh",
+      "type": "file",
+      "bytes": 1630
+    },
+    {
+      "name": "install_lab_after_download.sh",
+      "type": "file",
+      "bytes": 1558
+    },
+    {
+      "name": "install_m20_project_v3.sh",
+      "type": "file",
+      "bytes": 1398
+    },
+    {
+      "name": "logs",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "user-home",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "onepolicy_jobs",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "requirements-m20-project.lock.txt",
+      "type": "file",
+      "bytes": 8004
+    },
+    {
+      "name": "isaac-sim-5.1.0",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "INSTALL_STATUS_M20_DOCKER_20261114.md",
+      "type": "file",
+      "bytes": 1380
+    },
+    {
+      "name": "install_lab_retry.sh",
+      "type": "file",
+      "bytes": 1592
+    },
+    {
+      "name": "tmp",
+      "type": "directory",
+      "bytes": 32768
+    },
+    {
+      "name": "run_m20_python_docker_v3.sh",
+      "type": "file",
+      "bytes": 191
+    },
+    {
+      "name": "install_lab_retry_v2.sh",
+      "type": "file",
+      "bytes": 1595
+    },
+    {
+      "name": "wheelhouse",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "docker-v2",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "envs",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "run_m20_docker_v3.sh",
+      "type": "file",
+      "bytes": 1662
+    },
+    {
+      "name": "README_M20_DOCKER_20261114.md",
+      "type": "file",
+      "bytes": 4129
+    },
+    {
+      "name": "INSTALL_STATUS_M20.md",
+      "type": "file",
+      "bytes": 2379
+    },
+    {
+      "name": "retry_python311.sh",
+      "type": "file",
+      "bytes": 769
+    },
+    {
+      "name": "runtime",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "constraints-m20-project.txt",
+      "type": "file",
+      "bytes": 204
+    },
+    {
+      "name": "onepolicy_releases",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "retry_python311_v2.sh",
+      "type": "file",
+      "bytes": 775
+    },
+    {
+      "name": "conda-pkgs",
+      "type": "directory",
+      "bytes": 8192
+    },
+    {
+      "name": "docker-v1",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "run_m20_docker.sh",
+      "type": "file",
+      "bytes": 1620
+    },
+    {
+      "name": "run_m20_python.sh",
+      "type": "file",
+      "bytes": 411
+    },
+    {
+      "name": "install_all_no_delete.sh",
+      "type": "file",
+      "bytes": 985
+    },
+    {
+      "name": "requirements-m20-project.txt",
+      "type": "file",
+      "bytes": 238
+    },
+    {
+      "name": "activate_m20_project.sh",
+      "type": "file",
+      "bytes": 526
+    },
+    {
+      "name": "validation",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "requirements-m20-project-validated.lock.txt",
+      "type": "file",
+      "bytes": 8004
+    },
+    {
+      "name": "IsaacLab-2.3.2",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "docker-runtime-20261114-v3",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "downloads",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "activate_m20_docker_v3.sh",
+      "type": "file",
+      "bytes": 395
+    },
+    {
+      "name": "m20_training",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "install_m20_project_v2.sh",
+      "type": "file",
+      "bytes": 1263
+    },
+    {
+      "name": "docker-runtime-20261113",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "pip-cache",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "install_m20_project_v1.sh",
+      "type": "file",
+      "bytes": 1158
+    }
+  ],
+  "/mnt/afs2/zxmulu/isaac/onepolicy_releases": [
+    {
+      "name": "m20_v11_6d_20260921",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "onepolicy_stairfix_8192_20261116_110019",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "onepolicy_stairfix_8192_20261116_105629",
+      "type": "directory",
+      "bytes": 4096
+    }
+  ],
+  "/mnt/afs2/zxmulu/isaac/validation": [
+    {
+      "name": "v11_platform_foundation_20261116_170453",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "check_m20_docker_gpu_v3.py",
+      "type": "file",
+      "bytes": 4470
+    },
+    {
+      "name": "v11_platform_foundation_20261116",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "v11_platform_foundation_20261116_163123",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "v11_platform_foundation_20261116_200617",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "python-check-20261113-161335.json",
+      "type": "file",
+      "bytes": 5241
+    },
+    {
+      "name": "v11_platform_foundation_20261116_161513",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "v11_platform_foundation_20261116_200213",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "v11_platform_foundation_20261117_113812",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "python-check-20261113-132418.json",
+      "type": "file",
+      "bytes": 3149
+    },
+    {
+      "name": "check_m20_docker_gpu_v1.py",
+      "type": "file",
+      "bytes": 3456
+    },
+    {
+      "name": "python-check-20261113-132550.json",
+      "type": "file",
+      "bytes": 3191
+    },
+    {
+      "name": "m20-docker-Flat-Deeprobotics-M20-v0-20261113-161549-590710.json",
+      "type": "file",
+      "bytes": 1110
+    },
+    {
+      "name": "v11_platform_foundation_20261116_165247",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "check_m20_environment_strict_v2.py",
+      "type": "file",
+      "bytes": 1017
+    },
+    {
+      "name": "v11_platform_foundation_20261116_161354",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "m20-docker-Rough-Deeprobotics-M20-v0-20261113-161132-263680.json",
+      "type": "file",
+      "bytes": 1022
+    },
+    {
+      "name": "v11_platform_foundation_20261116_200925",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "check_m20_environment.py",
+      "type": "file",
+      "bytes": 2275
+    },
+    {
+      "name": "v11_platform_foundation_20261116_160633",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "docker-validation-20261114-final.json",
+      "type": "file",
+      "bytes": 7825
+    },
+    {
+      "name": "v11_platform_foundation_20261117_114416",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "v11_platform_foundation_20261116_170258",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "m20-docker-Flat-Deeprobotics-M20-v0-20261113-161356-847898.json",
+      "type": "file",
+      "bytes": 2613
+    },
+    {
+      "name": "m20-docker-Flat-Deeprobotics-M20-v0-20261113-161015-915782.json",
+      "type": "file",
+      "bytes": 1022
+    },
+    {
+      "name": "python-check-20261113-161032.json",
+      "type": "file",
+      "bytes": 7560
+    },
+    {
+      "name": "check_sim_lab.py",
+      "type": "file",
+      "bytes": 324
+    },
+    {
+      "name": "v11_platform_foundation_20261116_165850",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "m20-docker-Rough-Deeprobotics-M20-v0-20261113-161745-130230.json",
+      "type": "file",
+      "bytes": 1112
+    },
+    {
+      "name": "check_m20_docker_gpu_v2.py",
+      "type": "file",
+      "bytes": 4470
+    },
+    {
+      "name": "v11_platform_foundation_20261116_161827",
+      "type": "directory",
+      "bytes": 4096
+    },
+    {
+      "name": "python-check-20261113-161504.json",
+      "type": "file",
+      "bytes": 3201
+    },
+    {
+      "name": "v11_platform_foundation_20261116_171230",
+      "type": "directory",
+      "bytes": 4096
+    }
+  ]
+}

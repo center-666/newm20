@@ -1,0 +1,23 @@
+{
+  "bundle": "C:\\Users\\zhongxin\\shixidoc\\DeepRobotics_M20\\M20_V11_HighPlatform_50_80cm_rough5cm_resume\\sim2sim_artifacts\\model_stride_creditfix_59999_20261124",
+  "run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_owned_B1_stride2_creditfix_resume50000_to60000_20261123_194713/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-23_12-09-25_stair_owned_B1_stride2_creditfix_resume50000_to60000_20261123_194713",
+  "job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_owned_B1_stride2_creditfix_resume50000_to60000_20261123_194713",
+  "iteration": 59999,
+  "checkpoint": "model_59999.pt",
+  "created_utc": "2026-11-24T07:58:17.139221+00:00",
+  "files": {
+    "checkpoint.pt": {
+      "sha256": "3b1d0c9a5106ca86186630094675e1319f2e9fcfb0f7508f417374b90d379145",
+      "bytes": 7946498
+    },
+    "env.yaml": {
+      "sha256": "62cdc7ffa3a9e00465b8f035e825589bd0b86f3d5c7b119e142c6010f0fda35f",
+      "bytes": 97010
+    },
+    "agent.yaml": {
+      "sha256": "1f507348e967e1a026875cd32d7732587351bd3f0cd0a08d8cb7ada04bd6a24b",
+      "bytes": 1172
+    }
+  },
+  "note": "Final saved model from stride credit-fix resume. Train run reached 60000 target; checkpoint is model_59999.pt."
+}

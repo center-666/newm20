@@ -1,0 +1,17 @@
+{
+  "last_iteration": "11929/12399",
+  "weights": {
+    "transition_first_swing_b2": "-1.5",
+    "transition_b1_placement": "0.25",
+    "transition_b1_load": "0.5",
+    "first_lead_l1": "2.0",
+    "transition_first_tread_bypass": "-0.75"
+  },
+  "events": [
+    "events.out.tfevents.1795173419.62a2b73a53c2.1.0"
+  ],
+  "latest_checkpoint": null,
+  "latest_sha": null,
+  "resume_source": true,
+  "agent_resume": true
+}

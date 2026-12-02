@@ -1,0 +1,13 @@
+{
+  "checked_local": "2026-11-20T12:23:36.692050+08:00",
+  "v11_cpu_tests": 110,
+  "episode_metric_tests": 3,
+  "all_passed": true,
+  "platform_hashes_unchanged": true,
+  "actor_dim": 63,
+  "critic_dim": 568,
+  "action_dim": 16,
+  "server_deployed": false,
+  "training_started_or_stopped": false,
+  "isaac_smoke_run": false
+}

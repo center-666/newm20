@@ -1,0 +1,9 @@
+{
+  "source_job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_platform_resume8000_20261119_153921",
+  "source_run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_platform_resume8000_20261119_153921/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-19_07-44-22_stair_platform_resume8000_20261119_153921",
+  "checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_platform_resume8000_20261119_153921/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-19_07-44-22_stair_platform_resume8000_20261119_153921/model_11400.pt",
+  "iteration": 11400,
+  "sha256": "5f52ef680295fb718076d9f9a593ea0a5ae6d644d9a3db3579b72ed5dd3ea462",
+  "bytes": 7946498,
+  "active": []
+}

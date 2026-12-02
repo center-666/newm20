@@ -1,0 +1,3051 @@
+0.0026
+          Episode_Reward/landing_center: 0.0000
+            Episode_Reward/landing_edge: 0.0000
+   Episode_Reward/world_forward_deficit: -0.0094
+  Episode_Reward/world_forward_progress: 0.6122
+  Episode_Reward/path_lateral_deviation: -0.1224
+      Episode_Reward/path_heading_error: -0.0441
+   Episode_Reward/non_wheel_leg_contact: -0.0031
+    Episode_Reward/non_wheel_leg_scrape: -0.0024
+            Episode_Reward/wheel_impact: -0.0010
+      Episode_Reward/stair_straightness: -0.0009
+     Episode_Reward/front_riser_contact: -0.0022
+              Curriculum/terrain_levels: 4.6714
+                  Curriculum/gait_level: 1.0000
+ Curriculum/terrain_tracking_score_mean: 0.7954
+Curriculum/terrain_forward_progress_score_mean: 0.8979
+Curriculum/terrain_platform_success_rate: 0.0139
+        Curriculum/terrain_move_up_rate: 0.6604
+      Curriculum/terrain_move_down_rate: 0.1992
+     Curriculum/v11_responsible_fl_rate: 0.7140
+     Curriculum/v11_responsible_fr_rate: 0.2860
+ Curriculum/v11_responsibility_tie_rate: 0.0000
+Curriculum/v11_front_mobility_gate_rate: 0.0722
+    Curriculum/v11_front_hipy_deviation: 0.4759
+    Curriculum/v11_front_knee_deviation: 0.5444
+        Curriculum/v11_front_hipy_share: 0.4709
+       Curriculum/v11_front_knee_excess: 0.0187
+  Curriculum/v11_front_knee_excess_rate: 0.0304
+       Curriculum/v11_front_hipy_escrow: 0.0186
+Curriculum/v11_front_upperleg_torso_angle: 1.2471
+Curriculum/v11_front_upperleg_parallel_cosine: 0.3091
+Curriculum/v11_front_riser_contact_rate: 0.0027
+Curriculum/v11_front_collision_event_rate: 0.0002
+Curriculum/v11_front_collision_latched_rate: 0.0002
+        Curriculum/v11_expected_fl_rate: 0.0003
+        Curriculum/v11_expected_fr_rate: 0.0009
+   Curriculum/v11_completed_risers_mean: 0.0012
+Curriculum/v11_alternation_compliance_rate: 0.0000
+Curriculum/v11_alternation_violation_rate: 1.1671
+Curriculum/v11_crossing_clearance_margin: 0.0655
+Curriculum/v11_post_first_collision_rate: 0.0308
+       Curriculum/v11_anchor_valid_rate: 0.0000
+    Curriculum/v11_anchor_support_steps: 0.0000
+       Curriculum/v11_clearance_surplus: 0.0000
+Curriculum/v11_confirmed_violation_rate: 0.0000
+      Curriculum/v11_target_active_rate: 0.1059
+     Curriculum/v11_eligible_wheel_rate: 0.1058
+          Curriculum/v11_clearance_rate: 0.0148
+           Curriculum/v11_crossing_rate: 0.1318
+            Curriculum/v11_support_rate: 0.0014
+Curriculum/v11_physical_completion_rate: 0.0000
+Curriculum/v11_rewarded_alternation_rate: 0.0000
+   Curriculum/v11_descent_target_active: 0.1027
+  Curriculum/v11_descent_front_complete: 0.0622
+   Curriculum/v11_descent_rear_complete: 0.0000
+Curriculum/v11_descent_completion_event: 0.0000
+Curriculum/v11_descent_rear_support_event_rate: 0.0000
+Curriculum/v11_descent_rear_follow_gap_steps: 0.0316
+ Curriculum/v11_descent_rear_roll_error: 0.0028
+Curriculum/v11_descent_three_plus_contact_rate: 0.6170
+          Curriculum/v11_turn_yaw_error: 0.2324
+           Curriculum/v11_turn_xy_speed: 0.1715
+       Curriculum/v11_turn_action_delta: 0.5395
+     Metrics/base_velocity/error_vel_xy: 0.3455
+    Metrics/base_velocity/error_vel_yaw: 0.3223
+           Metrics/base_velocity/base_z: 0.5906
+         Metrics/base_velocity/knee_pos: 0.7046
+           Episode_Termination/time_out: 0.8236
+    Episode_Termination/illegal_contact: 0.0140
+  Episode_Termination/bad_orientation_2: 0.0162
+Episode_Termination/front_riser_collision: 0.1464
+--------------------------------------------------------------------------------
+                         Iteration time: 2.87s
+                           Time elapsed: 08:18:04
+                                    ETA: 15:37:26
+
+################################################################################
+[1m                         Learning iteration 10409/30000                         [0m 
+
+                               Run name: v11_6d_env8192_fresh_30000
+                            Total steps: 2046689280 
+                       Steps per second: 68658 
+                        Collection time: 2.708s 
+                          Learning time: 0.156s 
+                        Mean value loss: 0.2999
+                    Mean surrogate loss: -0.0051
+                      Mean entropy loss: 9.6412
+                            Mean reward: 117.59
+                    Mean episode length: 924.69
+                        Mean action std: 0.45
+           Episode_Reward/is_terminated: -0.0007
+            Episode_Reward/lin_vel_z_l2: -0.0483
+           Episode_Reward/ang_vel_xy_l2: -0.0662
+     Episode_Reward/flat_orientation_l2: -0.0096
+        Episode_Reward/joint_torques_l2: -0.0623
+            Episode_Reward/joint_acc_l2: -0.0620
+        Episode_Reward/joint_pos_limits: -0.0012
+  Episode_Reward/hipx_joint_pos_penalty: -0.0932
+  Episode_Reward/hipy_joint_pos_penalty: -0.0463
+  Episode_Reward/knee_joint_pos_penalty: -0.0468
+            Episode_Reward/joint_mirror: -0.0702
+          Episode_Reward/action_rate_l2: -0.1004
+        Episode_Reward/action_smooth_l2: -0.3889
+      Episode_Reward/undesired_contacts: -0.0200
+          Episode_Reward/contact_forces: -0.0365
+    Episode_Reward/track_lin_vel_xy_exp: 4.2432
+     Episode_Reward/track_ang_vel_z_exp: 2.5829
+    Episode_Reward/feet_slide_ang_z_cmd: -0.0768
+             Episode_Reward/stand_still: -0.1659
+ Episode_Reward/bad_orientation_penalty: -0.0232
+      Episode_Reward/joint_acc_wheel_l2: -0.0670
+           Episode_Reward/landing_event: 0.0000
+   Episode_Reward/platform_exit_success: 0.0000
+      Episode_Reward/clearance_progress: 0.0000
+   Episode_Reward/descent_step_complete: 0.0000
+Episode_Reward/descent_rear_follow_delay: -0.0000
+Episode_Reward/descent_rear_roll_consistency: -0.0004
+       Episode_Reward/pure_yaw_xy_drift: -0.0071
+Episode_Reward/front_hipy_participation_settlement: 0.0000
+       Episode_Reward/front_knee_excess: -0.0029
+          Episode_Reward/landing_center: 0.0000
+            Episode_Reward/landing_edge: 0.0000
+   Episode_Reward/world_forward_deficit: -0.0128
+  Episode_Reward/world_forward_progress: 0.6847
+  Episode_Reward/path_lateral_deviation: -0.1371
+      Episode_Reward/path_heading_error: -0.0500
+   Episode_Reward/non_wheel_leg_contact: -0.0043
+    Episode_Reward/non_wheel_leg_scrape: -0.0028
+            Episode_Reward/wheel_impact: -0.0012
+      Episode_Reward/stair_straightness: -0.0009
+     Episode_Reward/front_riser_contact: -0.0021
+              Curriculum/terrain_levels: 4.6723
+                  Curriculum/gait_level: 1.0000
+ Curriculum/terrain_tracking_score_mean: 0.8403
+Curriculum/terrain_forward_progress_score_mean: 0.8564
+Curriculum/terrain_platform_success_rate: 0.0000
+        Curriculum/terrain_move_up_rate: 0.6966
+      Curriculum/terrain_move_down_rate: 0.1196
+     Curriculum/v11_responsible_fl_rate: 0.7140
+     Curriculum/v11_responsible_fr_rate: 0.2860
+ Curriculum/v11_responsibility_tie_rate: 0.0000
+Curriculum/v11_front_mobility_gate_rate: 0.0737
+    Curriculum/v11_front_hipy_deviation: 0.4756
+    Curriculum/v11_front_knee_deviation: 0.5438
+        Curriculum/v11_front_hipy_share: 0.4702
+       Curriculum/v11_front_knee_excess: 0.0192
+  Curriculum/v11_front_knee_excess_rate: 0.0313
+       Curriculum/v11_front_hipy_escrow: 0.0191
+Curriculum/v11_front_upperleg_torso_angle: 1.2487
+Curriculum/v11_front_upperleg_parallel_cosine: 0.3080
+Curriculum/v11_front_riser_contact_rate: 0.0025
+Curriculum/v11_front_collision_event_rate: 0.0001
+Curriculum/v11_front_collision_latched_rate: 0.0001
+        Curriculum/v11_expected_fl_rate: 0.0002
+        Curriculum/v11_expected_fr_rate: 0.0008
+   Curriculum/v11_completed_risers_mean: 0.0010
+Curriculum/v11_alternation_compliance_rate: 0.0000
+Curriculum/v11_alternation_violation_rate: 1.1671
+Curriculum/v11_crossing_clearance_margin: 0.0655
+Curriculum/v11_post_first_collision_rate: 0.0308
+       Curriculum/v11_anchor_valid_rate: 0.0000
+    Curriculum/v11_anchor_support_steps: 0.0003
+       Curriculum/v11_clearance_surplus: 0.0000
+Curriculum/v11_confirmed_violation_rate: 0.0000
+      Curriculum/v11_target_active_rate: 0.1076
+     Curriculum/v11_eligible_wheel_rate: 0.1076
+          Curriculum/v11_clearance_rate: 0.0133
+           Curriculum/v11_crossing_rate: 0.1327
+            Curriculum/v11_support_rate: 0.0017
+Curriculum/v11_physical_completion_rate: 0.0000
+Curriculum/v11_rewarded_alternation_rate: 0.0000
+   Curriculum/v11_descent_target_active: 0.1020
+  Curriculum/v11_descent_front_complete: 0.0640
+   Curriculum/v11_descent_rear_complete: 0.0000
+Curriculum/v11_descent_completion_event: 0.0000
+Curriculum/v11_descent_rear_support_event_rate: 0.0000
+Curriculum/v11_descent_rear_follow_gap_steps: 0.0382
+ Curriculum/v11_descent_rear_roll_error: 0.0032
+Curriculum/v11_descent_three_plus_contact_rate: 0.6214
+          Curriculum/v11_turn_yaw_error: 0.2333
+           Curriculum/v11_turn_xy_speed: 0.1708
+       Curriculum/v11_turn_action_delta: 0.5371
+     Metrics/base_velocity/error_vel_xy: 0.3851
+    Metrics/base_velocity/error_vel_yaw: 0.3438
+           Metrics/base_velocity/base_z: 0.5514
+         Metrics/base_velocity/knee_pos: 0.7077
+           Episode_Termination/time_out: 0.8242
+    Episode_Termination/illegal_contact: 0.0141
+  Episode_Termination/bad_orientation_2: 0.0163
+Episode_Termination/front_riser_collision: 0.1457
+--------------------------------------------------------------------------------
+                         Iteration time: 2.86s
+                           Time elapsed: 08:18:07
+                                    ETA: 15:37:23
+
+################################################################################
+[1m                         Learning iteration 10410/30000                         [0m 
+
+                               Run name: v11_6d_env8192_fresh_30000
+                            Total steps: 2046885888 
+                       Steps per second: 68242 
+                        Collection time: 2.726s 
+                          Learning time: 0.155s 
+                        Mean value loss: 0.3583
+                    Mean surrogate loss: -0.0060
+                      Mean entropy loss: 9.6475
+                            Mean reward: 113.84
+                    Mean episode length: 901.56
+                        Mean action std: 0.45
+           Episode_Reward/is_terminated: -0.0009
+            Episode_Reward/lin_vel_z_l2: -0.0432
+           Episode_Reward/ang_vel_xy_l2: -0.0603
+     Episode_Reward/flat_orientation_l2: -0.0097
+        Episode_Reward/joint_torques_l2: -0.0577
+            Episode_Reward/joint_acc_l2: -0.0530
+        Episode_Reward/joint_pos_limits: -0.0013
+  Episode_Reward/hipx_joint_pos_penalty: -0.0803
+  Episode_Reward/hipy_joint_pos_penalty: -0.0485
+  Episode_Reward/knee_joint_pos_penalty: -0.0474
+            Episode_Reward/joint_mirror: -0.0676
+          Episode_Reward/action_rate_l2: -0.0931
+        Episode_Reward/action_smooth_l2: -0.3653
+      Episode_Reward/undesired_contacts: -0.0296
+          Episode_Reward/contact_forces: -0.0314
+    Episode_Reward/track_lin_vel_xy_exp: 4.0649
+     Episode_Reward/track_ang_vel_z_exp: 2.4685
+    Episode_Reward/feet_slide_ang_z_cmd: -0.0563
+             Episode_Reward/stand_still: -0.1413
+ Episode_Reward/bad_orientation_penalty: -0.0129
+      Episode_Reward/joint_acc_wheel_l2: -0.0626
+           Episode_Reward/landing_event: 0.0000
+   Episode_Reward/platform_exit_success: 0.0000
+      Episode_Reward/clearance_progress: 0.0000
+   Episode_Reward/descent_step_complete: 0.0000
+Episode_Reward/descent_rear_follow_delay: -0.0000
+Episode_Reward/descent_rear_roll_consistency: -0.0006
+       Episode_Reward/pure_yaw_xy_drift: -0.0059
+Episode_Reward/front_hipy_participation_settlement: 0.0000
+       Episode_Reward/front_knee_excess: -0.0032
+          Episode_Reward/landing_center: 0.0000
+            Episode_Reward/landing_edge: 0.0000
+   Episode_Reward/world_forward_deficit: -0.0121
+  Episode_Reward/world_forward_progress: 0.7631
+  Episode_Reward/path_lateral_deviation: -0.1682
+      Episode_Reward/path_heading_error: -0.0612
+   Episode_Reward/non_wheel_leg_contact: -0.0036
+    Episode_Reward/non_wheel_leg_scrape: -0.0036
+            Episode_Reward/wheel_impact: -0.0015
+      Episode_Reward/stair_straightness: -0.0011
+     Episode_Reward/front_riser_contact: -0.0021
+              Curriculum/terrain_levels: 4.6731
+                  Curriculum/gait_level: 1.0000
+ Curriculum/terrain_tracking_score_mean: 0.8043
+Curriculum/terrain_forward_progress_score_mean: 0.8956
+Curriculum/terrain_platform_success_rate: 0.0000
+        Curriculum/terrain_move_up_rate: 0.6405
+      Curriculum/terrain_move_down_rate: 0.1841
+     Curriculum/v11_responsible_fl_rate: 0.7140
+     Curriculum/v11_responsible_fr_rate: 0.2860
+ Curriculum/v11_responsibility_tie_rate: 0.0000
+Curriculum/v11_front_mobility_gate_rate: 0.0772
+    Curriculum/v11_front_hipy_deviation: 0.4764
+    Curriculum/v11_front_knee_deviation: 0.5397
+        Curriculum/v11_front_hipy_share: 0.4721
+       Curriculum/v11_front_knee_excess: 0.0195
+  Curriculum/v11_front_knee_excess_rate: 0.0321
+       Curriculum/v11_front_hipy_escrow: 0.0201
+Curriculum/v11_front_upperleg_torso_angle: 1.2480
+Curriculum/v11_front_upperleg_parallel_cosine: 0.3082
+Curriculum/v11_front_riser_contact_rate: 0.0027
+Curriculum/v11_front_collision_event_rate: 0.0002
+Curriculum/v11_front_collision_latched_rate: 0.0002
+        Curriculum/v11_expected_fl_rate: 0.0003
+        Curriculum/v11_expected_fr_rate: 0.0008
+   Curriculum/v11_completed_risers_mean: 0.0011
+Curriculum/v11_alternation_compliance_rate: 0.0000
+Curriculum/v11_alternation_violation_rate: 1.1671
+Curriculum/v11_crossing_clearance_margin: 0.0655
+Curriculum/v11_post_first_collision_rate: 0.0308
+       Curriculum/v11_anchor_valid_rate: 0.0001
+    Curriculum/v11_anchor_support_steps: 0.0010
+       Curriculum/v11_clearance_surplus: 0.0000
+Curriculum/v11_confirmed_violation_rate: 0.0000
+      Curriculum/v11_target_active_rate: 0.1087
+     Curriculum/v11_eligible_wheel_rate: 0.1087
+          Curriculum/v11_clearance_rate: 0.0156
+           Curriculum/v11_crossing_rate: 0.1356
+            Curriculum/v11_support_rate: 0.0016
+Curriculum/v11_physical_completion_rate: 0.0000
+Curriculum/v11_rewarded_alternation_rate: 0.0000
+   Curriculum/v11_descent_target_active: 0.1015
+  Curriculum/v11_descent_front_complete: 0.0666
+   Curriculum/v11_descent_rear_complete: 0.0000
+Curriculum/v11_descent_completion_event: 0.0000
+Curriculum/v11_descent_rear_support_event_rate: 0.0000
+Curriculum/v11_descent_rear_follow_gap_steps: 0.0520
+ Curriculum/v11_descent_rear_roll_error: 0.0037
+Curriculum/v11_descent_three_plus_contact_rate: 0.6198
+          Curriculum/v11_turn_yaw_error: 0.2333
+           Curriculum/v11_turn_xy_speed: 0.1742
+       Curriculum/v11_turn_action_delta: 0.5380
+     Metrics/base_velocity/error_vel_xy: 0.3555
+    Metrics/base_velocity/error_vel_yaw: 0.3203
+           Metrics/base_velocity/base_z: 0.5760
+         Metrics/base_velocity/knee_pos: 0.7160
+           Episode_Termination/time_out: 0.8248
+    Episode_Termination/illegal_contact: 0.0143
+  Episode_Termination/bad_orientation_2: 0.0162
+Episode_Termination/front_riser_collision: 0.1449
+--------------------------------------------------------------------------------
+                         Iteration time: 2.88s
+                           Time elapsed: 08:18:10
+                                    ETA: 15:37:20
+
+################################################################################
+[1m                         Learning iteration 10411/30000                         [0m 
+
+                               Run name: v11_6d_env8192_fresh_30000
+                            Total steps: 2047082496 
+                       Steps per second: 67879 
+                        Collection time: 2.742s 
+                          Learning time: 0.155s 
+                        Mean value loss: 0.3249
+                    Mean surrogate loss: -0.0062
+                      Mean entropy loss: 9.6578
+                            Mean reward: 113.92
+                    Mean episode length: 910.80
+                        Mean action std: 0.45
+           Episode_Reward/is_terminated: -0.0011
+            Episode_Reward/lin_vel_z_l2: -0.0453
+           Episode_Reward/ang_vel_xy_l2: -0.0637
+     Episode_Reward/flat_orientation_l2: -0.0104
+        Episode_Reward/joint_torques_l2: -0.0630
+            Episode_Reward/joint_acc_l2: -0.0594
+        Episode_Reward/joint_pos_limits: -0.0012
+  Episode_Reward/hipx_joint_pos_penalty: -0.0819
+  Episode_Reward/hipy_joint_pos_penalty: -0.0546
+  Episode_Reward/knee_joint_pos_penalty: -0.0499
+            Episode_Reward/joint_mirror: -0.0690
+          Episode_Reward/action_rate_l2: -0.0955
+        Episode_Reward/action_smooth_l2: -0.3674
+      Episode_Reward/undesired_contacts: -0.0297
+          Episode_Reward/contact_forces: -0.0354
+    Episode_Reward/track_lin_vel_xy_exp: 4.0370
+     Episode_Reward/track_ang_vel_z_exp: 2.4635
+    Episode_Reward/feet_slide_ang_z_cmd: -0.0601
+             Episode_Reward/stand_still: -0.1133
+ Episode_Reward/bad_orientation_penalty: -0.0437
+      Episode_Reward/joint_acc_wheel_l2: -0.0637
+           Episode_Reward/landing_event: 0.0000
+   Episode_Reward/platform_exit_success: 0.0000
+      Episode_Reward/clearance_progress: 0.0000
+   Episode_Reward/descent_step_complete: 0.0000
+Episode_Reward/descent_rear_follow_delay: -0.0000
+Episode_Reward/descent_rear_roll_consistency: -0.0007
+       Episode_Reward/pure_yaw_xy_drift: -0.0056
+Episode_Reward/front_hipy_participation_settlement: 0.0000
+       Episode_Reward/front_knee_excess: -0.0038
+          Episode_Reward/landing_center: 0.0000
+            Episode_Reward/landing_edge: 0.0000
+   Episode_Reward/world_forward_deficit: -0.0129
+  Episode_Reward/world_forward_progress: 0.8799
+  Episode_Reward/path_lateral_deviation: -0.1826
+      Episode_Reward/path_heading_error: -0.0637
+   Episode_Reward/non_wheel_leg_contact: -0.0055
+    Episode_Reward/non_wheel_leg_scrape: -0.0040
+            Episode_Reward/wheel_impact: -0.0020
+      Episode_Reward/stair_straightness: -0.0013
+     Episode_Reward/front_riser_contact: -0.0025
+              Curriculum/terrain_levels: 4.6732
+                  Curriculum/gait_level: 1.0000
+ Curriculum/terrain_tracking_score_mean: 0.8000
+Curriculum/terrain_forward_progress_score_mean: 0.9164
+Curriculum/terrain_platform_success_rate: 0.0000
+        Curriculum/terrain_move_up_rate: 0.6293
+      Curriculum/terrain_move_down_rate: 0.2211
+     Curriculum/v11_responsible_fl_rate: 0.7140
+     Curriculum/v11_responsible_fr_rate: 0.2860
+ Curriculum/v11_responsibility_tie_rate: 0.0000
+Curriculum/v11_front_mobility_gate_rate: 0.0743
+    Curriculum/v11_front_hipy_deviation: 0.4793
+    Curriculum/v11_front_knee_deviation: 0.5415
+        Curriculum/v11_front_hipy_share: 0.4729
+       Curriculum/v11_front_knee_excess: 0.0189
+  Curriculum/v11_front_knee_excess_rate: 0.0311
+       Curriculum/v11_front_hipy_escrow: 0.0198
+Curriculum/v11_front_upperleg_torso_angle: 1.2514
+Curriculum/v11_front_upperleg_parallel_cosine: 0.3056
+Curriculum/v11_front_riser_contact_rate: 0.0027
+Curriculum/v11_front_collision_event_rate: 0.0001
+Curriculum/v11_front_collision_latched_rate: 0.0001
+        Curriculum/v11_expected_fl_rate: 0.0003
+        Curriculum/v11_expected_fr_rate: 0.0011
+   Curriculum/v11_completed_risers_mean: 0.0014
+Curriculum/v11_alternation_compliance_rate: 0.0000
+Curriculum/v11_alternation_violation_rate: 1.1671
+Curriculum/v11_crossing_clearance_margin: 0.0655
+Curriculum/v11_post_first_collision_rate: 0.0308
+       Curriculum/v11_anchor_valid_rate: 0.0000
+    Curriculum/v11_anchor_support_steps: 0.0002
+       Curriculum/v11_clearance_surplus: 0.0000
+Curriculum/v11_confirmed_violation_rate: 0.0000
+      Curriculum/v11_target_active_rate: 0.1057
+     Curriculum/v11_eligible_wheel_rate: 0.1056
+          Curriculum/v11_clearance_rate: 0.0146
+           Curriculum/v11_crossing_rate: 0.1346
+            Curriculum/v11_support_rate: 0.0015
+Curriculum/v11_physical_completion_rate: 0.0000
+Curriculum/v11_rewarded_alternation_rate: 0.0000
+   Curriculum/v11_descent_target_active: 0.1026
+  Curriculum/v11_descent_front_complete: 0.0660
+   Curriculum/v11_descent_rear_complete: 0.0000
+Curriculum/v11_descent_completion_event: 0.0000
+Curriculum/v11_descent_rear_support_event_rate: 0.0000
+Curriculum/v11_descent_rear_follow_gap_steps: 0.0499
+ Curriculum/v11_descent_rear_roll_error: 0.0034
+Curriculum/v11_descent_three_plus_contact_rate: 0.6181
+          Curriculum/v11_turn_yaw_error: 0.2256
+           Curriculum/v11_turn_xy_speed: 0.1874
+       Curriculum/v11_turn_action_delta: 0.5386
+     Metrics/base_velocity/error_vel_xy: 0.3713
+    Metrics/base_velocity/error_vel_yaw: 0.3242
+           Metrics/base_velocity/base_z: 0.6269
+         Metrics/base_velocity/knee_pos: 0.7530
+           Episode_Termination/time_out: 0.8254
+    Episode_Termination/illegal_contact: 0.0145
+  Episode_Termination/bad_orientation_2: 0.0163
+Episode_Termination/front_riser_collision: 0.1441
+--------------------------------------------------------------------------------
+                         Iteration time: 2.90s
+                           Time elapsed: 08:18:13
+                                    ETA: 15:37:17
+
+################################################################################
+[1m                         Learning iteration 10412/30000                         [0m 
+
+                               Run name: v11_6d_env8192_fresh_30000
+                            Total steps: 2047279104 
+                       Steps per second: 68191 
+                        Collection time: 2.728s 
+                          Learning time: 0.155s 
+                        Mean value loss: 0.2871
+                    Mean surrogate loss: -0.0057
+                      Mean entropy loss: 9.6645
+                            Mean reward: 114.35
+                    Mean episode length: 894.66
+                        Mean action std: 0.45
+           Episode_Reward/is_terminated: -0.0010
+            Episode_Reward/lin_vel_z_l2: -0.0369
+           Episode_Reward/ang_vel_xy_l2: -0.0563
+     Episode_Reward/flat_orientation_l2: -0.0084
+        Episode_Reward/joint_torques_l2: -0.0544
+            Episode_Reward/joint_acc_l2: -0.0459
+        Episode_Reward/joint_pos_limits: -0.0010
+  Episode_Reward/hipx_joint_pos_penalty: -0.0787
+  Episode_Reward/hipy_joint_pos_penalty: -0.0425
+  Episode_Reward/knee_joint_pos_penalty: -0.0414
+            Episode_Reward/joint_mirror: -0.0631
+          Episode_Reward/action_rate_l2: -0.0883
+        Episode_Reward/action_smooth_l2: -0.3502
+      Episode_Reward/undesired_contacts: -0.0245
+          Episode_Reward/contact_forces: -0.0306
+    Episode_Reward/track_lin_vel_xy_exp: 3.9549
+     Episode_Reward/track_ang_vel_z_exp: 2.3883
+    Episode_Reward/feet_slide_ang_z_cmd: -0.0601
+             Episode_Reward/stand_still: -0.1398
+ Episode_Reward/bad_orientation_penalty: -0.0310
+      Episode_Reward/joint_acc_wheel_l2: -0.0514
+           Episode_Reward/landing_event: 0.0000
+   Episode_Reward/platform_exit_success: 0.0000
+      Episode_Reward/clearance_progress: 0.0000
+   Episode_Reward/descent_step_complete: 0.0000
+Episode_Reward/descent_rear_follow_delay: -0.0001
+Episode_Reward/descent_rear_roll_consistency: -0.0006
+       Episode_Reward/pure_yaw_xy_drift: -0.0057
+Episode_Reward/front_hipy_participation_settlement: 0.0000
+       Episode_Reward/front_knee_excess: -0.0027
+          Episode_Reward/landing_center: 0.0000
+            Episode_Reward/landing_edge: 0.0000
+   Episode_Reward/world_forward_deficit: -0.0125
+  Episode_Reward/world_forward_progress: 0.7282
+  Episode_Reward/path_lateral_deviation: -0.1343
+      Episode_Reward/path_heading_error: -0.0413
+   Episode_Reward/non_wheel_leg_contact: -0.0067
+    Episode_Reward/non_wheel_leg_scrape: -0.0041
+            Episode_Reward/wheel_impact: -0.0013
+      Episode_Reward/stair_straightness: -0.0010
+     Episode_Reward/front_riser_contact: -0.0020
+              Curriculum/terrain_levels: 4.6736
+                  Curriculum/gait_level: 1.0000
+ Curriculum/terrain_tracking_score_mean: 0.7819
+Curriculum/terrain_forward_progress_score_mean: 0.8879
+Curriculum/terrain_platform_success_rate: 0.0417
+        Curriculum/terrain_move_up_rate: 0.5873
+      Curriculum/terrain_move_down_rate: 0.2067
+     Curriculum/v11_responsible_fl_rate: 0.7140
+     Curriculum/v11_responsible_fr_rate: 0.2860
+ Curriculum/v11_responsibility_tie_rate: 0.0000
+Curriculum/v11_front_mobility_gate_rate: 0.0728
+    Curriculum/v11_front_hipy_deviation: 0.4859
+    Curriculum/v11_front_knee_deviation: 0.5357
+        Curriculum/v11_front_hipy_share: 0.4774
+       Curriculum/v11_front_knee_excess: 0.0183
+  Curriculum/v11_front_knee_excess_rate: 0.0299
+       Curriculum/v11_front_hipy_escrow: 0.0189
+Curriculum/v11_front_upperleg_torso_angle: 1.2467
+Curriculum/v11_front_upperleg_parallel_cosine: 0.3097
+Curriculum/v11_front_riser_contact_rate: 0.0025
+Curriculum/v11_front_collision_event_rate: 0.0002
+Curriculum/v11_front_collision_latched_rate: 0.0002
+        Curriculum/v11_expected_fl_rate: 0.0002
+        Curriculum/v11_expected_fr_rate: 0.0009
+   Curriculum/v11_completed_risers_mean: 0.0012
+Curriculum/v11_alternation_compliance_rate: 0.0000
+Curriculum/v11_alternation_violation_rate: 1.1671
+Curriculum/v11_crossing_clearance_margin: 0.0655
+Curriculum/v11_post_first_collision_rate: 0.0308
+       Curriculum/v11_anchor_valid_rate: 0.0000
+    Curriculum/v11_anchor_support_steps: 0.0000
+       Curriculum/v11_clearance_surplus: 0.0000
+Curriculum/v11_confirmed_violation_rate: 0.0000
+      Curriculum/v11_target_active_rate: 0.1027
+     Curriculum/v11_eligible_wheel_rate: 0.1027
+          Curriculum/v11_clearance_rate: 0.0145
+           Curriculum/v11_crossing_rate: 0.1314
+            Curriculum/v11_support_rate: 0.0011
+Curriculum/v11_physical_completion_rate: 0.0000
+Curriculum/v11_rewarded_alternation_rate: 0.0000
+   Curriculum/v11_descent_target_active: 0.1059
+  Curriculum/v11_descent_front_complete: 0.0666
+   Curriculum/v11_descent_rear_complete: 0.0000
+Curriculum/v11_descent_completion_event: 0.0000
+Curriculum/v11_descent_rear_support_event_rate: 0.0000
+Curriculum/v11_descent_rear_follow_gap_steps: 0.0586
+ Curriculum/v11_descent_rear_roll_error: 0.0039
+Curriculum/v11_descent_three_plus_contact_rate: 0.6200
+          Curriculum/v11_turn_yaw_error: 0.2294
+           Curriculum/v11_turn_xy_speed: 0.1758
+       Curriculum/v11_turn_action_delta: 0.5403
+     Metrics/base_velocity/error_vel_xy: 0.3302
+    Metrics/base_velocity/error_vel_yaw: 0.3039
+           Metrics/base_velocity/base_z: 0.5886
+         Metrics/base_velocity/knee_pos: 0.7158
+           Episode_Termination/time_out: 0.8239
+    Episode_Termination/illegal_contact: 0.0152
+  Episode_Termination/bad_orientation_2: 0.0169
+Episode_Termination/front_riser_collision: 0.1442
+--------------------------------------------------------------------------------
+                         Iteration time: 2.88s
+                           Time elapsed: 08:18:15
+                                    ETA: 15:37:14
+
+################################################################################
+[1m                         Learning iteration 10413/30000                         [0m 
+
+                               Run name: v11_6d_env8192_fresh_30000
+                            Total steps: 2047475712 
+                       Steps per second: 68547 
+                        Collection time: 2.713s 
+                          Learning time: 0.155s 
+                        Mean value loss: 0.3239
+                    Mean surrogate loss: -0.0059
+                      Mean entropy loss: 9.6626
+                            Mean reward: 115.14
+                    Mean episode length: 898.13
+                        Mean action std: 0.45
+           Episode_Reward/is_terminated: -0.0012
+            Episode_Reward/lin_vel_z_l2: -0.0453
+           Episode_Reward/ang_vel_xy_l2: -0.0616
+     Episode_Reward/flat_orientation_l2: -0.0081
+        Episode_Reward/joint_torques_l2: -0.0574
+            Episode_Reward/joint_acc_l2: -0.0538
+        Episode_Reward/joint_pos_limits: -0.0010
+  Episode_Reward/hipx_joint_pos_penalty: -0.0825
+  Episode_Reward/hipy_joint_pos_penalty: -0.0467
+  Episode_Reward/knee_joint_pos_penalty: -0.0458
+            Episode_Reward/joint_mirror: -0.0652
+          Episode_Reward/action_rate_l2: -0.0940
+        Episode_Reward/action_smooth_l2: -0.3647
+      Episode_Reward/undesired_contacts: -0.0182
+          Episode_Reward/contact_forces: -0.0329
+    Episode_Reward/track_lin_vel_xy_exp: 4.0029
+     Episode_Reward/track_ang_vel_z_exp: 2.4203
+    Episode_Reward/feet_slide_ang_z_cmd: -0.0965
+             Episode_Reward/stand_still: -0.1678
+ Episode_Reward/bad_orientation_penalty: -0.0294
+      Episode_Reward/joint_acc_wheel_l2: -0.0615
+           Episode_Reward/landing_event: 0.0000
+   Episode_Reward/platform_exit_success: 0.0000
+      Episode_Reward/clearance_progress: 0.0000
+   Episode_Reward/descent_step_complete: 0.0000
+Episode_Reward/descent_rear_follow_delay: 0.0000
+Episode_Reward/descent_rear_roll_consistency: -0.0006
+       Episode_Reward/pure_yaw_xy_drift: -0.0093
+Episode_Reward/front_hipy_participation_settlement: 0.0000
+       Episode_Reward/front_knee_excess: -0.0029
+          Episode_Reward/landing_center: 0.0000
+            Episode_Reward/landing_edge: 0.0000
+   Episode_Reward/world_forward_deficit: -0.0113
+  Episode_Reward/world_forward_progress: 0.5834
+  Episode_Reward/path_lateral_deviation: -0.1397
+      Episode_Reward/path_heading_error: -0.0454
+   Episode_Reward/non_wheel_leg_contact: -0.0040
+    Episode_Reward/non_wheel_leg_scrape: -0.0035
+            Episode_Reward/wheel_impact: -0.0013
+      Episode_Reward/stair_straightness: -0.0009
+     Episode_Reward/front_riser_contact: -0.0028
+              Curriculum/terrain_levels: 4.6691
+                  Curriculum/gait_level: 1.0000
+ Curriculum/terrain_tracking_score_mean: 0.7911
+Curriculum/terrain_forward_progress_score_mean: 0.7681
+Curriculum/terrain_platform_success_rate: 0.0000
+        Curriculum/terrain_move_up_rate: 0.6718
+      Curriculum/terrain_move_down_rate: 0.2299
+     Curriculum/v11_responsible_fl_rate: 0.7140
+     Curriculum/v11_responsible_fr_rate: 0.2860
+ Curriculum/v11_responsibility_tie_rate: 0.0000
+Curriculum/v11_front_mobility_gate_rate: 0.0740
+    Curriculum/v11_front_hipy_deviation: 0.4864
+    Curriculum/v11_front_knee_deviation: 0.5387
+        Curriculum/v11_front_hipy_share: 0.4772
+       Curriculum/v11_front_knee_excess: 0.0185
+  Curriculum/v11_front_knee_excess_rate: 0.0306
+       Curriculum/v11_front_hipy_escrow: 0.0191
+Curriculum/v11_front_upperleg_torso_angle: 1.2450
+Curriculum/v11_front_upperleg_parallel_cosine: 0.3113
+Curriculum/v11_front_riser_contact_rate: 0.0027
+Curriculum/v11_front_collision_event_rate: 0.0002
+Curriculum/v11_front_collision_latched_rate: 0.0002
+        Curriculum/v11_expected_fl_rate: 0.0003
+        Curriculum/v11_expected_fr_rate: 0.0009
+   Curriculum/v11_completed_risers_mean: 0.0011
+Curriculum/v11_alternation_compliance_rate: 0.0000
+Curriculum/v11_alternation_violation_rate: 1.1672
+Curriculum/v11_crossing_clearance_margin: 0.0655
+Curriculum/v11_post_first_collision_rate: 0.0308
+       Curriculum/v11_anchor_valid_rate: 0.0000
+    Curriculum/v11_anchor_support_steps: 0.0000
+       Curriculum/v11_clearance_surplus: 0.0000
+Curriculum/v11_confirmed_violation_rate: 0.0000
+      Curriculum/v11_target_active_rate: 0.1029
+     Curriculum/v11_eligible_wheel_rate: 0.1029
+          Curriculum/v11_clearance_rate: 0.0151
+           Curriculum/v11_crossing_rate: 0.1316
+            Curriculum/v11_support_rate: 0.0013
+Curriculum/v11_physical_completion_rate: 0.0000
+Curriculum/v11_rewarded_alternation_rate: 0.0000
+   Curriculum/v11_descent_target_active: 0.1067
+  Curriculum/v11_descent_front_complete: 0.0656
+   Curriculum/v11_descent_rear_complete: 0.0000
+Curriculum/v11_descent_completion_event: 0.0000
+Curriculum/v11_descent_rear_support_event_rate: 0.0000
+Curriculum/v11_descent_rear_follow_gap_steps: 0.0526
+ Curriculum/v11_descent_rear_roll_error: 0.0039
+Curriculum/v11_descent_three_plus_contact_rate: 0.6202
+          Curriculum/v11_turn_yaw_error: 0.2251
+           Curriculum/v11_turn_xy_speed: 0.1710
+       Curriculum/v11_turn_action_delta: 0.5383
+     Metrics/base_velocity/error_vel_xy: 0.3477
+    Metrics/base_velocity/error_vel_yaw: 0.3226
+           Metrics/base_velocity/base_z: 0.5851
+         Metrics/base_velocity/knee_pos: 0.6921
+           Episode_Termination/time_out: 0.8232
+    Episode_Termination/illegal_contact: 0.0154
+  Episode_Termination/bad_orientation_2: 0.0168
+Episode_Termination/front_riser_collision: 0.1448
+--------------------------------------------------------------------------------
+                         Iteration time: 2.87s
+                           Time elapsed: 08:18:18
+                                    ETA: 15:37:11
+
+################################################################################
+[1m                         Learning iteration 10414/30000                         [0m 
+
+                               Run name: v11_6d_env8192_fresh_30000
+                            Total steps: 2047672320 
+                       Steps per second: 68386 
+                        Collection time: 2.720s 
+                          Learning time: 0.155s 
+                        Mean value loss: 0.2707
+                    Mean surrogate loss: -0.0063
+                      Mean entropy loss: 9.6640
+                            Mean reward: 104.26
+                    Mean episode length: 857.79
+                        Mean action std: 0.45
+           Episode_Reward/is_terminated: -0.0008
+            Episode_Reward/lin_vel_z_l2: -0.0492
+           Episode_Reward/ang_vel_xy_l2: -0.0673
+     Episode_Reward/flat_orientation_l2: -0.0085
+        Episode_Reward/joint_torques_l2: -0.0620
+            Episode_Reward/joint_acc_l2: -0.0640
+        Episode_Reward/joint_pos_limits: -0.0012
+  Episode_Reward/hipx_joint_pos_penalty: -0.0904
+  Episode_Reward/hipy_joint_pos_penalty: -0.0497
+  Episode_Reward/knee_joint_pos_penalty: -0.0478
+            Episode_Reward/joint_mirror: -0.0670
+          Episode_Reward/action_rate_l2: -0.0991
+        Episode_Reward/action_smooth_l2: -0.3777
+      Episode_Reward/undesired_contacts: -0.0313
+          Episode_Reward/contact_forces: -0.0336
+    Episode_Reward/track_lin_vel_xy_exp: 4.0423
+     Episode_Reward/track_ang_vel_z_exp: 2.4760
+    Episode_Reward/feet_slide_ang_z_cmd: -0.0474
+             Episode_Reward/stand_still: -0.1263
+ Episode_Reward/bad_orientation_penalty: -0.0146
+      Episode_Reward/joint_acc_wheel_l2: -0.0685
+           Episode_Reward/landing_event: 0.0000
+   Episode_Reward/platform_exit_success: 0.0000
+      Episode_Reward/clearance_progress: 0.0000
+   Episode_Reward/descent_step_complete: 0.0000
+Episode_Reward/descent_rear_follow_delay: -0.0000
+Episode_Reward/descent_rear_roll_consistency: -0.0005
+       Episode_Reward/pure_yaw_xy_drift: -0.0045
+Episode_Reward/front_hipy_participation_settlement: 0.0000
+       Episode_Reward/front_knee_excess: -0.0027
+          Episode_Reward/landing_center: 0.0000
+            Episode_Reward/landing_edge: 0.0000
+   Episode_Reward/world_forward_deficit: -0.0071
+  Episode_Reward/world_forward_progress: 0.6134
+  Episode_Reward/path_lateral_deviation: -0.1372
+      Episode_Reward/path_heading_error: -0.0560
+   Episode_Reward/non_wheel_leg_contact: -0.0043
+    Episode_Reward/non_wheel_leg_scrape: -0.0027
+            Episode_Reward/wheel_impact: -0.0013
+      Episode_Reward/stair_straightness: -0.0009
+     Episode_Reward/front_riser_contact: -0.0026
+              Curriculum/terrain_levels: 4.6695
+                  Curriculum/gait_level: 1.0000
+ Curriculum/terrain_tracking_score_mean: 0.8017
+Curriculum/terrain_forward_progress_score_mean: 0.8787
+Curriculum/terrain_platform_success_rate: 0.0417
+        Curriculum/terrain_move_up_rate: 0.7145
+      Curriculum/terrain_move_down_rate: 0.1640
+     Curriculum/v11_responsible_fl_rate: 0.7140
+     Curriculum/v11_responsible_fr_rate: 0.2860
+ Curriculum/v11_responsibility_tie_rate: 0.0000
+Curriculum/v11_front_mobility_gate_rate: 0.0701
+    Curriculum/v11_front_hipy_deviation: 0.4888
+    Curriculum/v11_front_knee_deviation: 0.5380
+        Curriculum/v11_front_hipy_share: 0.4798
+       Curriculum/v11_front_knee_excess: 0.0176
+  Curriculum/v11_front_knee_excess_rate: 0.0290
+       Curriculum/v11_front_hipy_escrow: 0.0184
+Curriculum/v11_front_upperleg_torso_angle: 1.2521
+Curriculum/v11_front_upperleg_parallel_cosine: 0.3052
+Curriculum/v11_front_riser_contact_rate: 0.0025
+Curriculum/v11_front_collision_event_rate: 0.0001
+Curriculum/v11_front_collision_latched_rate: 0.0001
+        Curriculum/v11_expected_fl_rate: 0.0002
+        Curriculum/v11_expected_fr_rate: 0.0009
+   Curriculum/v11_completed_risers_mean: 0.0012
+Curriculum/v11_alternation_compliance_rate: 0.0000
+Curriculum/v11_alternation_violation_rate: 1.1672
+Curriculum/v11_crossing_clearance_margin: 0.0655
+Curriculum/v11_post_first_collision_rate: 0.0308
+       Curriculum/v11_anchor_valid_rate: 0.0000
+    Curriculum/v11_anchor_support_steps: 0.0001
+       Curriculum/v11_clearance_surplus: 0.0000
+Curriculum/v11_confirmed_violation_rate: 0.0000
+      Curriculum/v11_target_active_rate: 0.1009
+     Curriculum/v11_eligible_wheel_rate: 0.1009
+          Curriculum/v11_clearance_rate: 0.0130
+           Curriculum/v11_crossing_rate: 0.1291
+            Curriculum/v11_support_rate: 0.0013
+Curriculum/v11_physical_completion_rate: 0.0000
+Curriculum/v11_rewarded_alternation_rate: 0.0000
+   Curriculum/v11_descent_target_active: 0.1056
+  Curriculum/v11_descent_front_complete: 0.0672
+   Curriculum/v11_descent_rear_complete: 0.0000
+Curriculum/v11_descent_completion_event: 0.0000
+Curriculum/v11_descent_rear_support_event_rate: 0.0000
+Curriculum/v11_descent_rear_follow_gap_steps: 0.0648
+ Curriculum/v11_descent_rear_roll_error: 0.0040
+Curriculum/v11_descent_three_plus_contact_rate: 0.6244
+          Curriculum/v11_turn_yaw_error: 0.2246
+           Curriculum/v11_turn_xy_speed: 0.1737
+       Curriculum/v11_turn_action_delta: 0.5394
+     Metrics/base_velocity/error_vel_xy: 0.3882
+    Metrics/base_velocity/error_vel_yaw: 0.3356
+           Metrics/base_velocity/base_z: 0.5772
+         Metrics/base_velocity/knee_pos: 0.6946
+           Episode_Termination/time_out: 0.8230
+    Episode_Termination/illegal_contact: 0.0155
+  Episode_Termination/bad_orientation_2: 0.0169
+Episode_Termination/front_riser_collision: 0.1449
+--------------------------------------------------------------------------------
+                         Iteration time: 2.87s
+                           Time elapsed: 08:18:21
+                                    ETA: 15:37:08
+
+################################################################################
+[1m                         Learning iteration 10415/30000                         [0m 
+
+                               Run name: v11_6d_env8192_fresh_30000
+                            Total steps: 2047868928 
+                       Steps per second: 66991 
+                        Collection time: 2.780s 
+                          Learning time: 0.155s 
+                        Mean value loss: 0.2988
+                    Mean surrogate loss: -0.0055
+                      Mean entropy loss: 9.6630
+                            Mean reward: 114.93
+                    Mean episode length: 914.04
+                        Mean action std: 0.45
+           Episode_Reward/is_terminated: -0.0009
+            Episode_Reward/lin_vel_z_l2: -0.0428
+           Episode_Reward/ang_vel_xy_l2: -0.0607
+     Episode_Reward/flat_orientation_l2: -0.0093
+        Episode_Reward/joint_torques_l2: -0.0588
+            Episode_Reward/joint_acc_l2: -0.0538
+        Episode_Reward/joint_pos_limits: -0.0011
+  Episode_Reward/hipx_joint_pos_penalty: -0.0845
+  Episode_Reward/hipy_joint_pos_penalty: -0.0462
+  Episode_Reward/knee_joint_pos_penalty: -0.0460
+            Episode_Reward/joint_mirror: -0.0675
+          Episode_Reward/action_rate_l2: -0.0947
+        Episode_Reward/action_smooth_l2: -0.3711
+      Episode_Reward/undesired_contacts: -0.0226
+          Episode_Reward/contact_forces: -0.0323
+    Episode_Reward/track_lin_vel_xy_exp: 4.1252
+     Episode_Reward/track_ang_vel_z_exp: 2.4918
+    Episode_Reward/feet_slide_ang_z_cmd: -0.0780
+             Episode_Reward/stand_still: -0.1568
+ Episode_Reward/bad_orientation_penalty: -0.0087
+      Episode_Reward/joint_acc_wheel_l2: -0.0643
+           Episode_Reward/landing_event: 0.0000
+   Episode_Reward/platform_exit_success: 0.0000
+      Episode_Reward/clearance_progress: 0.0000
+   Episode_Reward/descent_step_complete: 0.0000
+Episode_Reward/descent_rear_follow_delay: -0.0000
+Episode_Reward/descent_rear_roll_consistency: -0.0006
+       Episode_Reward/pure_yaw_xy_drift: -0.0076
+Episode_Reward/front_hipy_participation_settlement: 0.0000
+       Episode_Reward/front_knee_excess: -0.0030
+          Episode_Reward/landing_center: 0.0000
+            Episode_Reward/landing_edge: 0.0000
+   Episode_Reward/world_forward_deficit: -0.0097
+  Episode_Reward/world_forward_progress: 0.6752
+  Episode_Reward/path_lateral_deviation: -0.1290
+      Episode_Reward/path_heading_error: -0.0482
+   Episode_Reward/non_wheel_leg_contact: -0.0038
+    Episode_Reward/non_wheel_leg_scrape: -0.0028
+            Episode_Reward/wheel_impact: -0.0012
+      Episode_Reward/stair_straightness: -0.0009
+     Episode_Reward/front_riser_contact: -0.0018
+              Curriculum/terrain_levels: 4.6695
+                  Curriculum/gait_level: 1.0000
+ Curriculum/terrain_tracking_score_mean: 0.8149
+Curriculum/terrain_forward_progress_score_mean: 0.9315
+Curriculum/terrain_platform_success_rate: 0.0000
+        Curriculum/terrain_move_up_rate: 0.6603
+      Curriculum/terrain_move_down_rate: 0.1768
+     Curriculum/v11_responsible_fl_rate: 0.7140
+     Curriculum/v11_responsible_fr_rate: 0.2860
+ Curriculum/v11_responsibility_tie_rate: 0.0000
+Curriculum/v11_front_mobility_gate_rate: 0.0710
+    Curriculum/v11_front_hipy_deviation: 0.4757
+    Curriculum/v11_front_knee_deviation: 0.5383
+        Curriculum/v11_front_hipy_share: 0.4705
+       Curriculum/v11_front_knee_excess: 0.0179
+  Curriculum/v11_front_knee_excess_rate: 0.0296
+       Curriculum/v11_front_hipy_escrow: 0.0189
+Curriculum/v11_front_upperleg_torso_angle: 1.2528
+Curriculum/v11_front_upperleg_parallel_cosine: 0.3044
+Curriculum/v11_front_riser_contact_rate: 0.0023
+Curriculum/v11_front_collision_event_rate: 0.0002
+Curriculum/v11_front_collision_latched_rate: 0.0002
+        Curriculum/v11_expected_fl_rate: 0.0002
+        Curriculum/v11_expected_fr_rate: 0.0010
+   Curriculum/v11_completed_risers_mean: 0.0012
+Curriculum/v11_alternation_compliance_rate: 0.0000
+Curriculum/v11_alternation_violation_rate: 1.1673
+Curriculum/v11_crossing_clearance_margin: 0.0655
+Curriculum/v11_post_first_collision_rate: 0.0308
+       Curriculum/v11_anchor_valid_rate: 0.0000
+    Curriculum/v11_anchor_support_steps: 0.0000
+       Curriculum/v11_clearance_surplus: 0.0000
+Curriculum/v11_confirmed_violation_rate: 0.0000
+      Curriculum/v11_target_active_rate: 0.1016
+     Curriculum/v11_eligible_wheel_rate: 0.1015
+          Curriculum/v11_clearance_rate: 0.0127
+           Curriculum/v11_crossing_rate: 0.1277
+            Curriculum/v11_support_rate: 0.0013
+Curriculum/v11_physical_completion_rate: 0.0000
+Curriculum/v11_rewarded_alternation_rate: 0.0000
+   Curriculum/v11_descent_target_active: 0.1056
+  Curriculum/v11_descent_front_complete: 0.0650
+   Curriculum/v11_descent_rear_complete: 0.0000
+Curriculum/v11_descent_completion_event: 0.0000
+Curriculum/v11_descent_rear_support_event_rate: 0.0000
+Curriculum/v11_descent_rear_follow_gap_steps: 0.0696
+ Curriculum/v11_descent_rear_roll_error: 0.0035
+Curriculum/v11_descent_three_plus_contact_rate: 0.6257
+          Curriculum/v11_turn_yaw_error: 0.2310
+           Curriculum/v11_turn_xy_speed: 0.1717
+       Curriculum/v11_turn_action_delta: 0.5356
+     Metrics/base_velocity/error_vel_xy: 0.3520
+    Metrics/base_velocity/error_vel_yaw: 0.3277
+           Metrics/base_velocity/base_z: 0.5766
+         Metrics/base_velocity/knee_pos: 0.6963
+           Episode_Termination/time_out: 0.8226
+    Episode_Termination/illegal_contact: 0.0152
+  Episode_Termination/bad_orientation_2: 0.0165
+Episode_Termination/front_riser_collision: 0.1460
+--------------------------------------------------------------------------------
+                         Iteration time: 2.93s
+                           Time elapsed: 08:18:24
+                                    ETA: 15:37:06
+
+################################################################################
+[1m                         Learning iteration 10416/30000                         [0m 
+
+                               Run name: v11_6d_env8192_fresh_30000
+                            Total steps: 2048065536 
+                       Steps per second: 66430 
+                        Collection time: 2.803s 
+                          Learning time: 0.157s 
+                        Mean value loss: 0.2592
+                    Mean surrogate loss: -0.0064
+                      Mean entropy loss: 9.6700
+                            Mean reward: 116.33
+                    Mean episode length: 931.16
+                        Mean action std: 0.45
+           Episode_Reward/is_terminated: -0.0008
+            Episode_Reward/lin_vel_z_l2: -0.0458
+           Episode_Reward/ang_vel_xy_l2: -0.0637
+     Episode_Reward/flat_orientation_l2: -0.0096
+        Episode_Reward/joint_torques_l2: -0.0617
+            Episode_Reward/joint_acc_l2: -0.0556
+        Episode_Reward/joint_pos_limits: -0.0008
+  Episode_Reward/hipx_joint_pos_penalty: -0.0852
+  Episode_Reward/hipy_joint_pos_penalty: -0.0503
+  Episode_Reward/knee_joint_pos_penalty: -0.0488
+            Episode_Reward/joint_mirror: -0.0705
+          Episode_Reward/action_rate_l2: -0.0976
+        Episode_Reward/action_smooth_l2: -0.3804
+      Episode_Reward/undesired_contacts: -0.0236
+          Episode_Reward/contact_forces: -0.0333
+    Episode_Reward/track_lin_vel_xy_exp: 4.2319
+     Episode_Reward/track_ang_vel_z_exp: 2.5636
+    Episode_Reward/feet_slide_ang_z_cmd: -0.0669
+             Episode_Reward/stand_still: -0.1454
+ Episode_Reward/bad_orientation_penalty: -0.0269
+      Episode_Reward/joint_acc_wheel_l2: -0.0634
+           Episode_Reward/landing_event: 0.0000
+   Episode_Reward/platform_exit_success: 0.0000
+      Episode_Reward/clearance_progress: 0.0000
+   Episode_Reward/descent_step_complete: 0.0000
+Episode_Reward/descent_rear_follow_delay: -0.0000
+Episode_Reward/descent_rear_roll_consistency: -0.0006
+       Episode_Reward/pure_yaw_xy_drift: -0.0064
+Episode_Reward/front_hipy_participation_settlement: 0.0000
+       Episode_Reward/front_knee_excess: -0.0036
+          Episode_Reward/landing_center: 0.0000
+            Episode_Reward/landing_edge: 0.0000
+   Episode_Reward/world_forward_deficit: -0.0147
+  Episode_Reward/world_forward_progress: 0.7960
+  Episode_Reward/path_lateral_deviation: -0.1661
+      Episode_Reward/path_heading_error: -0.0569
+   Episode_Reward/non_wheel_leg_contact: -0.0064
+    Episode_Reward/non_wheel_leg_scrape: -0.0048
+            Episode_Reward/wheel_impact: -0.0016
+      Episode_Reward/stair_straightness: -0.0012
+     Episode_Reward/front_riser_contact: -0.0030
+              Curriculum/terrain_levels: 4.6691
+                  Curriculum/gait_level: 1.0000
+ Curriculum/terrain_tracking_score_mean: 0.8363
+Curriculum/terrain_forward_progress_score_mean: 0.9425
+Curriculum/terrain_platform_success_rate: 0.0000
+        Curriculum/terrain_move_up_rate: 0.6826
+      Curriculum/terrain_move_down_rate: 0.1538
+     Curriculum/v11_responsible_fl_rate: 0.7141
+     Curriculum/v11_responsible_fr_rate: 0.2859
+ Curriculum/v11_responsibility_tie_rate: 0.0000
+Curriculum/v11_front_mobility_gate_rate: 0.0730
+    Curriculum/v11_front_hipy_deviation: 0.4756
+    Curriculum/v11_front_knee_deviation: 0.5460
+        Curriculum/v11_front_hipy_share: 0.4701
+       Curriculum/v11_front_knee_excess: 0.0192
+  Curriculum/v11_front_knee_excess_rate: 0.0310
+       Curriculum/v11_front_hipy_escrow: 0.0189
+Curriculum/v11_front_upperleg_torso_angle: 1.2506
+Curriculum/v11_front_upperleg_parallel_cosine: 0.3062
+Curriculum/v11_front_riser_contact_rate: 0.0026
+Curriculum/v11_front_collision_event_rate: 0.0001
+Curriculum/v11_front_collision_latched_rate: 0.0001
+        Curriculum/v11_expected_fl_rate: 0.0003
+        Curriculum/v11_expected_fr_rate: 0.0010
+   Curriculum/v11_completed_risers_mean: 0.0013
+Curriculum/v11_alternation_compliance_rate: 0.0000
+Curriculum/v11_alternation_violation_rate: 1.1673
+Curriculum/v11_crossing_clearance_margin: 0.0655
+Curriculum/v11_post_first_collision_rate: 0.0308
+       Curriculum/v11_anchor_valid_rate: 0.0000
+    Curriculum/v11_anchor_support_steps: 0.0000
+       Curriculum/v11_clearance_surplus: 0.0000
+Curriculum/v11_confirmed_violation_rate: 0.0000
+      Curriculum/v11_target_active_rate: 0.1047
+     Curriculum/v11_eligible_wheel_rate: 0.1047
+          Curriculum/v11_clearance_rate: 0.0151
+           Curriculum/v11_crossing_rate: 0.1290
+            Curriculum/v11_support_rate: 0.0016
+Curriculum/v11_physical_completion_rate: 0.0000
+Curriculum/v11_rewarded_alternation_rate: 0.0000
+   Curriculum/v11_descent_target_active: 0.1055
+  Curriculum/v11_descent_front_complete: 0.0644
+   Curriculum/v11_descent_rear_complete: 0.0000
+Curriculum/v11_descent_completion_event: 0.0000
+Curriculum/v11_descent_rear_support_event_rate: 0.0000
+Curriculum/v11_descent_rear_follow_gap_steps: 0.0781
+ Curriculum/v11_descent_rear_roll_error: 0.0039
+Curriculum/v11_descent_three_plus_contact_rate: 0.6246
+          Curriculum/v11_turn_yaw_error: 0.2254
+           Curriculum/v11_turn_xy_speed: 0.1681
+       Curriculum/v11_turn_action_delta: 0.5370
+     Metrics/base_velocity/error_vel_xy: 0.3667
+    Metrics/base_velocity/error_vel_yaw: 0.3351
+           Metrics/base_velocity/base_z: 0.5999
+         Metrics/base_velocity/knee_pos: 0.7203
+           Episode_Termination/time_out: 0.8229
+    Episode_Termination/illegal_contact: 0.0148
+  Episode_Termination/bad_orientation_2: 0.0168
+Episode_Termination/front_riser_collision: 0.1458
+--------------------------------------------------------------------------------
+                         Iteration time: 2.96s
+                           Time elapsed: 08:18:27
+                                    ETA: 15:37:03
+
+################################################################################
+[1m                         Learning iteration 10417/30000                         [0m 
+
+                               Run name: v11_6d_env8192_fresh_30000
+                            Total steps: 2048262144 
+                       Steps per second: 66158 
+                        Collection time: 2.815s 
+                          Learning time: 0.157s 
+                        Mean value loss: 0.3161
+                    Mean surrogate loss: -0.0064
+                      Mean entropy loss: 9.6707
+                            Mean reward: 115.01
+                    Mean episode length: 907.87
+                        Mean action std: 0.45
+           Episode_Reward/is_terminated: -0.0011
+            Episode_Reward/lin_vel_z_l2: -0.0446
+           Episode_Reward/ang_vel_xy_l2: -0.0617
+     Episode_Reward/flat_orientation_l2: -0.0099
+        Episode_Reward/joint_torques_l2: -0.0607
+            Episode_Reward/joint_acc_l2: -0.0580
+        Episode_Reward/joint_pos_limits: -0.0008
+  Episode_Reward/hipx_joint_pos_penalty: -0.0831
+  Episode_Reward/hipy_joint_pos_penalty: -0.0510
+  Episode_Reward/knee_joint_pos_penalty: -0.0479
+            Episode_Reward/joint_mirror: -0.0658
+          Episode_Reward/action_rate_l2: -0.0937
+        Episode_Reward/action_smooth_l2: -0.3616
+      Episode_Reward/undesired_contacts: -0.0322
+          Episode_Reward/contact_forces: -0.0345
+    Episode_Reward/track_lin_vel_xy_exp: 3.9840
+     Episode_Reward/track_ang_vel_z_exp: 2.4193
+    Episode_Reward/feet_slide_ang_z_cmd: -0.0456
+             Episode_Reward/stand_still: -0.1288
+ Episode_Reward/bad_orientation_penalty: 0.0000
+      Episode_Reward/joint_acc_wheel_l2: -0.0655
+           Episode_Reward/landing_event: 0.0000
+   Episode_Reward/platform_exit_success: 0.0000
+      Episode_Reward/clearance_progress: 0.0000
+   Episode_Reward/descent_step_complete: 0.0000
+Episode_Reward/descent_rear_follow_delay: -0.0000
+Episode_Reward/descent_rear_roll_consistency: -0.0007
+       Episode_Reward/pure_yaw_xy_drift: -0.0043
+Episode_Reward/front_hipy_participation_settlement: 0.0000
+       Episode_Reward/front_knee_excess: -0.0038
+          Episode_Reward/landing_center: 0.0000
+            Episode_Reward/landing_edge: 0.0000
+   Episode_Reward/world_forward_deficit: -0.0088
+  Episode_Reward/world_forward_progress: 0.7503
+  Episode_Reward/path_lateral_deviation: -0.1667
+      Episode_Reward/path_heading_error: -0.0621
+   Episode_Reward/non_wheel_leg_contact: -0.0045
+    Episode_Reward/non_wheel_leg_scrape: -0.0040
+            Episode_Reward/wheel_impact: -0.0017
+      Episode_Reward/stair_straightness: -0.0011
+     Episode_Reward/front_riser_contact: -0.0030
+              Curriculum/terrain_levels: 4.6701
+                  Curriculum/gait_level: 1.0000
+ Curriculum/terrain_tracking_score_mean: 0.7889
+Curriculum/terrain_forward_progress_score_mean: 0.9070
+Curriculum/terrain_platform_success_rate: 0.0139
+        Curriculum/terrain_move_up_rate: 0.6539
+      Curriculum/terrain_move_down_rate: 0.2164
+     Curriculum/v11_responsible_fl_rate: 0.7140
+     Curriculum/v11_responsible_fr_rate: 0.2860
+ Curriculum/v11_responsibility_tie_rate: 0.0000
+Curriculum/v11_front_mobility_gate_rate: 0.0717
+    Curriculum/v11_front_hipy_deviation: 0.4650
+    Curriculum/v11_front_knee_deviation: 0.5464
+        Curriculum/v11_front_hipy_share: 0.4627
+       Curriculum/v11_front_knee_excess: 0.0191
+  Curriculum/v11_front_knee_excess_rate: 0.0312
+       Curriculum/v11_front_hipy_escrow: 0.0187
+Curriculum/v11_front_upperleg_torso_angle: 1.2569
+Curriculum/v11_front_upperleg_parallel_cosine: 0.3005
+Curriculum/v11_front_riser_contact_rate: 0.0026
+Curriculum/v11_front_collision_event_rate: 0.0002
+Curriculum/v11_front_collision_latched_rate: 0.0002
+        Curriculum/v11_expected_fl_rate: 0.0003
+        Curriculum/v11_expected_fr_rate: 0.0009
+   Curriculum/v11_completed_risers_mean: 0.0012
+Curriculum/v11_alternation_compliance_rate: 0.0000
+Curriculum/v11_alternation_violation_rate: 1.1673
+Curriculum/v11_crossing_clearance_margin: 0.0655
+Curriculum/v11_post_first_collision_rate: 0.0308
+       Curriculum/v11_anchor_valid_rate: 0.0000
+    Curriculum/v11_anchor_support_steps: 0.0000
+       Curriculum/v11_clearance_surplus: 0.0000
+Curriculum/v11_confirmed_violation_rate: 0.0000
+      Curriculum/v11_target_active_rate: 0.1053
+     Curriculum/v11_eligible_wheel_rate: 0.1052
+          Curriculum/v11_clearance_rate: 0.0153
+           Curriculum/v11_crossing_rate: 0.1294
+            Curriculum/v11_support_rate: 0.0015
+Curriculum/v11_physical_completion_rate: 0.0000
+Curriculum/v11_rewarded_alternation_rate: 0.0000
+   Curriculum/v11_descent_target_active: 0.1053
+  Curriculum/v11_descent_front_complete: 0.0647
+   Curriculum/v11_descent_rear_complete: 0.0000
+Curriculum/v11_descent_completion_event: 0.0000
+Curriculum/v11_descent_rear_support_event_rate: 0.0000
+Curriculum/v11_descent_rear_follow_gap_steps: 0.0702
+ Curriculum/v11_descent_rear_roll_error: 0.0039
+Curriculum/v11_descent_three_plus_contact_rate: 0.6232
+          Curriculum/v11_turn_yaw_error: 0.2230
+           Curriculum/v11_turn_xy_speed: 0.1708
+       Curriculum/v11_turn_action_delta: 0.5365
+     Metrics/base_velocity/error_vel_xy: 0.3585
+    Metrics/base_velocity/error_vel_yaw: 0.3220
+           Metrics/base_velocity/base_z: 0.6043
+         Metrics/base_velocity/knee_pos: 0.7247
+           Episode_Termination/time_out: 0.8231
+    Episode_Termination/illegal_contact: 0.0146
+  Episode_Termination/bad_orientation_2: 0.0165
+Episode_Termination/front_riser_collision: 0.1460
+--------------------------------------------------------------------------------
+                         Iteration time: 2.97s
+                           Time elapsed: 08:18:30
+                                    ETA: 15:37:00
+
+################################################################################
+[1m                         Learning iteration 10418/30000                         [0m 
+
+                               Run name: v11_6d_env8192_fresh_30000
+                            Total steps: 2048458752 
+                       Steps per second: 66766 
+                        Collection time: 2.788s 
+                          Learning time: 0.157s 
+                        Mean value loss: 0.3160
+                    Mean surrogate loss: -0.0068
+                      Mean entropy loss: 9.6765
+                            Mean reward: 119.56
+                    Mean episode length: 931.84
+                        Mean action std: 0.46
+           Episode_Reward/is_terminated: -0.0010
+            Episode_Reward/lin_vel_z_l2: -0.0424
+           Episode_Reward/ang_vel_xy_l2: -0.0600
+     Episode_Reward/flat_orientation_l2: -0.0078
+        Episode_Reward/joint_torques_l2: -0.0588
+            Episode_Reward/joint_acc_l2: -0.0533
+        Episode_Reward/joint_pos_limits: -0.0008
+  Episode_Reward/hipx_joint_pos_penalty: -0.0797
+  Episode_Reward/hipy_joint_pos_penalty: -0.0439
+  Episode_Reward/knee_joint_pos_penalty: -0.0429
+            Episode_Reward/joint_mirror: -0.0679
+          Episode_Reward/action_rate_l2: -0.0928
+        Episode_Reward/action_smooth_l2: -0.3638
+      Episode_Reward/undesired_contacts: -0.0276
+          Episode_Reward/contact_forces: -0.0367
+    Episode_Reward/track_lin_vel_xy_exp: 4.0861
+     Episode_Reward/track_ang_vel_z_exp: 2.4770
+    Episode_Reward/feet_slide_ang_z_cmd: -0.0511
+             Episode_Reward/stand_still: -0.1190
+ Episode_Reward/bad_orientation_penalty: -0.0088
+      Episode_Reward/joint_acc_wheel_l2: -0.0602
+           Episode_Reward/landing_event: 0.0000
+   Episode_Reward/platform_exit_success: 0.0000
+      Episode_Reward/clearance_progress: 0.0000
+   Episode_Reward/descent_step_complete: 0.0000
+Episode_Reward/descent_rear_follow_delay: 0.0000
+Episode_Reward/descent_rear_roll_consistency: -0.0006
+       Episode_Reward/pure_yaw_xy_drift: -0.0046
+Episode_Reward/front_hipy_participation_settlement: 0.0000
+       Episode_Reward/front_knee_excess: -0.0035
+          Episode_Reward/landing_center: 0.0000
+            Episode_Reward/landing_edge: 0.0000
+   Episode_Reward/world_forward_deficit: -0.0193
+  Episode_Reward/world_forward_progress: 0.7813
+  Episode_Reward/path_lateral_deviation: -0.1799
+      Episode_Reward/path_heading_error: -0.0634
+   Episode_Reward/non_wheel_leg_contact: -0.0042
+    Episode_Reward/non_wheel_leg_scrape: -0.0037
+            Episode_Reward/wheel_impact: -0.0015
+      Episode_Reward/stair_straightness: -0.0012
+     Episode_Reward/front_riser_contact: -0.0019
+              Curriculum/terrain_levels: 4.6719
+                  Curriculum/gait_level: 1.0000
+ Curriculum/terrain_tracking_score_mean: 0.8090
+Curriculum/terrain_forward_progress_score_mean: 0.8096
+Curriculum/terrain_platform_success_rate: 0.0000
+        Curriculum/terrain_move_up_rate: 0.6135
+      Curriculum/terrain_move_down_rate: 0.1859
+     Curriculum/v11_responsible_fl_rate: 0.7140
+     Curriculum/v11_responsible_fr_rate: 0.2860
+ Curriculum/v11_responsibility_tie_rate: 0.0000
+Curriculum/v11_front_mobility_gate_rate: 0.0719
+    Curriculum/v11_front_hipy_deviation: 0.4715
+    Curriculum/v11_front_knee_deviation: 0.5481
+        Curriculum/v11_front_hipy_share: 0.4664
+       Curriculum/v11_front_knee_excess: 0.0195
+  Curriculum/v11_front_knee_excess_rate: 0.0316
+       Curriculum/v11_front_hipy_escrow: 0.0184
+Curriculum/v11_front_upperleg_torso_angle: 1.2491
+Curriculum/v11_front_upperleg_parallel_cosine: 0.3075
+Curriculum/v11_front_riser_contact_rate: 0.0026
+Curriculum/v11_front_collision_event_rate: 0.0002
+Curriculum/v11_front_collision_latched_rate: 0.0002
+        Curriculum/v11_expected_fl_rate: 0.0002
+        Curriculum/v11_expected_fr_rate: 0.0009
+   Curriculum/v11_completed_risers_mean: 0.0012
+Curriculum/v11_alternation_compliance_rate: 0.0000
+Curriculum/v11_alternation_violation_rate: 1.1672
+Curriculum/v11_crossing_clearance_margin: 0.0655
+Curriculum/v11_post_first_collision_rate: 0.0308
+       Curriculum/v11_anchor_valid_rate: 0.0000
+    Curriculum/v11_anchor_support_steps: 0.0000
+       Curriculum/v11_clearance_surplus: 0.0000
+Curriculum/v11_confirmed_violation_rate: 0.0000
+      Curriculum/v11_target_active_rate: 0.1028
+     Curriculum/v11_eligible_wheel_rate: 0.1027
+          Curriculum/v11_clearance_rate: 0.0165
+           Curriculum/v11_crossing_rate: 0.1288
+            Curriculum/v11_support_rate: 0.0017
+Curriculum/v11_physical_completion_rate: 0.0000
+Curriculum/v11_rewarded_alternation_rate: 0.0000
+   Curriculum/v11_descent_target_active: 0.1066
+  Curriculum/v11_descent_front_complete: 0.0632
+   Curriculum/v11_descent_rear_complete: 0.0000
+Curriculum/v11_descent_completion_event: 0.0000
+Curriculum/v11_descent_rear_support_event_rate: 0.0000
+Curriculum/v11_descent_rear_follow_gap_steps: 0.0536
+ Curriculum/v11_descent_rear_roll_error: 0.0035
+Curriculum/v11_descent_three_plus_contact_rate: 0.6220
+          Curriculum/v11_turn_yaw_error: 0.2292
+           Curriculum/v11_turn_xy_speed: 0.1731
+       Curriculum/v11_turn_action_delta: 0.5355
+     Metrics/base_velocity/error_vel_xy: 0.3507
+    Metrics/base_velocity/error_vel_yaw: 0.3195
+           Metrics/base_velocity/base_z: 0.5809
+         Metrics/base_velocity/knee_pos: 0.7239
+           Episode_Termination/time_out: 0.8236
+    Episode_Termination/illegal_contact: 0.0148
+  Episode_Termination/bad_orientation_2: 0.0162
+Episode_Termination/front_riser_collision: 0.1458
+--------------------------------------------------------------------------------
+                         Iteration time: 2.94s
+                           Time elapsed: 08:18:33
+                                    ETA: 15:36:58
+
+################################################################################
+[1m                         Learning iteration 10419/30000                         [0m 
+
+                               Run name: v11_6d_env8192_fresh_30000
+                            Total steps: 2048655360 
+                       Steps per second: 67701 
+                        Collection time: 2.747s 
+                          Learning time: 0.157s 
+                        Mean value loss: 0.3490
+                    Mean surrogate loss: -0.0044
+                      Mean entropy loss: 9.6862
+                            Mean reward: 108.80
+                    Mean episode length: 892.48
+                        Mean action std: 0.46
+           Episode_Reward/is_terminated: -0.0010
+            Episode_Reward/lin_vel_z_l2: -0.0427
+           Episode_Reward/ang_vel_xy_l2: -0.0605
+     Episode_Reward/flat_orientation_l2: -0.0090
+        Episode_Reward/joint_torques_l2: -0.0569
+            Episode_Reward/joint_acc_l2: -0.0514
+        Episode_Reward/joint_pos_limits: -0.0011
+  Episode_Reward/hipx_joint_pos_penalty: -0.0844
+  Episode_Reward/hipy_joint_pos_penalty: -0.0466
+  Episode_Reward/knee_joint_pos_penalty: -0.0451
+            Episode_Reward/joint_mirror: -0.0643
+          Episode_Reward/action_rate_l2: -0.0927
+        Episode_Reward/action_smooth_l2: -0.3637
+      Episode_Reward/undesired_contacts: -0.0216
+          Episode_Reward/contact_forces: -0.0306
+    Episode_Reward/track_lin_vel_xy_exp: 4.0336
+     Episode_Reward/track_ang_vel_z_exp: 2.4453
+    Episode_Reward/feet_slide_ang_z_cmd: -0.0681
+             Episode_Reward/stand_still: -0.1542
+ Episode_Reward/bad_orientation_penalty: -0.0104
+      Episode_Reward/joint_acc_wheel_l2: -0.0574
+           Episode_Reward/landing_event: 0.0000
+   Episode_Reward/platform_exit_success: 0.0000
+      Episode_Reward/clearance_progress: 0.0000
+   Episode_Reward/descent_step_complete: 0.0000
+Episode_Reward/descent_rear_follow_delay: -0.0000
+Episode_Reward/descent_rear_roll_consistency: -0.0006
+       Episode_Reward/pure_yaw_xy_drift: -0.0070
+Episode_Reward/front_hipy_participation_settlement: 0.0000
+       Episode_Reward/front_knee_excess: -0.0031
+          Episode_Reward/landing_center: 0.0000
+            Episode_Reward/landing_edge: 0.0000
+   Episode_Reward/world_forward_deficit: -0.0109
+  Episode_Reward/world_forward_progress: 0.6649
+  Episode_Reward/path_lateral_deviation: -0.1486
+      Episode_Reward/path_heading_error: -0.0494
+   Episode_Reward/non_wheel_leg_contact: -0.0032
+    Episode_Reward/non_wheel_leg_scrape: -0.0023
+            Episode_Reward/wheel_impact: -0.0014
+      Episode_Reward/stair_straightness: -0.0010
+     Episode_Reward/front_riser_contact: -0.0024
+              Curriculum/terrain_levels: 4.6731
+                  Curriculum/gait_level: 1.0000
+ Curriculum/terrain_tracking_score_mean: 0.7986
+Curriculum/terrain_forward_progress_score_mean: 0.9222
+Curriculum/terrain_platform_success_rate: 0.0104
+        Curriculum/terrain_move_up_rate: 0.6631
+      Curriculum/terrain_move_down_rate: 0.1974
+     Curriculum/v11_responsible_fl_rate: 0.7140
+     Curriculum/v11_responsible_fr_rate: 0.2860
+ Curriculum/v11_responsibility_tie_rate: 0.0000
+Curriculum/v11_front_mobility_gate_rate: 0.0697
+    Curriculum/v11_front_hipy_deviation: 0.4782
+    Curriculum/v11_front_knee_deviation: 0.5457
+        Curriculum/v11_front_hipy_share: 0.4716
+       Curriculum/v11_front_knee_excess: 0.0180
+  Curriculum/v11_front_knee_excess_rate: 0.0294
+       Curriculum/v11_front_hipy_escrow: 0.0189
+Curriculum/v11_front_upperleg_torso_angle: 1.2549
+Curriculum/v11_front_upperleg_parallel_cosine: 0.3028
+Curriculum/v11_front_riser_contact_rate: 0.0026
+Curriculum/v11_front_collision_event_rate: 0.0002
+Curriculum/v11_front_collision_latched_rate: 0.0002
+        Curriculum/v11_expected_fl_rate: 0.0004
+        Curriculum/v11_expected_fr_rate: 0.0010
+   Curriculum/v11_completed_risers_mean: 0.0013
+Curriculum/v11_alternation_compliance_rate: 0.0000
+Curriculum/v11_alternation_violation_rate: 1.1671
+Curriculum/v11_crossing_clearance_margin: 0.0655
+Curriculum/v11_post_first_collision_rate: 0.0308
+       Curriculum/v11_anchor_valid_rate: 0.0000
+    Curriculum/v11_anchor_support_steps: 0.0000
+       Curriculum/v11_clearance_surplus: 0.0000
+Curriculum/v11_confirmed_violation_rate: 0.0000
+      Curriculum/v11_target_active_rate: 0.1014
+     Curriculum/v11_eligible_wheel_rate: 0.1013
+          Curriculum/v11_clearance_rate: 0.0153
+           Curriculum/v11_crossing_rate: 0.1270
+            Curriculum/v11_support_rate: 0.0015
+Curriculum/v11_physical_completion_rate: 0.0000
+Curriculum/v11_rewarded_alternation_rate: 0.0000
+   Curriculum/v11_descent_target_active: 0.1077
+  Curriculum/v11_descent_front_complete: 0.0650
+   Curriculum/v11_descent_rear_complete: 0.0000
+Curriculum/v11_descent_completion_event: 0.0000
+Curriculum/v11_descent_rear_support_event_rate: 0.0000
+Curriculum/v11_descent_rear_follow_gap_steps: 0.0528
+ Curriculum/v11_descent_rear_roll_error: 0.0041
+Curriculum/v11_descent_three_plus_contact_rate: 0.6247
+          Curriculum/v11_turn_yaw_error: 0.2263
+           Curriculum/v11_turn_xy_speed: 0.1691
+       Curriculum/v11_turn_action_delta: 0.5377
+     Metrics/base_velocity/error_vel_xy: 0.3475
+    Metrics/base_velocity/error_vel_yaw: 0.3170
+           Metrics/base_velocity/base_z: 0.5863
+         Metrics/base_velocity/knee_pos: 0.6878
+           Episode_Termination/time_out: 0.8242
+    Episode_Termination/illegal_contact: 0.0154
+  Episode_Termination/bad_orientation_2: 0.0158
+Episode_Termination/front_riser_collision: 0.1451
+--------------------------------------------------------------------------------
+                         Iteration time: 2.90s
+                           Time elapsed: 08:18:36
+                                    ETA: 15:36:55
+
+################################################################################
+[1m                         Learning iteration 10420/30000                         [0m 
+
+                               Run name: v11_6d_env8192_fresh_30000
+                            Total steps: 2048851968 
+                       Steps per second: 69425 
+                        Collection time: 2.677s 
+                          Learning time: 0.155s 
+                        Mean value loss: 0.3674
+                    Mean surrogate loss: -0.0049
+                      Mean entropy loss: 9.7008
+                            Mean reward: 107.41
+                    Mean episode length: 870.91
+                        Mean action std: 0.46
+           Episode_Reward/is_terminated: -0.0009
+            Episode_Reward/lin_vel_z_l2: -0.0451
+           Episode_Reward/ang_vel_xy_l2: -0.0627
+     Episode_Reward/flat_orientation_l2: -0.0095
+        Episode_Reward/joint_torques_l2: -0.0604
+            Episode_Reward/joint_acc_l2: -0.0587
+        Episode_Reward/joint_pos_limits: -0.0013
+  Episode_Reward/hipx_joint_pos_penalty: -0.0850
+  Episode_Reward/hipy_joint_pos_penalty: -0.0483
+  Episode_Reward/knee_joint_pos_penalty: -0.0480
+            Episode_Reward/joint_mirror: -0.0664
+          Episode_Reward/action_rate_l2: -0.0954
+        Episode_Reward/action_smooth_l2: -0.3667
+      Episode_Reward/undesired_contacts: -0.0265
+          Episode_Reward/contact_forces: -0.0345
+    Episode_Reward/track_lin_vel_xy_exp: 3.9697
+     Episode_Reward/track_ang_vel_z_exp: 2.4164
+    Episode_Reward/feet_slide_ang_z_cmd: -0.0529
+             Episode_Reward/stand_still: -0.1427
+ Episode_Reward/bad_orientation_penalty: -0.0241
+      Episode_Reward/joint_acc_wheel_l2: -0.0660
+           Episode_Reward/landing_event: 0.0000
+   Episode_Reward/platform_exit_success: 0.0000
+      Episode_Reward/clearance_progress: 0.0000
+   Episode_Reward/descent_step_complete: 0.0000
+Episode_Reward/descent_rear_follow_delay: -0.0000
+Episode_Reward/descent_rear_roll_consistency: -0.0006
+       Episode_Reward/pure_yaw_xy_drift: -0.0051
+Episode_Reward/front_hipy_participation_settlement: 0.0000
+       Episode_Reward/front_knee_excess: -0.0030
+          Episode_Reward/landing_center: 0.0000
+            Episode_Reward/landing_edge: 0.0000
+   Episode_Reward/world_forward_deficit: -0.0101
+  Episode_Reward/world_forward_progress: 0.6358
+  Episode_Reward/path_lateral_deviation: -0.1433
+      Episode_Reward/path_heading_error: -0.0504
+   Episode_Reward/non_wheel_leg_contact: -0.0036
+    Episode_Reward/non_wheel_leg_scrape: -0.0029
+            Episode_Reward/wheel_impact: -0.0013
+      Episode_Reward/stair_straightness: -0.0009
+     Episode_Reward/front_riser_contact: -0.0028
+              Curriculum/terrain_levels: 4.6761
+                  Curriculum/gait_level: 1.0000
+ Curriculum/terrain_tracking_score_mean: 0.7856
+Curriculum/terrain_forward_progress_score_mean: 0.9341
+Curriculum/terrain_platform_success_rate: 0.0000
+        Curriculum/terrain_move_up_rate: 0.6550
+      Curriculum/terrain_move_down_rate: 0.1843
+     Curriculum/v11_responsible_fl_rate: 0.7141
+     Curriculum/v11_responsible_fr_rate: 0.2859
+ Curriculum/v11_responsibility_tie_rate: 0.0000
+Curriculum/v11_front_mobility_gate_rate: 0.0713
+    Curriculum/v11_front_hipy_deviation: 0.4795
+    Curriculum/v11_front_knee_deviation: 0.5466
+        Curriculum/v11_front_hipy_share: 0.4714
+       Curriculum/v11_front_knee_excess: 0.0189
+  Curriculum/v11_front_knee_excess_rate: 0.0306
+       Curriculum/v11_front_hipy_escrow: 0.0191
+Curriculum/v11_front_upperleg_torso_angle: 1.2477
+Curriculum/v11_front_upperleg_parallel_cosine: 0.3087
+Curriculum/v11_front_riser_contact_rate: 0.0026
+Curriculum/v11_front_collision_event_rate: 0.0002
+Curriculum/v11_front_collision_latched_rate: 0.0002
+        Curriculum/v11_expected_fl_rate: 0.0004
+        Curriculum/v11_expected_fr_rate: 0.0009
+   Curriculum/v11_completed_risers_mean: 0.0013
+Curriculum/v11_alternation_compliance_rate: 0.0000
+Curriculum/v11_alternation_violation_rate: 1.1671
+Curriculum/v11_crossing_clearance_margin: 0.0655
+Curriculum/v11_post_first_collision_rate: 0.0308
+       Curriculum/v11_anchor_valid_rate: 0.0001
+    Curriculum/v11_anchor_support_steps: 0.0003
+       Curriculum/v11_clearance_surplus: 0.0000
+Curriculum/v11_confirmed_violation_rate: 0.0000
+      Curriculum/v11_target_active_rate: 0.1038
+     Curriculum/v11_eligible_wheel_rate: 0.1037
+          Curriculum/v11_clearance_rate: 0.0158
+           Curriculum/v11_crossing_rate: 0.1277
+            Curriculum/v11_support_rate: 0.0015
+Curriculum/v11_physical_completion_rate: 0.0000
+Curriculum/v11_rewarded_alternation_rate: 0.0000
+   Curriculum/v11_descent_target_active: 0.1058
+  Curriculum/v11_descent_front_complete: 0.0647
+   Curriculum/v11_descent_rear_complete: 0.0000
+Curriculum/v11_descent_completion_event: 0.0000
+Curriculum/v11_descent_rear_support_event_rate: 0.0000
+Curriculum/v11_descent_rear_follow_gap_steps: 0.0428
+ Curriculum/v11_descent_rear_roll_error: 0.0038
+Curriculum/v11_descent_three_plus_contact_rate: 0.6285
+          Curriculum/v11_turn_yaw_error: 0.2280
+           Curriculum/v11_turn_xy_speed: 0.1702
+       Curriculum/v11_turn_action_delta: 0.5408
+     Metrics/base_velocity/error_vel_xy: 0.3643
+    Metrics/base_velocity/error_vel_yaw: 0.3269
+           Metrics/base_velocity/base_z: 0.5784
+         Metrics/base_velocity/knee_pos: 0.7310
+           Episode_Termination/time_out: 0.8235
+    Episode_Termination/illegal_contact: 0.0150
+  Episode_Termination/bad_orientation_2: 0.0160
+Episode_Termination/front_riser_collision: 0.1458
+--------------------------------------------------------------------------------
+                         Iteration time: 2.83s
+                           Time elapsed: 08:18:39
+                                    ETA: 15:36:52
+
+################################################################################
+[1m                         Learning iteration 10421/30000                         [0m 
+
+                               Run name: v11_6d_env8192_fresh_30000
+                            Total steps: 2049048576 
+                       Steps per second: 69602 
+                        Collection time: 2.670s 
+                          Learning time: 0.155s 
+                        Mean value loss: 0.3063
+                    Mean surrogate loss: -0.0041
+                      Mean entropy loss: 9.7047
+                            Mean reward: 116.43
+                    Mean episode length: 938.17
+                        Mean action std: 0.46
+           Episode_Reward/is_terminated: -0.0008
+            Episode_Reward/lin_vel_z_l2: -0.0458
+           Episode_Reward/ang_vel_xy_l2: -0.0648
+     Episode_Reward/flat_orientation_l2: -0.0092
+        Episode_Reward/joint_torques_l2: -0.0615
+            Episode_Reward/joint_acc_l2: -0.0590
+        Episode_Reward/joint_pos_limits: -0.0014
+  Episode_Reward/hipx_joint_pos_penalty: -0.0846
+  Episode_Reward/hipy_joint_pos_penalty: -0.0514
+  Episode_Reward/knee_joint_pos_penalty: -0.0493
+            Episode_Reward/joint_mirror: -0.0690
+          Episode_Reward/action_rate_l2: -0.0979
+        Episode_Reward/action_smooth_l2: -0.3787
+      Episode_Reward/undesired_contacts: -0.0302
+          Episode_Reward/contact_forces: -0.0362
+    Episode_Reward/track_lin_vel_xy_exp: 4.1536
+     Episode_Reward/track_ang_vel_z_exp: 2.5210
+    Episode_Reward/feet_slide_ang_z_cmd: -0.0680
+             Episode_Reward/stand_still: -0.1471
+ Episode_Reward/bad_orientation_penalty: -0.0114
+      Episode_Reward/joint_acc_wheel_l2: -0.0668
+           Episode_Reward/landing_event: 0.0000
+   Episode_Reward/platform_exit_success: 0.0000
+      Episode_Reward/clearance_progress: 0.0000
+   Episode_Reward/descent_step_complete: 0.0000
+Episode_Reward/descent_rear_follow_delay: -0.0001
+Episode_Reward/descent_rear_roll_consistency: -0.0008
+       Episode_Reward/pure_yaw_xy_drift: -0.0064
+Episode_Reward/front_hipy_participation_settlement: 0.0000
+       Episode_Reward/front_knee_excess: -0.0032
+          Episode_Reward/landing_center: 0.0000
+            Episode_Reward/landing_edge: 0.0000
+   Episode_Reward/world_forward_deficit: -0.0112
+  Episode_Reward/world_forward_progress: 0.7567
+  Episode_Reward/path_lateral_deviation: -0.1788
+      Episode_Reward/path_heading_error: -0.0663
+   Episode_Reward/non_wheel_leg_contact: -0.0036
+    Episode_Reward/non_wheel_leg_scrape: -0.0028
+            Episode_Reward/wheel_impact: -0.0015
+      Episode_Reward/stair_straightness: -0.0010
+     Episode_Reward/front_riser_contact: -0.0021
+              Curriculum/terrain_levels: 4.6769
+                  Curriculum/gait_level: 1.0000
+ Curriculum/terrain_tracking_score_mean: 0.8212
+Curriculum/terrain_forward_progress_score_mean: 0.9305
+Curriculum/terrain_platform_success_rate: 0.0139
+        Curriculum/terrain_move_up_rate: 0.6915
+      Curriculum/terrain_move_down_rate: 0.1625
+     Curriculum/v11_responsible_fl_rate: 0.7141
+     Curriculum/v11_responsible_fr_rate: 0.2859
+ Curriculum/v11_responsibility_tie_rate: 0.0000
+Curriculum/v11_front_mobility_gate_rate: 0.0707
+    Curriculum/v11_front_hipy_deviation: 0.4681
+    Curriculum/v11_front_knee_deviation: 0.5526
+        Curriculum/v11_front_hipy_share: 0.4647
+       Curriculum/v11_front_knee_excess: 0.0194
+  Curriculum/v11_front_knee_excess_rate: 0.0313
+       Curriculum/v11_front_hipy_escrow: 0.0196
+Curriculum/v11_front_upperleg_torso_angle: 1.2575
+Curriculum/v11_front_upperleg_parallel_cosine: 0.2996
+Curriculum/v11_front_riser_contact_rate: 0.0027
+Curriculum/v11_front_collision_event_rate: 0.0002
+Curriculum/v11_front_collision_latched_rate: 0.0002
+        Curriculum/v11_expected_fl_rate: 0.0004
+        Curriculum/v11_expected_fr_rate: 0.0010
+   Curriculum/v11_completed_risers_mean: 0.0014
+Curriculum/v11_alternation_compliance_rate: 0.0000
+Curriculum/v11_alternation_violation_rate: 1.1671
+Curriculum/v11_crossing_clearance_margin: 0.0656
+Curriculum/v11_post_first_collision_rate: 0.0308
+       Curriculum/v11_anchor_valid_rate: 0.0000
+    Curriculum/v11_anchor_support_steps: 0.0002
+       Curriculum/v11_clearance_surplus: 0.0000
+Curriculum/v11_confirmed_violation_rate: 0.0000
+      Curriculum/v11_target_active_rate: 0.1046
+     Curriculum/v11_eligible_wheel_rate: 0.1044
+          Curriculum/v11_clearance_rate: 0.0155
+           Curriculum/v11_crossing_rate: 0.1291
+            Curriculum/v11_support_rate: 0.0019
+Curriculum/v11_physical_completion_rate: 0.0000
+Curriculum/v11_rewarded_alternation_rate: 0.0000
+   Curriculum/v11_descent_target_active: 0.1055
+  Curriculum/v11_descent_front_complete: 0.0636
+   Curriculum/v11_descent_rear_complete: 0.0000
+Curriculum/v11_descent_completion_event: 0.0000
+Curriculum/v11_descent_rear_support_event_rate: 0.0000
+Curriculum/v11_descent_rear_follow_gap_steps: 0.0519
+ Curriculum/v11_descent_rear_roll_error: 0.0035
+Curriculum/v11_descent_three_plus_contact_rate: 0.6226
+          Curriculum/v11_turn_yaw_error: 0.2318
+           Curriculum/v11_turn_xy_speed: 0.1751
+       Curriculum/v11_turn_action_delta: 0.5411
+     Metrics/base_velocity/error_vel_xy: 0.3722
+    Metrics/base_velocity/error_vel_yaw: 0.3379
+           Metrics/base_velocity/base_z: 0.5846
+         Metrics/base_velocity/knee_pos: 0.7143
+           Episode_Termination/time_out: 0.8232
+    Episode_Termination/illegal_contact: 0.0149
+  Episode_Termination/bad_orientation_2: 0.0163
+Episode_Termination/front_riser_collision: 0.1460
+--------------------------------------------------------------------------------
+                         Iteration time: 2.82s
+                           Time elapsed: 08:18:42
+                                    ETA: 15:36:49
+
+################################################################################
+[1m                         Learning iteration 10422/30000                         [0m 
+
+                               Run name: v11_6d_env8192_fresh_30000
+                            Total steps: 2049245184 
+                       Steps per second: 69856 
+                        Collection time: 2.660s 
+                          Learning time: 0.155s 
+                        Mean value loss: 0.3516
+                    Mean surrogate loss: -0.0057
+                      Mean entropy loss: 9.7073
+                            Mean reward: 111.49
+                    Mean episode length: 883.87
+                        Mean action std: 0.46
+           Episode_Reward/is_terminated: -0.0013
+            Episode_Reward/lin_vel_z_l2: -0.0452
+           Episode_Reward/ang_vel_xy_l2: -0.0611
+     Episode_Reward/flat_orientation_l2: -0.0096
+        Episode_Reward/joint_torques_l2: -0.0592
+            Episode_Reward/joint_acc_l2: -0.0539
+        Episode_Reward/joint_pos_limits: -0.0012
+  Episode_Reward/hipx_joint_pos_penalty: -0.0775
+  Episode_Reward/hipy_joint_pos_penalty: -0.0474
+  Episode_Reward/knee_joint_pos_penalty: -0.0455
+            Episode_Reward/joint_mirror: -0.0657
+          Episode_Reward/action_rate_l2: -0.0921
+        Episode_Reward/action_smooth_l2: -0.3544
+      Episode_Reward/undesired_contacts: -0.0284
+          Episode_Reward/contact_forces: -0.0319
+    Episode_Reward/track_lin_vel_xy_exp: 3.8642
+     Episode_Reward/track_ang_vel_z_exp: 2.3533
+    Episode_Reward/feet_slide_ang_z_cmd: -0.0578
+             Episode_Reward/stand_still: -0.1238
+ Episode_Reward/bad_orientation_penalty: -0.0132
+      Episode_Reward/joint_acc_wheel_l2: -0.0618
+           Episode_Reward/landing_event: 0.0000
+   Episode_Reward/platform_exit_success: 0.0000
+      Episode_Reward/clearance_progress: 0.0000
+   Episode_Reward/descent_step_complete: 0.0000
+Episode_Reward/descent_rear_follow_delay: -0.0002
+Episode_Reward/descent_rear_roll_consistency: -0.0006
+       Episode_Reward/pure_yaw_xy_drift: -0.0056
+Episode_Reward/front_hipy_participation_settlement: 0.0000
+       Episode_Reward/front_knee_excess: -0.0038
+          Episode_Reward/landing_center: 0.0000
+            Episode_Reward/landing_edge: 0.0000
+   Episode_Reward/world_forward_deficit: -0.0103
+  Episode_Reward/world_forward_progress: 0.7518
+  Episode_Reward/path_lateral_deviation: -0.1586
+      Episode_Reward/path_heading_error: -0.0589
+   Episode_Reward/non_wheel_leg_contact: -0.0051
+    Episode_Reward/non_wheel_leg_scrape: -0.0036
+            Episode_Reward/wheel_impact: -0.0017
+      Episode_Reward/stair_straightness: -0.0012
+     Episode_Reward/front_riser_contact: -0.0027
+              Curriculum/terrain_levels: 4.6756
+                  Curriculum/gait_level: 1.0000
+ Curriculum/terrain_tracking_score_mean: 0.7644
+Curriculum/terrain_forward_progress_score_mean: 0.8832
+Curriculum/terrain_platform_success_rate: 0.0104
+        Curriculum/terrain_move_up_rate: 0.5938
+      Curriculum/terrain_move_down_rate: 0.2585
+     Curriculum/v11_responsible_fl_rate: 0.7141
+     Curriculum/v11_responsible_fr_rate: 0.2859
+ Curriculum/v11_responsibility_tie_rate: 0.0000
+Curriculum/v11_front_mobility_gate_rate: 0.0700
+    Curriculum/v11_front_hipy_deviation: 0.4699
+    Curriculum/v11_front_knee_deviation: 0.5531
+        Curriculum/v11_front_hipy_share: 0.4640
+       Curriculum/v11_front_knee_excess: 0.0191
+  Curriculum/v11_front_knee_excess_rate: 0.0309
+       Curriculum/v11_front_hipy_escrow: 0.0185
+Curriculum/v11_front_upperleg_torso_angle: 1.2551
+Curriculum/v11_front_upperleg_parallel_cosine: 0.3019
+Curriculum/v11_front_riser_contact_rate: 0.0028
+Curriculum/v11_front_collision_event_rate: 0.0002
+Curriculum/v11_front_collision_latched_rate: 0.0002
+        Curriculum/v11_expected_fl_rate: 0.0005
+        Curriculum/v11_expected_fr_rate: 0.0008
+   Curriculum/v11_completed_risers_mean: 0.0013
+Curriculum/v11_alternation_compliance_rate: 0.0000
+Curriculum/v11_alternation_violation_rate: 1.1671
+Curriculum/v11_crossing_clearance_margin: 0.0656
+Curriculum/v11_post_first_collision_rate: 0.0308
+       Curriculum/v11_anchor_valid_rate: 0.0000
+    Curriculum/v11_anchor_support_steps: 0.0001
+       Curriculum/v11_clearance_surplus: 0.0000
+Curriculum/v11_confirmed_violation_rate: 0.0000
+      Curriculum/v11_target_active_rate: 0.1042
+     Curriculum/v11_eligible_wheel_rate: 0.1041
+          Curriculum/v11_clearance_rate: 0.0156
+           Curriculum/v11_crossing_rate: 0.1279
+            Curriculum/v11_support_rate: 0.0015
+Curriculum/v11_physical_completion_rate: 0.0000
+Curriculum/v11_rewarded_alternation_rate: 0.0000
+   Curriculum/v11_descent_target_active: 0.1043
+  Curriculum/v11_descent_front_complete: 0.0632
+   Curriculum/v11_descent_rear_complete: 0.0000
+Curriculum/v11_descent_completion_event: 0.0000
+Curriculum/v11_descent_rear_support_event_rate: 0.0000
+Curriculum/v11_descent_rear_follow_gap_steps: 0.0469
+ Curriculum/v11_descent_rear_roll_error: 0.0032
+Curriculum/v11_descent_three_plus_contact_rate: 0.6242
+          Curriculum/v11_turn_yaw_error: 0.2254
+           Curriculum/v11_turn_xy_speed: 0.1736
+       Curriculum/v11_turn_action_delta: 0.5394
+     Metrics/base_velocity/error_vel_xy: 0.3565
+    Metrics/base_velocity/error_vel_yaw: 0.3183
+           Metrics/base_velocity/base_z: 0.5729
+         Metrics/base_velocity/knee_pos: 0.7385
+           Episode_Termination/time_out: 0.8228
+    Episode_Termination/illegal_contact: 0.0152
+  Episode_Termination/bad_orientation_2: 0.0159
+Episode_Termination/front_riser_collision: 0.1465
+--------------------------------------------------------------------------------
+                         Iteration time: 2.81s
+                           Time elapsed: 08:18:44
+                                    ETA: 15:36:46
+
+################################################################################
+[1m                         Learning iteration 10423/30000                         [0m 
+
+                               Run name: v11_6d_env8192_fresh_30000
+                            Total steps: 2049441792 
+                       Steps per second: 69534 
+                        Collection time: 2.672s 
+                          Learning time: 0.155s 
+                        Mean value loss: 0.2697
+                    Mean surrogate loss: -0.0072
+                      Mean entropy loss: 9.7070
+                            Mean reward: 111.15
+                    Mean episode length: 883.55
+                        Mean action std: 0.46
+           Episode_Reward/is_terminated: -0.0011
+            Episode_Reward/lin_vel_z_l2: -0.0455
+           Episode_Reward/ang_vel_xy_l2: -0.0629
+     Episode_Reward/flat_orientation_l2: -0.0094
+        Episode_Reward/joint_torques_l2: -0.0600
+            Episode_Reward/joint_acc_l2: -0.0562
+        Episode_Reward/joint_pos_limits: -0.0009
+  Episode_Reward/hipx_joint_pos_penalty: -0.0845
+  Episode_Reward/hipy_joint_pos_penalty: -0.0489
+  Episode_Reward/knee_joint_pos_penalty: -0.0477
+            Episode_Reward/joint_mirror: -0.0672
+          Episode_Reward/action_rate_l2: -0.0958
+        Episode_Reward/action_smooth_l2: -0.3698
+      Episode_Reward/undesired_contacts: -0.0262
+          Episode_Reward/contact_forces: -0.0318
+    Episode_Reward/track_lin_vel_xy_exp: 4.0263
+     Episode_Reward/track_ang_vel_z_exp: 2.4509
+    Episode_Reward/feet_slide_ang_z_cmd: -0.0579
+             Episode_Reward/stand_still: -0.1422
+ Episode_Reward/bad_orientation_penalty: 0.0000
+      Episode_Reward/joint_acc_wheel_l2: -0.0627
+           Episode_Reward/landing_event: 0.0000
+   Episode_Reward/platform_exit_success: 0.0000
+      Episode_Reward/clearance_progress: 0.0000
+   Episode_Reward/descent_step_complete: 0.0000
+Episode_Reward/descent_rear_follow_delay: -0.0000
+Episode_Reward/descent_rear_roll_consistency: -0.0005
+       Episode_Reward/pure_yaw_xy_drift: -0.0052
+Episode_Reward/front_hipy_participation_settlement: 0.0000
+       Episode_Reward/front_knee_excess: -0.0028
+          Episode_Reward/landing_center: 0.0000
+            Episode_Reward/landing_edge: 0.0000
+   Episode_Reward/world_forward_deficit: -0.0126
+  Episode_Reward/world_forward_progress: 0.6672
+  Episode_Reward/path_lateral_deviation: -0.1437
+      Episode_Reward/path_heading_error: -0.0518
+   Episode_Reward/non_wheel_leg_contact: -0.0038
+    Episode_Reward/non_wheel_leg_scrape: -0.0031
+            Episode_Reward/wheel_impact: -0.0013
+      Episode_Reward/stair_straightness: -0.0009
+     Episode_Reward/front_riser_contact: -0.0026
+              Curriculum/terrain_levels: 4.6749
+                  Curriculum/gait_level: 1.0000
+ Curriculum/terrain_tracking_score_mean: 0.7964
+Curriculum/terrain_forward_progress_score_mean: 0.8608
+Curriculum/terrain_platform_success_rate: 0.0000
+        Curriculum/terrain_move_up_rate: 0.6494
+      Curriculum/terrain_move_down_rate: 0.2103
+     Curriculum/v11_responsible_fl_rate: 0.7141
+     Curriculum/v11_responsible_fr_rate: 0.2859
+ Curriculum/v11_responsibility_tie_rate: 0.0000
+Curriculum/v11_front_mobility_gate_rate: 0.0708
+    Curriculum/v11_front_hipy_deviation: 0.4735
+    Curriculum/v11_front_knee_deviation: 0.5550
+        Curriculum/v11_front_hipy_share: 0.4653
+       Curriculum/v11_front_knee_excess: 0.0194
+  Curriculum/v11_front_knee_excess_rate: 0.0314
+       Curriculum/v11_front_hipy_escrow: 0.0185
+Curriculum/v11_front_upperleg_torso_angle: 1.2570
+Curriculum/v11_front_upperleg_parallel_cosine: 0.3004
+Curriculum/v11_front_riser_contact_rate: 0.0023
+Curriculum/v11_front_collision_event_rate: 0.0002
+Curriculum/v11_front_collision_latched_rate: 0.0002
+        Curriculum/v11_expected_fl_rate: 0.0004
+        Curriculum/v11_expected_fr_rate: 0.0006
+   Curriculum/v11_completed_risers_mean: 0.0010
+Curriculum/v11_alternation_compliance_rate: 0.0000
+Curriculum/v11_alternation_violation_rate: 1.1673
+Curriculum/v11_crossing_clearance_margin: 0.0656
+Curriculum/v11_post_first_collision_rate: 0.0307
+       Curriculum/v11_anchor_valid_rate: 0.0000
+    Curriculum/v11_anchor_support_steps: 0.0001
+       Curriculum/v11_clearance_surplus: 0.0000
+Curriculum/v11_confirmed_violation_rate: 0.0000
+      Curriculum/v11_target_active_rate: 0.1027
+     Curriculum/v11_eligible_wheel_rate: 0.1027
+          Curriculum/v11_clearance_rate: 0.0157
+           Curriculum/v11_crossing_rate: 0.1262
+            Curriculum/v11_support_rate: 0.0014
+Curriculum/v11_physical_completion_rate: 0.0000
+Curriculum/v11_rewarded_alternation_rate: 0.0000
+   Curriculum/v11_descent_target_active: 0.1083
+  Curriculum/v11_descent_front_complete: 0.0608
+   Curriculum/v11_descent_rear_complete: 0.0000
+Curriculum/v11_descent_completion_event: 0.0000
+Curriculum/v11_descent_rear_support_event_rate: 0.0000
+Curriculum/v11_descent_rear_follow_gap_steps: 0.0502
+ Curriculum/v11_descent_rear_roll_error: 0.0032
+Curriculum/v11_descent_three_plus_contact_rate: 0.6228
+          Curriculum/v11_turn_yaw_error: 0.2275
+           Curriculum/v11_turn_xy_speed: 0.1779
+       Curriculum/v11_turn_action_delta: 0.5393
+     Metrics/base_velocity/error_vel_xy: 0.3617
+    Metrics/base_velocity/error_vel_yaw: 0.3229
+           Metrics/base_velocity/base_z: 0.5953
+         Metrics/base_velocity/knee_pos: 0.7186
+           Episode_Termination/time_out: 0.8221
+    Episode_Termination/illegal_contact: 0.0156
+  Episode_Termination/bad_orientation_2: 0.0157
+Episode_Termination/front_riser_collision: 0.1470
+--------------------------------------------------------------------------------
+                         Iteration time: 2.83s
+                           Time elapsed: 08:18:47
+                                    ETA: 15:36:43
+
+################################################################################
+[1m                         Learning iteration 10424/30000                         [0m 
+
+                               Run name: v11_6d_env8192_fresh_30000
+                            Total steps: 2049638400 
+                       Steps per second: 69717 
+                        Collection time: 2.665s 
+                          Learning time: 0.155s 
+                        Mean value loss: 0.2965
+                    Mean surrogate loss: -0.0063
+                      Mean entropy loss: 9.6999
+                            Mean reward: 111.72
+                    Mean episode length: 913.93
+                        Mean action std: 0.46
+           Episode_Reward/is_terminated: -0.0007
+            Episode_Reward/lin_vel_z_l2: -0.0410
+           Episode_Reward/ang_vel_xy_l2: -0.0608
+     Episode_Reward/flat_orientation_l2: -0.0094
+        Episode_Reward/joint_torques_l2: -0.0593
+            Episode_Reward/joint_acc_l2: -0.0516
+        Episode_Reward/joint_pos_limits: -0.0009
+  Episode_Reward/hipx_joint_pos_penalty: -0.0873
+  Episode_Reward/hipy_joint_pos_penalty: -0.0528
+  Episode_Reward/knee_joint_pos_penalty: -0.0484
+            Episode_Reward/joint_mirror: -0.0669
+          Episode_Reward/action_rate_l2: -0.0950
+        Episode_Reward/action_smooth_l2: -0.3739
+      Episode_Reward/undesired_contacts: -0.0260
+          Episode_Reward/contact_forces: -0.0317
+    Episode_Reward/track_lin_vel_xy_exp: 4.1898
+     Episode_Reward/track_ang_vel_z_exp: 2.5314
+    Episode_Reward/feet_slide_ang_z_cmd: -0.0656
+             Episode_Reward/stand_still: -0.1791
+ Episode_Reward/bad_orientation_penalty: -0.0204
+      Episode_Reward/joint_acc_wheel_l2: -0.0595
+           Episode_Reward/landing_event: 0.0000
+   Episode_Reward/platform_exit_success: 0.0000
+      Episode_Reward/clearance_progress: 0.0000
+   Episode_Reward/descent_step_complete: 0.0000
+Episode_Reward/descent_rear_follow_delay: -0.0001
+Episode_Reward/descent_rear_roll_consistency: -0.0009
+       Episode_Reward/pure_yaw_xy_drift: -0.0064
+Episode_Reward/front_hipy_participation_settlement: 0.0000
+       Episode_Reward/front_knee_excess: -0.0035
+          Episode_Reward/landing_center: 0.0000
+            Episode_Reward/landing_edge: 0.0000
+   Episode_Reward/world_forward_deficit: -0.0140
+  Episode_Reward/world_forward_progress: 0.7315
+  Episode_Reward/path_lateral_deviation: -0.1670
+      Episode_Reward/path_heading_error: -0.0590
+   Episode_Reward/non_wheel_leg_contact: -0.0053
+    Episode_Reward/non_wheel_leg_scrape: -0.0039
+            Episode_Reward/wheel_impact: -0.0014
+      Episode_Reward/stair_straightness: -0.0011
+     Episode_Reward/front_riser_contact: -0.0020
+              Curriculum/terrain_levels: 4.6784
+                  Curriculum/gait_level: 1.0000
+ Curriculum/terrain_tracking_score_mean: 0.8277
+Curriculum/terrain_forward_progress_score_mean: 0.9308
+Curriculum/terrain_platform_success_rate: 0.0000
+        Curriculum/terrain_move_up_rate: 0.6793
+      Curriculum/terrain_move_down_rate: 0.1498
+     Curriculum/v11_responsible_fl_rate: 0.7141
+     Curriculum/v11_responsible_fr_rate: 0.2859
+ Curriculum/v11_responsibility_tie_rate: 0.0000
+Curriculum/v11_front_mobility_gate_rate: 0.0710
+    Curriculum/v11_front_hipy_deviation: 0.4703
+    Curriculum/v11_front_knee_deviation: 0.5526
+        Curriculum/v11_front_hipy_share: 0.4625
+       Curriculum/v11_front_knee_excess: 0.0194
+  Curriculum/v11_front_knee_excess_rate: 0.0315
+       Curriculum/v11_front_hipy_escrow: 0.0191
+Curriculum/v11_front_upperleg_torso_angle: 1.2585
+Curriculum/v11_front_upperleg_parallel_cosine: 0.2990
+Curriculum/v11_front_riser_contact_rate: 0.0024
+Curriculum/v11_front_collision_event_rate: 0.0001
+Curriculum/v11_front_collision_latched_rate: 0.0001
+        Curriculum/v11_expected_fl_rate: 0.0003
+        Curriculum/v11_expected_fr_rate: 0.0006
+   Curriculum/v11_completed_risers_mean: 0.0009
+Curriculum/v11_alternation_compliance_rate: 0.0000
+Curriculum/v11_alternation_violation_rate: 1.1673
+Curriculum/v11_crossing_clearance_margin: 0.0656
+Curriculum/v11_post_first_collision_rate: 0.0307
+       Curriculum/v11_anchor_valid_rate: 0.0000
+    Curriculum/v11_anchor_support_steps: 0.0000
+       Curriculum/v11_clearance_surplus: 0.0000
+Curriculum/v11_confirmed_violation_rate: 0.0000
+      Curriculum/v11_target_active_rate: 0.1032
+     Curriculum/v11_eligible_wheel_rate: 0.1031
+          Curriculum/v11_clearance_rate: 0.0146
+           Curriculum/v11_crossing_rate: 0.1287
+            Curriculum/v11_support_rate: 0.0016
+Curriculum/v11_physical_completion_rate: 0.0000
+Curriculum/v11_rewarded_alternation_rate: 0.0000
+   Curriculum/v11_descent_target_active: 0.1062
+  Curriculum/v11_descent_front_complete: 0.0624
+   Curriculum/v11_descent_rear_complete: 0.0000
+Curriculum/v11_descent_completion_event: 0.0000
+Curriculum/v11_descent_rear_support_event_rate: 0.0000
+Curriculum/v11_descent_rear_follow_gap_steps: 0.0583
+ Curriculum/v11_descent_rear_roll_error: 0.0035
+Curriculum/v11_descent_three_plus_contact_rate: 0.6241
+          Curriculum/v11_turn_yaw_error: 0.2261
+           Curriculum/v11_turn_xy_speed: 0.1753
+       Curriculum/v11_turn_action_delta: 0.5405
+     Metrics/base_velocity/error_vel_xy: 0.3537
+    Metrics/base_velocity/error_vel_yaw: 0.3287
+           Metrics/base_velocity/base_z: 0.5925
+         Metrics/base_velocity/knee_pos: 0.7156
+           Episode_Termination/time_out: 0.8218
+    Episode_Termination/illegal_contact: 0.0157
+  Episode_Termination/bad_orientation_2: 0.0155
+Episode_Termination/front_riser_collision: 0.1473
+--------------------------------------------------------------------------------
+                         Iteration time: 2.82s
+                           Time elapsed: 08:18:50
+                                    ETA: 15:36:40
+
+################################################################################
+[1m                         Learning iteration 10425/30000                         [0m 
+
+                               Run name: v11_6d_env8192_fresh_30000
+                            Total steps: 2049835008 
+                       Steps per second: 69480 
+                        Collection time: 2.675s 
+                          Learning time: 0.155s 
+                        Mean value loss: 0.3753
+                    Mean surrogate loss: -0.0062
+                      Mean entropy loss: 9.7042
+                            Mean reward: 111.08
+                    Mean episode length: 888.99
+                        Mean action std: 0.46
+           Episode_Reward/is_terminated: -0.0012
+            Episode_Reward/lin_vel_z_l2: -0.0454
+           Episode_Reward/ang_vel_xy_l2: -0.0629
+     Episode_Reward/flat_orientation_l2: -0.0098
+        Episode_Reward/joint_torques_l2: -0.0586
+            Episode_Reward/joint_acc_l2: -0.0562
+        Episode_Reward/joint_pos_limits: -0.0015
+  Episode_Reward/hipx_joint_pos_penalty: -0.0844
+  Episode_Reward/hipy_joint_pos_penalty: -0.0480
+  Episode_Reward/knee_joint_pos_penalty: -0.0480
+            Episode_Reward/joint_mirror: -0.0664
+          Episode_Reward/action_rate_l2: -0.0944
+        Episode_Reward/action_smooth_l2: -0.3638
+      Episode_Reward/undesired_contacts: -0.0259
+          Episode_Reward/contact_forces: -0.0335
+    Episode_Reward/track_lin_vel_xy_exp: 3.9219
+     Episode_Reward/track_ang_vel_z_exp: 2.3803
+    Episode_Reward/feet_slide_ang_z_cmd: -0.0751
+             Episode_Reward/stand_still: -0.1589
+ Episode_Reward/bad_orientation_penalty: -0.0294
+      Episode_Reward/joint_acc_wheel_l2: -0.0627
+           Episode_Reward/landing_event: 0.0000
+   Episode_Reward/platform_exit_success: 0.0000
+      Episode_Reward/clearance_progress: 0.0000
+   Episode_Reward/descent_step_complete: 0.0000
+Episode_Reward/descent_rear_follow_delay: -0.0002
+Episode_Reward/descent_rear_roll_consistency: -0.0006
+       Episode_Reward/pure_yaw_xy_drift: -0.0069
+Episode_Reward/front_hipy_participation_settlement: 0.0000
+       Episode_Reward/front_knee_excess: -0.0030
+          Episode_Reward/landing_center: 0.0000
+            Episode_Reward/landing_edge: 0.0000
+   Episode_Reward/world_forward_deficit: -0.0116
+  Episode_Reward/world_forward_progress: 0.6482
+  Episode_Reward/path_lateral_deviation: -0.1493
+      Episode_Reward/path_heading_error: -0.0642
+   Episode_Reward/non_wheel_leg_contact: -0.0037
+    Episode_Reward/non_wheel_leg_scrape: -0.0030
+            Episode_Reward/wheel_impact: -0.0015
+      Episode_Reward/stair_straightness: -0.0010
+     Episode_Reward/front_riser_contact: -0.0026
+              Curriculum/terrain_levels: 4.6766
+                  Curriculum/gait_level: 1.0000
+ Curriculum/terrain_tracking_score_mean: 0.7740
+Curriculum/terrain_forward_progress_score_mean: 0.8971
+Curriculum/terrain_platform_success_rate: 0.0000
+        Curriculum/terrain_move_up_rate: 0.6326
+      Curriculum/terrain_move_down_rate: 0.2407
+     Curriculum/v11_responsible_fl_rate: 0.7141
+     Curriculum/v11_responsible_fr_rate: 0.2859
+ Curriculum/v11_responsibility_tie_rate: 0.0000
+Curriculum/v11_front_mobility_gate_rate: 0.0700
+    Curriculum/v11_front_hipy_deviation: 0.4685
+    Curriculum/v11_front_knee_deviation: 0.5594
+        Curriculum/v11_front_hipy_share: 0.4598
+       Curriculum/v11_front_knee_excess: 0.0192
+  Curriculum/v11_front_knee_excess_rate: 0.0313
+       Curriculum/v11_front_hipy_escrow: 0.0192
+Curriculum/v11_front_upperleg_torso_angle: 1.2617
+Curriculum/v11_front_upperleg_parallel_cosine: 0.2962
+Curriculum/v11_front_riser_contact_rate: 0.0029
+Curriculum/v11_front_collision_event_rate: 0.0002
+Curriculum/v11_front_collision_latched_rate: 0.0002
+        Curriculum/v11_expected_fl_rate: 0.0003
+        Curriculum/v11_expected_fr_rate: 0.0006
+   Curriculum/v11_completed_risers_mean: 0.0008
+Curriculum/v11_alternation_compliance_rate: 0.0000
+Curriculum/v11_alternation_violation_rate: 1.1673
+Curriculum/v11_crossing_clearance_margin: 0.0656
+Curriculum/v11_post_first_collision_rate: 0.0307
+       Curriculum/v11_anchor_valid_rate: 0.0001
+    Curriculum/v11_anchor_support_steps: 0.0004
+       Curriculum/v11_clearance_surplus: 0.0000
+Curriculum/v11_confirmed_violation_rate: 0.0000
+      Curriculum/v11_target_active_rate: 0.1028
+     Curriculum/v11_eligible_wheel_rate: 0.1026
+          Curriculum/v11_clearance_rate: 0.0142
+           Curriculum/v11_crossing_rate: 0.1275
+            Curriculum/v11_support_rate: 0.0013
+Curriculum/v11_physical_completion_rate: 0.0000
+Curriculum/v11_rewarded_alternation_rate: 0.0000
+   Curriculum/v11_descent_target_active: 0.1042
+  Curriculum/v11_descent_front_complete: 0.0635
+   Curriculum/v11_descent_rear_complete: 0.0000
+Curriculum/v11_descent_completion_event: 0.0000
+Curriculum/v11_descent_rear_support_event_rate: 0.0000
+Curriculum/v11_descent_rear_follow_gap_steps: 0.0332
+ Curriculum/v11_descent_rear_roll_error: 0.0035
+Curriculum/v11_descent_three_plus_contact_rate: 0.6219
+          Curriculum/v11_turn_yaw_error: 0.2227
+           Curriculum/v11_turn_xy_speed: 0.1790
+       Curriculum/v11_turn_action_delta: 0.5374
+     Metrics/base_velocity/error_vel_xy: 0.3611
+    Metrics/base_velocity/error_vel_yaw: 0.3269
+           Metrics/base_velocity/base_z: 0.5994
+         Metrics/base_velocity/knee_pos: 0.7198
+           Episode_Termination/time_out: 0.8212
+    Episode_Termination/illegal_contact: 0.0154
+  Episode_Termination/bad_orientation_2: 0.0156
+Episode_Termination/front_riser_collision: 0.1481
+--------------------------------------------------------------------------------
+                         Iteration time: 2.83s
+                           Time elapsed: 08:18:53
+                                    ETA: 15:36:37
+
+################################################################################
+[1m                         Learning iteration 10426/30000                         [0m 
+
+                               Run name: v11_6d_env8192_fresh_30000
+                            Total steps: 2050031616 
+                       Steps per second: 69660 
+                        Collection time: 2.667s 
+                          Learning time: 0.155s 
+                        Mean value loss: 0.3318
+                    Mean surrogate loss: -0.0058
+                      Mean entropy loss: 9.7103
+                            Mean reward: 112.78
+                    Mean episode length: 907.26
+                        Mean action std: 0.46
+           Episode_Reward/is_terminated: -0.0012
+            Episode_Reward/lin_vel_z_l2: -0.0418
+           Episode_Reward/ang_vel_xy_l2: -0.0585
+     Episode_Reward/flat_orientation_l2: -0.0093
+        Episode_Reward/joint_torques_l2: -0.0566
+            Episode_Reward/joint_acc_l2: -0.0508
+        Episode_Reward/joint_pos_limits: -0.0008
+  Episode_Reward/hipx_joint_pos_penalty: -0.0826
+  Episode_Reward/hipy_joint_pos_penalty: -0.0455
+  Episode_Reward/knee_joint_pos_penalty: -0.0432
+            Episode_Reward/joint_mirror: -0.0648
+          Episode_Reward/action_rate_l2: -0.0919
+        Episode_Reward/action_smooth_l2: -0.3612
+      Episode_Reward/undesired_contacts: -0.0218
+          Episode_Reward/contact_forces: -0.0309
+    Episode_Reward/track_lin_vel_xy_exp: 4.0474
+     Episode_Reward/track_ang_vel_z_exp: 2.4379
+    Episode_Reward/feet_slide_ang_z_cmd: -0.0919
+             Episode_Reward/stand_still: -0.1692
+ Episode_Reward/bad_orientation_penalty: -0.0296
+      Episode_Reward/joint_acc_wheel_l2: -0.0547
+           Episode_Reward/landing_event: 0.0000
+   Episode_Reward/platform_exit_success: 0.0000
+      Episode_Reward/clearance_progress: 0.0000
+   Episode_Reward/descent_step_complete: 0.0000
+Episode_Reward/descent_rear_follow_delay: -0.0000
+Episode_Reward/descent_rear_roll_consistency: -0.0006
+       Episode_Reward/pure_yaw_xy_drift: -0.0083
+Episode_Reward/front_hipy_participation_settlement: 0.0000
+       Episode_Reward/front_knee_excess: -0.0033
+          Episode_Reward/landing_center: 0.0000
+            Episode_Reward/landing_edge: 0.0000
+   Episode_Reward/world_forward_deficit: -0.0148
+  Episode_Reward/world_forward_progress: 0.7658
+  Episode_Reward/path_lateral_deviation: -0.1639
+      Episode_Reward/path_heading_error: -0.0575
+   Episode_Reward/non_wheel_leg_contact: -0.0041
+    Episode_Reward/non_wheel_leg_scrape: -0.0027
+            Episode_Reward/wheel_impact: -0.0014
+      Episode_Reward/stair_straightness: -0.0011
+     Episode_Reward/front_riser_contact: -0.0024
+              Curriculum/terrain_levels: 4.6703
+                  Curriculum/gait_level: 1.0000
+ Curriculum/terrain_tracking_score_mean: 0.7989
+Curriculum/terrain_forward_progress_score_mean: 0.8957
+Curriculum/terrain_platform_success_rate: 0.0000
+        Curriculum/terrain_move_up_rate: 0.5988
+      Curriculum/terrain_move_down_rate: 0.2396
+     Curriculum/v11_responsible_fl_rate: 0.7141
+     Curriculum/v11_responsible_fr_rate: 0.2859
+ Curriculum/v11_responsibility_tie_rate: 0.0000
+Curriculum/v11_front_mobility_gate_rate: 0.0710
+    Curriculum/v11_front_hipy_deviation: 0.4658
+    Curriculum/v11_front_knee_deviation: 0.5496
+        Curriculum/v11_front_hipy_share: 0.4632
+       Curriculum/v11_front_knee_excess: 0.0191
+  Curriculum/v11_front_knee_excess_rate: 0.0311
+       Curriculum/v11_front_hipy_escrow: 0.0190
+Curriculum/v11_front_upperleg_torso_angle: 1.2649
+Curriculum/v11_front_upperleg_parallel_cosine: 0.2933
+Curriculum/v11_front_riser_contact_rate: 0.0027
+Curriculum/v11_front_collision_event_rate: 0.0002
+Curriculum/v11_front_collision_latched_rate: 0.0002
+        Curriculum/v11_expected_fl_rate: 0.0002
+        Curriculum/v11_expected_fr_rate: 0.0004
+   Curriculum/v11_completed_risers_mean: 0.0007
+Curriculum/v11_alternation_compliance_rate: 0.0000
+Curriculum/v11_alternation_violation_rate: 1.1673
+Curriculum/v11_crossing_clearance_margin: 0.0656
+Curriculum/v11_post_first_collision_rate: 0.0307
+       Curriculum/v11_anchor_valid_rate: 0.0000
+    Curriculum/v11_anchor_support_steps: 0.0000
+       Curriculum/v11_clearance_surplus: 0.0000
+Curriculum/v11_confirmed_violation_rate: 0.0000
+      Curriculum/v11_target_active_rate: 0.1044
+     Curriculum/v11_eligible_wheel_rate: 0.1043
+          Curriculum/v11_clearance_rate: 0.0157
+           Curriculum/v11_crossing_rate: 0.1273
+            Curriculum/v11_support_rate: 0.0015
+Curriculum/v11_physical_completion_rate: 0.0000
+Curriculum/v11_rewarded_alternation_rate: 0.0000
+   Curriculum/v11_descent_target_active: 0.1058
+  Curriculum/v11_descent_front_complete: 0.0635
+   Curriculum/v11_descent_rear_complete: 0.0000
+Curriculum/v11_descent_completion_event: 0.0000
+Curriculum/v11_descent_rear_support_event_rate: 0.0000
+Curriculum/v11_descent_rear_follow_gap_steps: 0.0428
+ Curriculum/v11_descent_rear_roll_error: 0.0035
+Curriculum/v11_descent_three_plus_contact_rate: 0.6221
+          Curriculum/v11_turn_yaw_error: 0.2165
+           Curriculum/v11_turn_xy_speed: 0.1650
+       Curriculum/v11_turn_action_delta: 0.5355
+     Metrics/base_velocity/error_vel_xy: 0.3339
+    Metrics/base_velocity/error_vel_yaw: 0.3151
+           Metrics/base_velocity/base_z: 0.6001
+         Metrics/base_velocity/knee_pos: 0.7075
+           Episode_Termination/time_out: 0.8191
+    Episode_Termination/illegal_contact: 0.0152
+  Episode_Termination/bad_orientation_2: 0.0161
+Episode_Termination/front_riser_collision: 0.1499
+--------------------------------------------------------------------------------
+                         Iteration time: 2.82s
+                           Time elapsed: 08:18:56
+                                    ETA: 15:36:34
+
+################################################################################
+[1m                         Learning iteration 10427/30000                         [0m 
+
+                               Run name: v11_6d_env8192_fresh_30000
+                            Total steps: 2050228224 
+                       Steps per second: 69172 
+                        Collection time: 2.687s 
+                          Learning time: 0.155s 
+                        Mean value loss: 0.2726
+                    Mean surrogate loss: -0.0054
+                      Mean entropy loss: 9.6992
+                            Mean reward: 113.19
+                    Mean episode length: 913.66
+                        Mean action std: 0.46
+           Episode_Reward/is_terminated: -0.0010
+            Episode_Reward/lin_vel_z_l2: -0.0471
+           Episode_Reward/ang_vel_xy_l2: -0.0642
+     Episode_Reward/flat_orientation_l2: -0.0100
+        Episode_Reward/joint_torques_l2: -0.0611
+            Episode_Reward/joint_acc_l2: -0.0592
+        Episode_Reward/joint_pos_limits: -0.0010
+  Episode_Reward/hipx_joint_pos_penalty: -0.0817
+  Episode_Reward/hipy_joint_pos_penalty: -0.0513
+  Episode_Reward/knee_joint_pos_penalty: -0.0515
+            Episode_Reward/joint_mirror: -0.0696
+          Episode_Reward/action_rate_l2: -0.0970
+        Episode_Reward/action_smooth_l2: -0.3734
+      Episode_Reward/undesired_contacts: -0.0279
+          Episode_Reward/contact_forces: -0.0329
+    Episode_Reward/track_lin_vel_xy_exp: 4.0849
+     Episode_Reward/track_ang_vel_z_exp: 2.4799
+    Episode_Reward/feet_slide_ang_z_cmd: -0.0463
+             Episode_Reward/stand_still: -0.1347
+ Episode_Reward/bad_orientation_penalty: -0.0204
+      Episode_Reward/joint_acc_wheel_l2: -0.0664
+           Episode_Reward/landing_event: 0.0000
+   Episode_Reward/platform_exit_success: 0.0000
+      Episode_Reward/clearance_progress: 0.0000
+   Episode_Reward/descent_step_complete: 0.0000
+Episode_Reward/descent_rear_follow_delay: -0.0000
+Episode_Reward/descent_rear_roll_consistency: -0.0006
+       Episode_Reward/pure_yaw_xy_drift: -0.0042
+Episode_Reward/front_hipy_participation_settlement: 0.0000
+       Episode_Reward/front_knee_excess: -0.0035
+          Episode_Reward/landing_center: 0.0000
+            Episode_Reward/landing_edge: 0.0000
+   Episode_Reward/world_forward_deficit: -0.0098
+  Episode_Reward/world_forward_progress: 0.7091
+  Episode_Reward/path_lateral_deviation: -0.1336
+      Episode_Reward/path_heading_error: -0.0471
+   Episode_Reward/non_wheel_leg_contact: -0.0051
+    Episode_Reward/non_wheel_leg_scrape: -0.0036
+            Episode_Reward/wheel_impact: -0.0017
+      Episode_Reward/stair_straightness: -0.0010
+     Episode_Reward/front_riser_contact: -0.0022
+              Curriculum/terrain_levels: 4.6713
+                  Curriculum/gait_level: 1.0000
+ Curriculum/terrain_tracking_score_mean: 0.8079
+Curriculum/terrain_forward_progress_score_mean: 0.8988
+Curriculum/terrain_platform_success_rate: 0.0000
+        Curriculum/terrain_move_up_rate: 0.6676
+      Curriculum/terrain_move_down_rate: 0.1916
+     Curriculum/v11_responsible_fl_rate: 0.7141
+     Curriculum/v11_responsible_fr_rate: 0.2859
+ Curriculum/v11_responsibility_tie_rate: 0.0000
+Curriculum/v11_front_mobility_gate_rate: 0.0704
+    Curriculum/v11_front_hipy_deviation: 0.4626
+    Curriculum/v11_front_knee_deviation: 0.5593
+        Curriculum/v11_front_hipy_share: 0.4587
+       Curriculum/v11_front_knee_excess: 0.0197
+  Curriculum/v11_front_knee_excess_rate: 0.0312
+       Curriculum/v11_front_hipy_escrow: 0.0184
+Curriculum/v11_front_upperleg_torso_angle: 1.2578
+Curriculum/v11_front_upperleg_parallel_cosine: 0.2994
+Curriculum/v11_front_riser_contact_rate: 0.0025
+Curriculum/v11_front_collision_event_rate: 0.0002
+Curriculum/v11_front_collision_latched_rate: 0.0002
+        Curriculum/v11_expected_fl_rate: 0.0001
+        Curriculum/v11_expected_fr_rate: 0.0005
+   Curriculum/v11_completed_risers_mean: 0.0007
+Curriculum/v11_alternation_compliance_rate: 0.0000
+Curriculum/v11_alternation_violation_rate: 1.1673
+Curriculum/v11_crossing_clearance_margin: 0.0656
+Curriculum/v11_post_first_collision_rate: 0.0307
+       Curriculum/v11_anchor_valid_rate: 0.0000
+    Curriculum/v11_anchor_support_steps: 0.0000
+       Curriculum/v11_clearance_surplus: 0.0000
+Curriculum/v11_confirmed_violation_rate: 0.0000
+      Curriculum/v11_target_active_rate: 0.1056
+     Curriculum/v11_eligible_wheel_rate: 0.1056
+          Curriculum/v11_clearance_rate: 0.0156
+           Curriculum/v11_crossing_rate: 0.1265
+            Curriculum/v11_support_rate: 0.0015
+Curriculum/v11_physical_completion_rate: 0.0000
+Curriculum/v11_rewarded_alternation_rate: 0.0000
+   Curriculum/v11_descent_target_active: 0.1061
+  Curriculum/v11_descent_front_complete: 0.0633
+   Curriculum/v11_descent_rear_complete: 0.0000
+Curriculum/v11_descent_completion_event: 0.0000
+Curriculum/v11_descent_rear_support_event_rate: 0.0000
+Curriculum/v11_descent_rear_follow_gap_steps: 0.0437
+ Curriculum/v11_descent_rear_roll_error: 0.0036
+Curriculum/v11_descent_three_plus_contact_rate: 0.6211
+          Curriculum/v11_turn_yaw_error: 0.2185
+           Curriculum/v11_turn_xy_speed: 0.1640
+       Curriculum/v11_turn_action_delta: 0.5339
+     Metrics/base_velocity/error_vel_xy: 0.3615
+    Metrics/base_velocity/error_vel_yaw: 0.3265
+           Metrics/base_velocity/base_z: 0.5773
+         Metrics/base_velocity/knee_pos: 0.7490
+           Episode_Termination/time_out: 0.8189
+    Episode_Termination/illegal_contact: 0.0153
+  Episode_Termination/bad_orientation_2: 0.0162
+Episode_Termination/front_riser_collision: 0.1500
+--------------------------------------------------------------------------------
+                         Iteration time: 2.84s
+                           Time elapsed: 08:18:58
+                                    ETA: 15:36:31
+
+################################################################################
+[1m                         Learning iteration 10428/30000                         [0m 
+
+                               Run name: v11_6d_env8192_fresh_30000
+                            Total steps: 2050424832 
+                       Steps per second: 69756 
+                        Collection time: 2.663s 
+                          Learning time: 0.155s 
+                        Mean value loss: 0.2579
+                    Mean surrogate loss: -0.0066
+                      Mean entropy loss: 9.6911
+                            Mean reward: 111.88
+                    Mean episode length: 895.78
+                        Mean action std: 0.46
+           Episode_Reward/is_terminated: -0.0009
+            Episode_Reward/lin_vel_z_l2: -0.0482
+           Episode_Reward/ang_vel_xy_l2: -0.0648
+     Episode_Reward/flat_orientation_l2: -0.0104
+        Episode_Reward/joint_torques_l2: -0.0627
+            Episode_Reward/joint_acc_l2: -0.0589
+        Episode_Reward/joint_pos_limits: -0.0015
+  Episode_Reward/hipx_joint_pos_penalty: -0.0840
+  Episode_Reward/hipy_joint_pos_penalty: -0.0489
+  Episode_Reward/knee_joint_pos_penalty: -0.0465
+            Episode_Reward/joint_mirror: -0.0685
+          Episode_Reward/action_rate_l2: -0.0968
+        Episode_Reward/action_smooth_l2: -0.3714
+      Episode_Reward/undesired_contacts: -0.0391
+          Episode_Reward/contact_forces: -0.0336
+    Episode_Reward/track_lin_vel_xy_exp: 4.0150
+     Episode_Reward/track_ang_vel_z_exp: 2.4495
+    Episode_Reward/feet_slide_ang_z_cmd: -0.0651
+             Episode_Reward/stand_still: -0.1326
+ Episode_Reward/bad_orientation_penalty: 0.0000
+      Episode_Reward/joint_acc_wheel_l2: -0.0673
+           Episode_Reward/landing_event: 0.0000
+   Episode_Reward/platform_exit_success: 0.0000
+      Episode_Reward/clearance_progress: 0.0000
+   Episode_Reward/descent_step_complete: 0.0000
+Episode_Reward/descent_rear_follow_delay: -0.0001
+Episode_Reward/descent_rear_roll_consistency: -0.0008
+       Episode_Reward/pure_yaw_xy_drift: -0.0062
+Episode_Reward/front_hipy_participation_settlement: 0.0000
+       Episode_Reward/front_knee_excess: -0.0034
+          Episode_Reward/landing_center: 0.0000
+            Episode_Reward/landing_edge: 0.0000
+   Episode_Reward/world_forward_deficit: -0.0189
+  Episode_Reward/world_forward_progress: 0.7036
+  Episode_Reward/path_lateral_deviation: -0.1515
+      Episode_Reward/path_heading_error: -0.0637
+   Episode_Reward/non_wheel_leg_contact: -0.0044
+    Episode_Reward/non_wheel_leg_scrape: -0.0041
+            Episode_Reward/wheel_impact: -0.0014
+      Episode_Reward/stair_straightness: -0.0010
+     Episode_Reward/front_riser_contact: -0.0028
+              Curriculum/terrain_levels: 4.6758
+                  Curriculum/gait_level: 1.0000
+ Curriculum/terrain_tracking_score_mean: 0.7953
+Curriculum/terrain_forward_progress_score_mean: 0.8203
+Curriculum/terrain_platform_success_rate: 0.0139
+        Curriculum/terrain_move_up_rate: 0.6658
+      Curriculum/terrain_move_down_rate: 0.1794
+     Curriculum/v11_responsible_fl_rate: 0.7141
+     Curriculum/v11_responsible_fr_rate: 0.2859
+ Curriculum/v11_responsibility_tie_rate: 0.0000
+Curriculum/v11_front_mobility_gate_rate: 0.0704
+    Curriculum/v11_front_hipy_deviation: 0.4663
+    Curriculum/v11_front_knee_deviation: 0.5638
+        Curriculum/v11_front_hipy_share: 0.4573
+       Curriculum/v11_front_knee_excess: 0.0200
+  Curriculum/v11_front_knee_excess_rate: 0.0315
+       Curriculum/v11_front_hipy_escrow: 0.0181
+Curriculum/v11_front_upperleg_torso_angle: 1.2591
+Curriculum/v11_front_upperleg_parallel_cosine: 0.2988
+Curriculum/v11_front_riser_contact_rate: 0.0023
+Curriculum/v11_front_collision_event_rate: 0.0002
+Curriculum/v11_front_collision_latched_rate: 0.0002
+        Curriculum/v11_expected_fl_rate: 0.0001
+        Curriculum/v11_expected_fr_rate: 0.0005
+   Curriculum/v11_completed_risers_mean: 0.0006
+Curriculum/v11_alternation_compliance_rate: 0.0000
+Curriculum/v11_alternation_violation_rate: 1.1672
+Curriculum/v11_crossing_clearance_margin: 0.0656
+Curriculum/v11_post_first_collision_rate: 0.0307
+       Curriculum/v11_anchor_valid_rate: 0.0000
+    Curriculum/v11_anchor_support_steps: 0.0000
+       Curriculum/v11_clearance_surplus: 0.0000
+Curriculum/v11_confirmed_violation_rate: 0.0000
+      Curriculum/v11_target_active_rate: 0.1048
+     Curriculum/v11_eligible_wheel_rate: 0.1048
+          Curriculum/v11_clearance_rate: 0.0153
+           Curriculum/v11_crossing_rate: 0.1269
+            Curriculum/v11_support_rate: 0.0016
+Curriculum/v11_physical_completion_rate: 0.0000
+Curriculum/v11_rewarded_alternation_rate: 0.0000
+   Curriculum/v11_descent_target_active: 0.1049
+  Curriculum/v11_descent_front_complete: 0.0648
+   Curriculum/v11_descent_rear_complete: 0.0000
+Curriculum/v11_descent_completion_event: 0.0000
+Curriculum/v11_descent_rear_support_event_rate: 0.0000
+Curriculum/v11_descent_rear_follow_gap_steps: 0.0403
+ Curriculum/v11_descent_rear_roll_error: 0.0032
+Curriculum/v11_descent_three_plus_contact_rate: 0.6272
+          Curriculum/v11_turn_yaw_error: 0.2237
+           Curriculum/v11_turn_xy_speed: 0.1704
+       Curriculum/v11_turn_action_delta: 0.5367
+     Metrics/base_velocity/error_vel_xy: 0.3806
+    Metrics/base_velocity/error_vel_yaw: 0.3374
+           Metrics/base_velocity/base_z: 0.5699
+         Metrics/base_velocity/knee_pos: 0.7251
+           Episode_Termination/time_out: 0.8185
+    Episode_Termination/illegal_contact: 0.0153
+  Episode_Termination/bad_orientation_2: 0.0162
+Episode_Termination/front_riser_collision: 0.1503
+--------------------------------------------------------------------------------
+                         Iteration time: 2.82s
+                           Time elapsed: 08:19:01
+                                    ETA: 15:36:28
+
+################################################################################
+[1m                         Learning iteration 10429/30000                         [0m 
+
+                               Run name: v11_6d_env8192_fresh_30000
+                            Total steps: 2050621440 
+                       Steps per second: 69415 
+                        Collection time: 2.677s 
+                          Learning time: 0.155s 
+                        Mean value loss: 0.2776
+                    Mean surrogate loss: -0.0057
+                      Mean entropy loss: 9.6921
+                            Mean reward: 120.19
+                    Mean episode length: 915.45
+                        Mean action std: 0.46
+           Episode_Reward/is_terminated: -0.0009
+            Episode_Reward/lin_vel_z_l2: -0.0435
+           Episode_Reward/ang_vel_xy_l2: -0.0617
+     Episode_Reward/flat_orientation_l2: -0.0101
+        Episode_Reward/joint_torques_l2: -0.0594
+            Episode_Reward/joint_acc_l2: -0.0548
+        Episode_Reward/joint_pos_limits: -0.0008
+  Episode_Reward/hipx_joint_pos_penalty: -0.0862
+  Episode_Reward/hipy_joint_pos_penalty: -0.0527
+  Episode_Reward/knee_joint_pos_penalty: -0.0477
+            Episode_Reward/joint_mirror: -0.0667
+          Episode_Reward/action_rate_l2: -0.0943
+        Episode_Reward/action_smooth_l2: -0.3668
+      Episode_Reward/undesired_contacts: -0.0190
+          Episode_Reward/contact_forces: -0.0319
+    Episode_Reward/track_lin_vel_xy_exp: 4.0745
+     Episode_Reward/track_ang_vel_z_exp: 2.4658
+    Episode_Reward/feet_slide_ang_z_cmd: -0.0665
+             Episode_Reward/stand_still: -0.1471
+ Episode_Reward/bad_orientation_penalty: -0.0094
+      Episode_Reward/joint_acc_wheel_l2: -0.0624
+           Episode_Reward/landing_event: 0.0000
+   Episode_Reward/platform_exit_success: 0.0000
+      Episode_Reward/clearance_progress: 0.0000
+   Episode_Reward/descent_step_complete: 0.0000
+Episode_Reward/descent_rear_follow_delay: -0.0000
+Episode_Reward/descent_rear_roll_consistency: -0.0008
+       Episode_Reward/pure_yaw_xy_drift: -0.0068
+Episode_Reward/front_hipy_participation_settlement: 0.0000
+       Episode_Reward/front_knee_excess: -0.0032
+          Episode_Reward/landing_center: 0.0000
+            Episode_Reward/landing_edge: 0.0000
+   Episode_Reward/world_forward_deficit: -0.0108
+  Episode_Reward/world_forward_progress: 0.7932
+  Episode_Reward/path_lateral_deviation: -0.1604
+      Episode_Reward/path_heading_error: -0.0619
+   Episode_Reward/non_wheel_leg_contact: -0.0034
+    Episode_Reward/non_wheel_leg_scrape: -0.0028
+            Episode_Reward/wheel_impact: -0.0015
+      Episode_Reward/stair_straightness: -0.0011
+     Episode_Reward/front_riser_contact: -0.0019
+              Curriculum/terrain_levels: 4.6786
+                  Curriculum/gait_level: 1.0000
+ Curriculum/terrain_tracking_score_mean: 0.8059
+Curriculum/terrain_forward_progress_score_mean: 0.8649
+Curriculum/terrain_platform_success_rate: 0.0000
+        Curriculum/terrain_move_up_rate: 0.6643
+      Curriculum/terrain_move_down_rate: 0.1801
+     Curriculum/v11_responsible_fl_rate: 0.7141
+     Curriculum/v11_responsible_fr_rate: 0.2859
+ Curriculum/v11_responsibility_tie_rate: 0.0000
+Curriculum/v11_front_mobility_gate_rate: 0.0718
+    Curriculum/v11_front_hipy_deviation: 0.4643
+    Curriculum/v11_front_knee_deviation: 0.5568
+        Curriculum/v11_front_hipy_share: 0.4585
+       Curriculum/v11_front_knee_excess: 0.0201
+  Curriculum/v11_front_knee_excess_rate: 0.0321
+       Curriculum/v11_front_hipy_escrow: 0.0191
+Curriculum/v11_front_upperleg_torso_angle: 1.2618
+Curriculum/v11_front_upperleg_parallel_cosine: 0.2959
+Curriculum/v11_front_riser_contact_rate: 0.0027
+Curriculum/v11_front_collision_event_rate: 0.0002
+Curriculum/v11_front_collision_latched_rate: 0.0002
+        Curriculum/v11_expected_fl_rate: 0.0002
+        Curriculum/v11_expected_fr_rate: 0.0004
+   Curriculum/v11_completed_risers_mean: 0.0006
+Curriculum/v11_alternation_compliance_rate: 0.0000
+Curriculum/v11_alternation_violation_rate: 1.1672
+Curriculum/v11_crossing_clearance_margin: 0.0656
+Curriculum/v11_post_first_collision_rate: 0.0307
+       Curriculum/v11_anchor_valid_rate: 0.0001
+    Curriculum/v11_anchor_support_steps: 0.0004
+       Curriculum/v11_clearance_surplus: 0.0000
+Curriculum/v11_confirmed_violation_rate: 0.0000
+      Curriculum/v11_target_active_rate: 0.1062
+     Curriculum/v11_eligible_wheel_rate: 0.1062
+          Curriculum/v11_clearance_rate: 0.0152
+           Curriculum/v11_crossing_rate: 0.1297
+            Curriculum/v11_support_rate: 0.0017
+Curriculum/v11_physical_completion_rate: 0.0000
+Curriculum/v11_rewarded_alternation_rate: 0.0000
+   Curriculum/v11_descent_target_active: 0.1035
+  Curriculum/v11_descent_front_complete: 0.0634
+   Curriculum/v11_descent_rear_complete: 0.0000
+Curriculum/v11_descent_completion_event: 0.0000
+Curriculum/v11_descent_rear_support_event_rate: 0.0000
+Curriculum/v11_descent_rear_follow_gap_steps: 0.0302
+ Curriculum/v11_descent_rear_roll_error: 0.0028
+Curriculum/v11_descent_three_plus_contact_rate: 0.6226
+          Curriculum/v11_turn_yaw_error: 0.2230
+           Curriculum/v11_turn_xy_speed: 0.1666
+       Curriculum/v11_turn_action_delta: 0.5388
+     Metrics/base_velocity/error_vel_xy: 0.3501
+    Metrics/base_velocity/error_vel_yaw: 0.3206
+           Metrics/base_velocity/base_z: 0.6019
+         Metrics/base_velocity/knee_pos: 0.7198
+           Episode_Termination/time_out: 0.8186
+    Episode_Termination/illegal_contact: 0.0151
+  Episode_Termination/bad_orientation_2: 0.0160
+Episode_Termination/front_riser_collision: 0.1507
+--------------------------------------------------------------------------------
+                         Iteration time: 2.83s
+                           Time elapsed: 08:19:04
+                                    ETA: 15:36:25
+
+################################################################################
+[1m                         Learning iteration 10430/30000                         [0m 
+
+                               Run name: v11_6d_env8192_fresh_30000
+                            Total steps: 2050818048 
+                       Steps per second: 69219 
+                        Collection time: 2.685s 
+                          Learning time: 0.156s 
+                        Mean value loss: 0.2935
+                    Mean surrogate loss: -0.0066
+                      Mean entropy loss: 9.6962
+                            Mean reward: 116.70
+                    Mean episode length: 885.71
+                        Mean action std: 0.46
+           Episode_Reward/is_terminated: -0.0011
+            Episode_Reward/lin_vel_z_l2: -0.0442
+           Episode_Reward/ang_vel_xy_l2: -0.0616
+     Episode_Reward/flat_orientation_l2: -0.0095
+        Episode_Reward/joint_torques_l2: -0.0605
+            Episode_Reward/joint_acc_l2: -0.0551
+        Episode_Reward/joint_pos_limits: -0.0010
+  Episode_Reward/hipx_joint_pos_penalty: -0.0821
+  Episode_Reward/hipy_joint_pos_penalty: -0.0474
+  Episode_Reward/knee_joint_pos_penalty: -0.0465
+            Episode_Reward/joint_mirror: -0.0672
+          Episode_Reward/action_rate_l2: -0.0949
+        Episode_Reward/action_smooth_l2: -0.3664
+      Episode_Reward/undesired_contacts: -0.0207
+          Episode_Reward/contact_forces: -0.0340
+    Episode_Reward/track_lin_vel_xy_exp: 4.0197
+     Episode_Reward/track_ang_vel_z_exp: 2.4337
+    Episode_Reward/feet_slide_ang_z_cmd: -0.0519
+             Episode_Reward/stand_still: -0.1338
+ Episode_Reward/bad_orientation_penalty: -0.0113
+      Episode_Reward/joint_acc_wheel_l2: -0.0640
+           Episode_Reward/landing_event: 0.0000
+   Episode_Reward/platform_exit_success: 0.0000
+      Episode_Reward/clearance_progress: 0.0000
+   Episode_Reward/descent_step_complete: 0.0000
+Episode_Reward/descent_rear_follow_delay: -0.0001
+Episode_Reward/descent_rear_roll_consistency: -0.0007
+       Episode_Reward/pure_yaw_xy_drift: -0.0049
+Episode_Reward/front_hipy_participation_settlement: 0.0000
+       Episode_Reward/front_knee_excess: -0.0040
+          Episode_Reward/landing_center: 0.0000
+            Episode_Reward/landing_edge: 0.0000
+   Episode_Reward/world_forward_deficit: -0.0148
+  Episode_Reward/world_forward_progress: 0.7274
+  Episode_Reward/path_lateral_deviation: -0.1683
+      Episode_Reward/path_heading_error: -0.0628
+   Episode_Reward/non_wheel_leg_contact: -0.0050
+    Episode_Reward/non_wheel_leg_scrape: -0.0040
+            Episode_Reward/wheel_impact: -0.0016
+      Episode_Reward/stair_straightness: -0.0011
+     Episode_Reward/front_riser_contact: -0.0027
+              Curriculum/terrain_levels: 4.6806
+                  Curriculum/gait_level: 1.0000
+ Curriculum/terrain_tracking_score_mean: 0.7955
+Curriculum/terrain_forward_progress_score_mean: 0.8940
+Curriculum/terrain_platform_success_rate: 0.0000
+        Curriculum/terrain_move_up_rate: 0.6171
+      Curriculum/terrain_move_down_rate: 0.2227
+     Curriculum/v11_responsible_fl_rate: 0.7141
+     Curriculum/v11_responsible_fr_rate: 0.2859
+ Curriculum/v11_responsibility_tie_rate: 0.0000
+Curriculum/v11_front_mobility_gate_rate: 0.0746
+    Curriculum/v11_front_hipy_deviation: 0.4620
+    Curriculum/v11_front_knee_deviation: 0.5547
+        Curriculum/v11_front_hipy_share: 0.4588
+       Curriculum/v11_front_knee_excess: 0.0206
+  Curriculum/v11_front_knee_excess_rate: 0.0328
+       Curriculum/v11_front_hipy_escrow: 0.0201
+Curriculum/v11_front_upperleg_torso_angle: 1.2592
+Curriculum/v11_front_upperleg_parallel_cosine: 0.2983
+Curriculum/v11_front_riser_contact_rate: 0.0028
+Curriculum/v11_front_collision_event_rate: 0.0002
+Curriculum/v11_front_collision_latched_rate: 0.0002
+        Curriculum/v11_expected_fl_rate: 0.0002
+        Curriculum/v11_expected_fr_rate: 0.0003
+   Curriculum/v11_completed_risers_mean: 0.0006
+Curriculum/v11_alternation_compliance_rate: 0.0000
+Curriculum/v11_alternation_violation_rate: 1.1672
+Curriculum/v11_crossing_clearance_margin: 0.0656
+Curriculum/v11_post_first_collision_rate: 0.0307
+       Curriculum/v11_anchor_valid_rate: 0.0000
+    Curriculum/v11_anchor_support_steps: 0.0000
+       Curriculum/v11_clearance_surplus: 0.0000
+Curriculum/v11_confirmed_violation_rate: 0.0000
+      Curriculum/v11_target_active_rate: 0.1082
+     Curriculum/v11_eligible_wheel_rate: 0.1081
+          Curriculum/v11_clearance_rate: 0.0150
+           Curriculum/v11_crossing_rate: 0.1354
+            Curriculum/v11_support_rate: 0.0015
+Curriculum/v11_physical_completion_rate: 0.0000
+Curriculum/v11_rewarded_alternation_rate: 0.0000
+   Curriculum/v11_descent_target_active: 0.1039
+  Curriculum/v11_descent_front_complete: 0.0629
+   Curriculum/v11_descent_rear_complete: 0.0000
+Curriculum/v11_descent_completion_event: 0.0000
+Curriculum/v11_descent_rear_support_event_rate: 0.0000
+Curriculum/v11_descent_rear_follow_gap_steps: 0.0324
+ Curriculum/v11_descent_rear_roll_error: 0.0029
+Curriculum/v11_descent_three_plus_contact_rate: 0.6211
+          Curriculum/v11_turn_yaw_error: 0.2172
+           Curriculum/v11_turn_xy_speed: 0.1673
+       Curriculum/v11_turn_action_delta: 0.5381
+     Metrics/base_velocity/error_vel_xy: 0.3544
+    Metrics/base_velocity/error_vel_yaw: 0.3239
+           Metrics/base_velocity/base_z: 0.5569
+         Metrics/base_velocity/knee_pos: 0.7263
+           Episode_Termination/time_out: 0.8186
+    Episode_Termination/illegal_contact: 0.0151
+  Episode_Termination/bad_orientation_2: 0.0159
+Episode_Termination/front_riser_collision: 0.1507
+--------------------------------------------------------------------------------
+                         Iteration time: 2.84s
+                           Time elapsed: 08:19:07
+                                    ETA: 15:36:22
+
+################################################################################
+[1m                         Learning iteration 10431/30000                         [0m 
+
+                               Run name: v11_6d_env8192_fresh_30000
+                            Total steps: 2051014656 
+                       Steps per second: 69772 
+                        Collection time: 2.663s 
+                          Learning time: 0.155s 
+                        Mean value loss: 0.2909
+                    Mean surrogate loss: -0.0065
+                      Mean entropy loss: 9.6922
+                            Mean reward: 109.82
+                    Mean episode length: 881.31
+                        Mean action std: 0.46
+           Episode_Reward/is_terminated: -0.0010
+            Episode_Reward/lin_vel_z_l2: -0.0457
+           Episode_Reward/ang_vel_xy_l2: -0.0624
+     Episode_Reward/flat_orientation_l2: -0.0101
+        Episode_Reward/joint_torques_l2: -0.0607
+            Episode_Reward/joint_acc_l2: -0.0559
+        Episode_Reward/joint_pos_limits: -0.0009
+  Episode_Reward/hipx_joint_pos_penalty: -0.0823
+  Episode_Reward/hipy_joint_pos_penalty: -0.0520
+  Episode_Reward/knee_joint_pos_penalty: -0.0485
+            Episode_Reward/joint_mirror: -0.0676
+          Episode_Reward/action_rate_l2: -0.0952
+        Episode_Reward/action_smooth_l2: -0.3695
+      Episode_Reward/undesired_contacts: -0.0219
+          Episode_Reward/contact_forces: -0.0319
+    Episode_Reward/track_lin_vel_xy_exp: 4.0639
+     Episode_Reward/track_ang_vel_z_exp: 2.4655
+    Episode_Reward/feet_slide_ang_z_cmd: -0.0690
+             Episode_Reward/stand_still: -0.1400
+ Episode_Reward/bad_orientation_penalty: -0.0111
+      Episode_Reward/joint_acc_wheel_l2: -0.0605
+           Episode_Reward/landing_event: 0.0000
+   Episode_Reward/platform_exit_success: 0.0000
+      Episode_Reward/clearance_progress: 0.0000
+   Episode_Reward/descent_step_complete: 0.0000
+Episode_Reward/descent_rear_follow_delay: -0.0000
+Episode_Reward/descent_rear_roll_consistency: -0.0007
+       Episode_Reward/pure_yaw_xy_drift: -0.0072
+Episode_Reward/front_hipy_participation_settlement: 0.0000
+       Episode_Reward/front_knee_excess: -0.0040
+          Episode_Reward/landing_center: 0.0000
+            Episode_Reward/landing_edge: 0.0000
+   Episode_Reward/world_forward_deficit: -0.0149
+  Episode_Reward/world_forward_progress: 0.7628
+  Episode_Reward/path_lateral_deviation: -0.1645
+      Episode_Reward/path_heading_error: -0.0591
+   Episode_Reward/non_wheel_leg_contact: -0.0053
+    Episode_Reward/non_wheel_leg_scrape: -0.0041
+            Episode_Reward/wheel_impact: -0.0018
+      Episode_Reward/stair_straightness: -0.0012
+     Episode_Reward/front_riser_contact: -0.0027
+              Curriculum/terrain_levels: 4.6804
+                  Curriculum/gait_level: 1.0000
+ Curriculum/terrain_tracking_score_mean: 0.8041
+Curriculum/terrain_forward_progress_score_mean: 0.9076
+Curriculum/terrain_platform_success_rate: 0.0000
+        Curriculum/terrain_move_up_rate: 0.6679
+      Curriculum/terrain_move_down_rate: 0.1907
+     Curriculum/v11_responsible_fl_rate: 0.7141
+     Curriculum/v11_responsible_fr_rate: 0.2859
+ Curriculum/v11_responsibility_tie_rate: 0.0000
+Curriculum/v11_front_mobility_gate_rate: 0.0751
+    Curriculum/v11_front_hipy_deviation: 0.4631
+    Curriculum/v11_front_knee_deviation: 0.5643
+        Curriculum/v11_front_hipy_share: 0.4540
+       Curriculum/v11_front_knee_excess: 0.0214
+  Curriculum/v11_front_knee_excess_rate: 0.0341
+       Curriculum/v11_front_hipy_escrow: 0.0201
+Curriculum/v11_front_upperleg_torso_angle: 1.2617
+Curriculum/v11_front_upperleg_parallel_cosine: 0.2957
+Curriculum/v11_front_riser_contact_rate: 0.0025
+Curriculum/v11_front_collision_event_rate: 0.0002
+Curriculum/v11_front_collision_latched_rate: 0.0002
+        Curriculum/v11_expected_fl_rate: 0.0002
+        Curriculum/v11_expected_fr_rate: 0.0004
+   Curriculum/v11_completed_risers_mean: 0.0005
+Curriculum/v11_alternation_compliance_rate: 0.0000
+Curriculum/v11_alternation_violation_rate: 1.1673
+Curriculum/v11_crossing_clearance_margin: 0.0656
+Curriculum/v11_post_first_collision_rate: 0.0307
+       Curriculum/v11_anchor_valid_rate: 0.0000
+    Curriculum/v11_anchor_support_steps: 0.0000
+       Curriculum/v11_clearance_surplus: 0.0000
+Curriculum/v11_confirmed_violation_rate: 0.0000
+      Curriculum/v11_target_active_rate: 0.1070
+     Curriculum/v11_eligible_wheel_rate: 0.1070
+          Curriculum/v11_clearance_rate: 0.0163
+           Curriculum/v11_crossing_rate: 0.1340
+            Curriculum/v11_support_rate: 0.0017
+Curriculum/v11_physical_completion_rate: 0.0000
+Curriculum/v11_rewarded_alternation_rate: 0.0000
+   Curriculum/v11_descent_target_active: 0.1039
+  Curriculum/v11_descent_front_complete: 0.0613
+   Curriculum/v11_descent_rear_complete: 0.0000
+Curriculum/v11_descent_completion_event: 0.0000
+Curriculum/v11_descent_rear_support_event_rate: 0.0000
+Curriculum/v11_descent_rear_follow_gap_steps: 0.0346
+ Curriculum/v11_descent_rear_roll_error: 0.0033
+Curriculum/v11_descent_three_plus_contact_rate: 0.6215
+          Curriculum/v11_turn_yaw_error: 0.2218
+           Curriculum/v11_turn_xy_speed: 0.1608
+       Curriculum/v11_turn_action_delta: 0.5343
+     Metrics/base_velocity/error_vel_xy: 0.3605
+    Metrics/base_velocity/error_vel_yaw: 0.3252
+           Metrics/base_velocity/base_z: 0.5987
+         Metrics/base_velocity/knee_pos: 0.7197
+           Episode_Termination/time_out: 0.8176
+    Episode_Termination/illegal_contact: 0.0152
+  Episode_Termination/bad_orientation_2: 0.0160
+Episode_Termination/front_riser_collision: 0.1516
+--------------------------------------------------------------------------------
+                         Iteration time: 2.82s
+                           Time elapsed: 08:19:10
+                                    ETA: 15:36:19
+
+################################################################################
+[1m                         Learning iteration 10432/30000                         [0m 
+
+                               Run name: v11_6d_env8192_fresh_30000
+                            Total steps: 2051211264 
+                       Steps per second: 69410 
+                        Collection time: 2.678s 
+                          Learning time: 0.155s 
+                        Mean value loss: 0.4087
+                    Mean surrogate loss: -0.0055
+                      Mean entropy loss: 9.6918
+                            Mean reward: 106.80
+                    Mean episode length: 844.30
+                        Mean action std: 0.46
+           Episode_Reward/is_terminated: -0.0012
+            Episode_Reward/lin_vel_z_l2: -0.0421
+           Episode_Reward/ang_vel_xy_l2: -0.0588
+     Episode_Reward/flat_orientation_l2: -0.0084
+        Episode_Reward/joint_torques_l2: -0.0570
+            Episode_Reward/joint_acc_l2: -0.0493
+        Episode_Reward/joint_pos_limits: -0.0011
+  Episode_Reward/hipx_joint_pos_penalty: -0.0779
+  Episode_Reward/hipy_joint_pos_penalty: -0.0417
+  Episode_Reward/knee_joint_pos_penalty: -0.0416
+            Episode_Reward/joint_mirror: -0.0653
+          Episode_Reward/action_rate_l2: -0.0906
+        Episode_Reward/action_smooth_l2: -0.3521
+      Episode_Reward/undesired_contacts: -0.0240
+          Episode_Reward/contact_forces: -0.0284
+    Episode_Reward/track_lin_vel_xy_exp: 3.9139
+     Episode_Reward/track_ang_vel_z_exp: 2.3662
+    Episode_Reward/feet_slide_ang_z_cmd: -0.0647
+             Episode_Reward/stand_still: -0.1381
+ Episode_Reward/bad_orientation_penalty: -0.0264
+      Episode_Reward/joint_acc_wheel_l2: -0.0565
+           Episode_Reward/landing_event: 0.0000
+   Episode_Reward/platform_exit_success: 0.0000
+      Episode_Reward/clearance_progress: 0.0000
+   Episode_Reward/descent_step_complete: 0.0000
+Episode_Reward/descent_rear_follow_delay: -0.0000
+Episode_Reward/descent_rear_roll_consistency: -0.0004
+       Episode_Reward/pure_yaw_xy_drift: -0.0061
+Episode_Reward/front_hipy_participation_settlement: 0.0000
+       Episode_Reward/front_knee_excess: -0.0034
+          Episode_Reward/landing_center: 0.0000
+            Episode_Reward/landing_edge: 0.0000
+   Episode_Reward/world_forward_deficit: -0.0086
+  Episode_Reward/world_forward_progress: 0.7298
+  Episode_Reward/path_lateral_deviation: -0.1387
+      Episode_Reward/path_heading_error: -0.0491
+   Episode_Reward/non_wheel_leg_contact: -0.0035
+    Episode_Reward/non_wheel_leg_scrape: -0.0024
+            Episode_Reward/wheel_impact: -0.0013
+      Episode_Reward/stair_straightness: -0.0010
+     Episode_Reward/front_riser_contact: -0.0024
+              Curriculum/terrain_levels: 4.6814
+                  Curriculum/gait_level: 1.0000
+ Curriculum/terrain_tracking_score_mean: 0.7736
+Curriculum/terrain_forward_progress_score_mean: 0.8710
+Curriculum/terrain_platform_success_rate: 0.0000
+        Curriculum/terrain_move_up_rate: 0.5578
+      Curriculum/terrain_move_down_rate: 0.2466
+     Curriculum/v11_responsible_fl_rate: 0.7141
+     Curriculum/v11_responsible_fr_rate: 0.2859
+ Curriculum/v11_responsibility_tie_rate: 0.0000
+Curriculum/v11_front_mobility_gate_rate: 0.0739
+    Curriculum/v11_front_hipy_deviation: 0.4736
+    Curriculum/v11_front_knee_deviation: 0.5580
+        Curriculum/v11_front_hipy_share: 0.4620
+       Curriculum/v11_front_knee_excess: 0.0205
+  Curriculum/v11_front_knee_excess_rate: 0.0332
+       Curriculum/v11_front_hipy_escrow: 0.0196
+Curriculum/v11_front_upperleg_torso_angle: 1.2613
+Curriculum/v11_front_upperleg_parallel_cosine: 0.2963
+Curriculum/v11_front_riser_contact_rate: 0.0025
+Curriculum/v11_front_collision_event_rate: 0.0002
+Curriculum/v11_front_collision_latched_rate: 0.0002
+        Curriculum/v11_expected_fl_rate: 0.0002
+        Curriculum/v11_expected_fr_rate: 0.0005
+   Curriculum/v11_completed_risers_mean: 0.0007
+Curriculum/v11_alternation_compliance_rate: 0.0000
+Curriculum/v11_alternation_violation_rate: 1.1673
+Curriculum/v11_crossing_clearance_margin: 0.0656
+Curriculum/v11_post_first_collision_rate: 0.0307
+       Curriculum/v11_anchor_valid_rate: 0.0000
+    Curriculum/v11_anchor_support_steps: 0.0001
+       Curriculum/v11_clearance_surplus: 0.0000
+Curriculum/v11_confirmed_violation_rate: 0.0000
+      Curriculum/v11_target_active_rate: 0.1067
+     Curriculum/v11_eligible_wheel_rate: 0.1066
+          Curriculum/v11_clearance_rate: 0.0160
+           Curriculum/v11_crossing_rate: 0.1330
+            Curriculum/v11_support_rate: 0.0018
+Curriculum/v11_physical_completion_rate: 0.0000
+Curriculum/v11_rewarded_alternation_rate: 0.0000
+   Curriculum/v11_descent_target_active: 0.1057
+  Curriculum/v11_descent_front_complete: 0.0615
+   Curriculum/v11_descent_rear_complete: 0.0000
+Curriculum/v11_descent_completion_event: 0.0000
+Curriculum/v11_descent_rear_support_event_rate: 0.0000
+Curriculum/v11_descent_rear_follow_gap_steps: 0.0362
+ Curriculum/v11_descent_rear_roll_error: 0.0032
+Curriculum/v11_descent_three_plus_contact_rate: 0.6250
+          Curriculum/v11_turn_yaw_error: 0.2272
+           Curriculum/v11_turn_xy_speed: 0.1620
+       Curriculum/v11_turn_action_delta: 0.5366
+     Metrics/base_velocity/error_vel_xy: 0.3325
+    Metrics/base_velocity/error_vel_yaw: 0.3092
+           Metrics/base_velocity/base_z: 0.5333
+         Metrics/base_velocity/knee_pos: 0.7225
+           Episode_Termination/time_out: 0.8171
+    Episode_Termination/illegal_contact: 0.0153
+  Episode_Termination/bad_orientation_2: 0.0163
+Episode_Termination/front_riser_collision: 0.1516
+--------------------------------------------------------------------------------
+                         Iteration time: 2.83s
+                           Time elapsed: 08:19:13
+                                    ETA: 15:36:16
+
+################################################################################
+[1m                         Learning iteration 10433/30000                         [0m 
+
+                               Run name: v11_6d_env8192_fresh_30000
+                            Total steps: 2051407872 
+                       Steps per second: 69838 
+                        Collection time: 2.660s 
+                          Learning time: 0.155s 
+                        Mean value loss: 0.2312
+                    Mean surrogate loss: -0.0058
+                      Mean entropy loss: 9.7035
+                            Mean reward: 121.06
+                    Mean episode length: 932.54
+                        Mean action std: 0.46
+           Episode_Reward/is_terminated: -0.0009
+            Episode_Reward/lin_vel_z_l2: -0.0400
+           Episode_Reward/ang_vel_xy_l2: -0.0599
+     Episode_Reward/flat_orientation_l2: -0.0091
+        Episode_Reward/joint_torques_l2: -0.0578
+            Episode_Reward/joint_acc_l2: -0.0496
+        Episode_Reward/joint_pos_limits: -0.0011
+  Episode_Reward/hipx_joint_pos_penalty: -0.0845
+  Episode_Reward/hipy_joint_pos_penalty: -0.0490
+  Episode_Reward/knee_joint_pos_penalty: -0.0460
+            Episode_Reward/joint_mirror: -0.0668
+          Episode_Reward/action_rate_l2: -0.0950
+        Episode_Reward/action_smooth_l2: -0.3754
+      Episode_Reward/undesired_contacts: -0.0210
+          Episode_Reward/contact_forces: -0.0326
+    Episode_Reward/track_lin_vel_xy_exp: 4.2390
+     Episode_Reward/track_ang_vel_z_exp: 2.5482
+    Episode_Reward/feet_slide_ang_z_cmd: -0.0585
+             Episode_Reward/stand_still: -0.1449
+ Episode_Reward/bad_orientation_penalty: -0.0119
+      Episode_Reward/joint_acc_wheel_l2: -0.0537
+           Episode_Reward/landing_event: 0.0000
+   Episode_Reward/platform_exit_success: 0.0000
+      Episode_Reward/clearance_progress: 0.0000
+   Episode_Reward/descent_step_complete: 0.0000
+Episode_Reward/descent_rear_follow_delay: -0.0001
+Episode_Reward/descent_rear_roll_consistency: -0.0006
+       Episode_Reward/pure_yaw_xy_drift: -0.0056
+Episode_Reward/front_hipy_participation_settlement: 0.0000
+       Episode_Reward/front_knee_excess: -0.0033
+          Episode_Reward/landing_center: 0.0000
+            Episode_Reward/landing_edge: 0.0000
+   Episode_Reward/world_forward_deficit: -0.0137
+  Episode_Reward/world_forward_progress: 0.7388
+  Episode_Reward/path_lateral_deviation: -0.1397
+      Episode_Reward/path_heading_error: -0.0474
+   Episode_Reward/non_wheel_leg_contact: -0.0048
+    Episode_Reward/non_wheel_leg_scrape: -0.0035
+            Episode_Reward/wheel_impact: -0.0014
+      Episode_Reward/stair_straightness: -0.0011
+     Episode_Reward/front_riser_contact: -0.0015
+              Curriculum/terrain_levels: 4.6800
+                  Curriculum/gait_level: 1.0000
+ Curriculum/terrain_tracking_score_mean: 0.8376
+Curriculum/terrain_forward_progress_score_mean: 0.8903
+Curriculum/terrain_platform_success_rate: 0.0000
+        Curriculum/terrain_move_up_rate: 0.6815
+      Curriculum/terrain_move_down_rate: 0.1704
+     Curriculum/v11_responsible_fl_rate: 0.7141
+     Curriculum/v11_responsible_fr_rate: 0.2859
+ Curriculum/v11_responsibility_tie_rate: 0.0000
+Curriculum/v11_front_mobility_gate_rate: 0.0711
+    Curriculum/v11_front_hipy_deviation: 0.4669
+    Curriculum/v11_front_knee_deviation: 0.5536
+        Curriculum/v11_front_hipy_share: 0.4610
+       Curriculum/v11_front_knee_excess: 0.0192
+  Curriculum/v11_front_knee_excess_rate: 0.0314
+       Curriculum/v11_front_hipy_escrow: 0.0196
+Curriculum/v11_front_upperleg_torso_angle: 1.2631
+Curriculum/v11_front_upperleg_parallel_cosine: 0.2951
+Curriculum/v11_front_riser_contact_rate: 0.0024
+Curriculum/v11_front_collision_event_rate: 0.0001
+Curriculum/v11_front_collision_latched_rate: 0.0001
+        Curriculum/v11_expected_fl_rate: 0.0002
+        Curriculum/v11_expected_fr_rate: 0.0004
+   Curriculum/v11_completed_risers_mean: 0.0006
+Curriculum/v11_alternation_compliance_rate: 0.0000
+Curriculum/v11_alternation_violation_rate: 1.1673
+Curriculum/v11_crossing_clearance_margin: 0.0656
+Curriculum/v11_post_first_collision_rate: 0.0307
+       Curriculum/v11_anchor_valid_rate: 0.0000
+    Curriculum/v11_anchor_support_steps: 0.0000
+       Curriculum/v11_clearance_surplus: 0.0000
+Curriculum/v11_confirmed_violation_rate: 0.0000
+      Curriculum/v11_target_active_rate: 0.1056
+     Curriculum/v11_eligible_wheel_rate: 0.1056
+          Curriculum/v11_clearance_rate: 0.0133
+           Curriculum/v11_crossing_rate: 0.1285
+            Curriculum/v11_support_rate: 0.0016
+Curriculum/v11_physical_completion_rate: 0.0000
+Curriculum/v11_rewarded_alternation_rate: 0.0000
+   Curriculum/v11_descent_target_active: 0.1075
+  Curriculum/v11_descent_front_complete: 0.0612
+   Curriculum/v11_descent_rear_complete: 0.0000
+Curriculum/v11_descent_completion_event: 0.0000
+Curriculum/v11_descent_rear_support_event_rate: 0.0000
+Curriculum/v11_descent_rear_follow_gap_steps: 0.0427
+ Curriculum/v11_descent_rear_roll_error: 0.0034
+Curriculum/v11_descent_three_plus_contact_rate: 0.6258
+          Curriculum/v11_turn_yaw_error: 0.2273
+           Curriculum/v11_turn_xy_speed: 0.1813
+       Curriculum/v11_turn_action_delta: 0.5396
+     Metrics/base_velocity/error_vel_xy: 0.3364
+    Metrics/base_velocity/error_vel_yaw: 0.3208
+           Metrics/base_velocity/base_z: 0.5922
+         Metrics/base_velocity/knee_pos: 0.6923
+           Episode_Termination/time_out: 0.8163
+    Episode_Termination/illegal_contact: 0.0154
+  Episode_Termination/bad_orientation_2: 0.0168
+Episode_Termination/front_riser_collision: 0.1518
+--------------------------------------------------------------------------------
+                         Iteration time: 2.82s
+                           Time elapsed: 08:19:15
+                                    ETA: 15:36:13
+

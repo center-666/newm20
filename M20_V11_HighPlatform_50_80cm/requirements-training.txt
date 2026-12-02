@@ -1,0 +1,4 @@
+# Run from the project root in the configured Isaac Sim / Isaac Lab Python 3.11 environment.
+# This does not download or install Isaac Sim / Isaac Lab.
+# RSL-RL 5.0.1 is pinned in source/m20_v11/setup.py.
+-e ./source/m20_v11

@@ -1,0 +1,117 @@
+{
+  "iteration": 15000,
+  "results": [
+    {
+      "terrain": "stairs-up",
+      "height_m": null,
+      "observation_dim": 63,
+      "six_d": [
+        1.0,
+        0.08202,
+        1.08925,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "action_finite": true,
+      "end_xyz": [
+        24.0904,
+        0.0036,
+        0.5631
+      ],
+      "warnings": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "terrain": "stairs-down",
+      "height_m": null,
+      "observation_dim": 63,
+      "six_d": [
+        1.0,
+        -0.08078,
+        1.0892,
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "action_finite": true,
+      "end_xyz": [
+        0.0903,
+        -4.9963,
+        1.0431
+      ],
+      "warnings": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "terrain": "platform40",
+      "height_m": 0.4,
+      "observation_dim": 63,
+      "six_d": [
+        1.0,
+        0.4,
+        1.1,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "action_finite": true,
+      "end_xyz": [
+        12.0888,
+        -4.9964,
+        0.5596
+      ],
+      "warnings": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "terrain": "platform80",
+      "height_m": 0.8,
+      "observation_dim": 63,
+      "six_d": [
+        1.0,
+        0.8,
+        1.1,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "action_finite": true,
+      "end_xyz": [
+        24.0749,
+        -9.9965,
+        0.5676
+      ],
+      "warnings": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

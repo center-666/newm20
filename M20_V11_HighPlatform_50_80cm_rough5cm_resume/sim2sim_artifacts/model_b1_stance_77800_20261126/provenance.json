@@ -1,0 +1,10 @@
+{
+  "iteration": 77800,
+  "run": "stair_b1_stance_credit_resume75999_plus10000_20261126",
+  "bundle": "C:\\Users\\zhongxin\\shixidoc\\DeepRobotics_M20\\M20_V11_HighPlatform_50_80cm_rough5cm_resume\\sim2sim_artifacts\\model_b1_stance_77800_20261126",
+  "sha256": {
+    "checkpoint.pt": "3045c63eb69e9424b634fca0a9f8748a357745f927d8dc436f7210d17768b690",
+    "env.yaml": "0d8b5a65173e5b1fd04d68b5dbc96c7329217dfb49b09e9e929fd8cee2292f1f",
+    "agent.yaml": "0e664984d3e730570b36262e619b78476bd5b300aa051f6aa95c871b760cadf0"
+  }
+}

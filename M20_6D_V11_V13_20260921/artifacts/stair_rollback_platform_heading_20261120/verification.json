@@ -1,0 +1,9 @@
+{
+  "baseline_job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_platform_resume8000_20261119_153921",
+  "baseline_snapshot": "server source_snapshot; SHA256 checked against deployment manifest",
+  "exact_restored_files": 6,
+  "actor_dim": 63,
+  "action_dim": 16,
+  "critic_dim": 568,
+  "remote_training_changed": false
+}

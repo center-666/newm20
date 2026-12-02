@@ -1,0 +1,11 @@
+{
+  "job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_B1_route_gate_B2_swing_2000_resume11400_20261120_202250",
+  "run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_B1_route_gate_B2_swing_2000_resume11400_20261120_202250/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-20_12-25-33_stair_B1_route_gate_B2_swing_2000_resume11400_20261120_202250",
+  "checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_B1_route_gate_B2_swing_2000_resume11400_20261120_202250/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-20_12-25-33_stair_B1_route_gate_B2_swing_2000_resume11400_20261120_202250/model_11800.pt",
+  "iteration": 11800,
+  "bytes": 7946498,
+  "sha256": "2a3918fc7f5850ee1bfb60afca1bfcfe30f71df81830f9dd1953570d39f37c2b",
+  "stopped": "zxmulu-m20-python-20261120-122457-408090",
+  "source_job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_B1_route_gate_B2_swing_2000_resume11400_20261120_202250",
+  "source_run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_B1_route_gate_B2_swing_2000_resume11400_20261120_202250/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-20_12-25-33_stair_B1_route_gate_B2_swing_2000_resume11400_20261120_202250"
+}

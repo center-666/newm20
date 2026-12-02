@@ -1,0 +1,42 @@
+[
+  {
+    "stage": "acquire",
+    "window": false,
+    "factor": 1.0
+  },
+  {
+    "stage": "skip_0",
+    "completed": false,
+    "window": true,
+    "resynced": false,
+    "factor": 0.0
+  },
+  {
+    "stage": "skip_1",
+    "completed": false,
+    "window": true,
+    "resynced": false,
+    "factor": 0.0
+  },
+  {
+    "stage": "skip_2",
+    "completed": false,
+    "window": false,
+    "resynced": true,
+    "factor": 0.0
+  },
+  {
+    "stage": "skip_3",
+    "completed": false,
+    "window": false,
+    "resynced": true,
+    "factor": 1.0
+  },
+  {
+    "stage": "skip_4",
+    "completed": false,
+    "window": false,
+    "resynced": true,
+    "factor": 1.0
+  }
+]

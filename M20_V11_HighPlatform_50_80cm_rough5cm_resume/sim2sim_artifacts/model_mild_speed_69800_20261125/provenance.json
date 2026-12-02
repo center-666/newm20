@@ -1,0 +1,23 @@
+{
+  "iteration": 69800,
+  "run_name": "stair_attributed_widths_mild_speed_resume_20261124",
+  "checkpoint": "C:\\Users\\zhongxin\\shixidoc\\DeepRobotics_M20\\M20_V11_HighPlatform_50_80cm_rough5cm_resume\\sim2sim_artifacts\\model_mild_speed_69800_20261125\\checkpoint.pt",
+  "source": {
+    "checkpoint.pt": {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_attributed_widths_mild_speed_resume_20261124/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-24_12-44-55_stair_attributed_widths_mild_speed_resume_20261124/model_69800.pt",
+      "bytes": 7946498,
+      "sha256": "eea82bb7d2b812201ffd4764d367ba24038d37d7ed065bed5911e290e6809ffa"
+    },
+    "env.yaml": {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_attributed_widths_mild_speed_resume_20261124/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-24_12-44-55_stair_attributed_widths_mild_speed_resume_20261124/params/env.yaml",
+      "bytes": 96972,
+      "sha256": "16e4d55de5b556a9503d8ef24917afda75c58cccb185dcc683553db3c7acc73d"
+    },
+    "agent.yaml": {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_attributed_widths_mild_speed_resume_20261124/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-24_12-44-55_stair_attributed_widths_mild_speed_resume_20261124/params/agent.yaml",
+      "bytes": 1153,
+      "sha256": "48e9a63471d5931e833be2b3dee3b3cd3249f498e8c901574d4353437e5bc6b3"
+    }
+  },
+  "bundle": "C:\\Users\\zhongxin\\shixidoc\\DeepRobotics_M20\\M20_V11_HighPlatform_50_80cm_rough5cm_resume\\sim2sim_artifacts\\model_mild_speed_69800_20261125"
+}

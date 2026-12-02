@@ -1,0 +1,25 @@
+{
+  "task": "M20-HighPlatform-V11-Foundation-v0",
+  "status": "PASS",
+  "baseline_task": "M20-Stair-Continuous-Landing-V11-v0",
+  "cpu_transition_tests": 14,
+  "cpu_high_platform_tests": 8,
+  "actor_dim": 63,
+  "critic_dim": 568,
+  "envs": 16,
+  "ppo_updates": 1,
+  "checkpoint_reload": true,
+  "height_coverage": [
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8
+  ],
+  "server_result": "/mnt/afs2/zxmulu/isaac/validation/v11_platform_foundation_20261116_171230/result.json",
+  "long_training_started": false,
+  "limitation": "Runtime and contract validation only; not learned climbing success.",
+  "critic_platform_ledger": false,
+  "critic_matches_original_v11": true,
+  "initial_high_platform_samples": 0
+}

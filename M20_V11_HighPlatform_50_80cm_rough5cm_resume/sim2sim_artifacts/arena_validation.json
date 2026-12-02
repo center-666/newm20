@@ -1,0 +1,137 @@
+[
+  {
+    "station": "平地",
+    "z": 0.5560301613552368,
+    "expected_surface": 0.0,
+    "finite_obs": true,
+    "warning_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "station": "块状起伏 ±2.5 cm",
+    "z": 0.5560301613552368,
+    "expected_surface": 0.0,
+    "finite_obs": true,
+    "warning_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "station": "固定碎石 ≤5 cm",
+    "z": 0.5560301613552368,
+    "expected_surface": 0.0,
+    "finite_obs": true,
+    "warning_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "station": "上坡 10°",
+    "z": 0.5560301613552368,
+    "expected_surface": 0.0,
+    "finite_obs": true,
+    "warning_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "station": "下坡 10°",
+    "z": 1.0850111034806313,
+    "expected_surface": 0.5289809421253949,
+    "finite_obs": true,
+    "warning_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "station": "上楼 8 cm / 踏深 30 cm",
+    "z": 0.5560301613552368,
+    "expected_surface": 0.0,
+    "finite_obs": true,
+    "warning_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "station": "下楼 8 cm / 踏深 30 cm",
+    "z": 1.0360301613552365,
+    "expected_surface": 0.48,
+    "finite_obs": true,
+    "warning_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "station": "50 cm 高台",
+    "z": 0.5560301613552368,
+    "expected_surface": 0.0,
+    "finite_obs": true,
+    "warning_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "station": "80 cm 高台",
+    "z": 0.5560301613552368,
+    "expected_surface": 0.0,
+    "finite_obs": true,
+    "warning_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "state": "waiting_for_74000",
+  "target_iteration": 76000,
+  "job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_b1_stance_credit_to76000_20261125",
+  "source_run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_b1_stance_credit_resume73600_to74000_20261125/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-25_11-34-36_stair_b1_stance_credit_resume73600_to74000_20261125",
+  "parent_container": "71ca40e86c54cc79ee5d494d417aba73407fd09d2af8ca6054cf0adb26da1aaf",
+  "worker_pid": 473027,
+  "release": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/stair_b1_stance_credit_resume73600_to74000_20261125",
+  "run_name": "stair_b1_stance_credit_to76000_20261125",
+  "planned_resume_iteration": 73999,
+  "planned_updates": 2001
+}

@@ -1,0 +1,129 @@
+{
+  "validation_policy_down": {
+    "status": "ROLLOUT_FINISHED",
+    "simulated_s": 10.000000000000163,
+    "wall_s": 1.3615860000136308,
+    "control_steps": 500,
+    "final_position": [
+      3.3536146510196896,
+      0.9549870778750805,
+      0.5163490340559767
+    ],
+    "mujoco_warning_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policy_iteration": 200,
+    "terrain_passed": false,
+    "note": "Finite rollout/interface check, not certification of trained walking or staircase success."
+  },
+  "validation_policy_flat": {
+    "status": "ROLLOUT_FINISHED",
+    "simulated_s": 10.000000000000163,
+    "wall_s": 1.319410299998708,
+    "control_steps": 500,
+    "final_position": [
+      1.1351129800910758,
+      0.016232740131997783,
+      0.5329072168878806
+    ],
+    "mujoco_warning_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policy_iteration": 200,
+    "terrain_passed": null,
+    "note": "Finite rollout/interface check, not certification of trained walking or staircase success."
+  },
+  "validation_policy_rough": {
+    "status": "ROLLOUT_FINISHED",
+    "simulated_s": 10.000000000000163,
+    "wall_s": 1.434328799979994,
+    "control_steps": 500,
+    "final_position": [
+      2.3232206503132415,
+      0.9497871078622254,
+      0.41321397131223303
+    ],
+    "mujoco_warning_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policy_iteration": 200,
+    "route_exit_reached": null,
+    "note": "Finite rollout/interface check, not certification of trained walking or staircase success."
+  },
+  "validation_policy_up": {
+    "status": "FALL",
+    "simulated_s": 3.799999999999941,
+    "wall_s": 0.5015371999761555,
+    "control_steps": 190,
+    "final_position": [
+      0.5850451071958179,
+      0.36636846089085184,
+      0.3133458727783924
+    ],
+    "mujoco_warning_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policy_iteration": 200,
+    "terrain_passed": false,
+    "note": "Finite rollout/interface check, not certification of trained walking or staircase success."
+  },
+  "validation_stand": {
+    "status": "ROLLOUT_FINISHED",
+    "simulated_s": 2.9999999999999583,
+    "wall_s": 0.37514829999418,
+    "control_steps": 150,
+    "final_position": [
+      -0.00024890267993829714,
+      0.00012601744482200773,
+      0.554352524914213
+    ],
+    "mujoco_warning_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "policy_iteration": null,
+    "terrain_passed": null,
+    "note": "Finite rollout/interface check, not certification of trained walking or staircase success."
+  },
+  "actor_parity": {
+    "status": "PASS",
+    "samples": 16,
+    "max_abs_error": 7.62939453125e-06,
+    "reference": "Original server RSL-RL 5.0.1 MLPModel deterministic forward"
+  },
+  "sdk_reference": {
+    "url": "https://github.com/DeepRoboticsLab/sdk_deploy",
+    "commit": "20279073bc43522aa06b0abf611bb2daaa53d87d",
+    "stock_policy_observation_dim": 57,
+    "custom_policy_observation_dim": 83
+  }
+}

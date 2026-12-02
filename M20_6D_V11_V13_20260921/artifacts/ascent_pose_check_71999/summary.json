@@ -1,0 +1,150 @@
+{
+  "iteration": 71999,
+  "seed": 42,
+  "cases": [
+    {
+      "depth": 0.3,
+      "h": 0.18,
+      "v": 0.6,
+      "outcome": "THREE_SECONDS_AFTER_EXIT",
+      "b1": 0.7000000000000005,
+      "drop_cm": 5.7,
+      "reach_cm": 39.5,
+      "clear_p05_cm": 42.4,
+      "peak_cm": [
+        15.6,
+        6.5
+      ],
+      "excursions": [
+        1,
+        1
+      ]
+    },
+    {
+      "depth": 0.3,
+      "h": 0.18,
+      "v": 0.9,
+      "outcome": "THREE_SECONDS_AFTER_EXIT",
+      "b1": 0.6000000000000004,
+      "drop_cm": 4.0,
+      "reach_cm": 40.3,
+      "clear_p05_cm": 41.6,
+      "peak_cm": [
+        4.1,
+        8.0
+      ],
+      "excursions": [
+        1,
+        1
+      ]
+    },
+    {
+      "depth": 0.3,
+      "h": 0.2,
+      "v": 0.6,
+      "outcome": "THREE_SECONDS_AFTER_EXIT",
+      "b1": 0.7000000000000005,
+      "drop_cm": 4.9,
+      "reach_cm": 40.0,
+      "clear_p05_cm": 41.2,
+      "peak_cm": [
+        17.1,
+        8.9
+      ],
+      "excursions": [
+        2,
+        1
+      ]
+    },
+    {
+      "depth": 0.3,
+      "h": 0.2,
+      "v": 0.9,
+      "outcome": "THREE_SECONDS_AFTER_EXIT",
+      "b1": 0.6000000000000004,
+      "drop_cm": 3.9,
+      "reach_cm": 40.2,
+      "clear_p05_cm": 41.3,
+      "peak_cm": [
+        8.1,
+        9.8
+      ],
+      "excursions": [
+        1,
+        1
+      ]
+    },
+    {
+      "depth": 0.4,
+      "h": 0.18,
+      "v": 0.6,
+      "outcome": "THREE_SECONDS_AFTER_EXIT",
+      "b1": 0.7000000000000005,
+      "drop_cm": 5.8,
+      "reach_cm": 39.9,
+      "clear_p05_cm": 41.2,
+      "peak_cm": [
+        5.5,
+        0.5
+      ],
+      "excursions": [
+        1,
+        0
+      ]
+    },
+    {
+      "depth": 0.4,
+      "h": 0.18,
+      "v": 0.9,
+      "outcome": "THREE_SECONDS_AFTER_EXIT",
+      "b1": 0.6000000000000004,
+      "drop_cm": 4.7,
+      "reach_cm": 39.9,
+      "clear_p05_cm": 40.8,
+      "peak_cm": [
+        3.9,
+        0.5
+      ],
+      "excursions": [
+        1,
+        0
+      ]
+    },
+    {
+      "depth": 0.4,
+      "h": 0.2,
+      "v": 0.6,
+      "outcome": "THREE_SECONDS_AFTER_EXIT",
+      "b1": 0.7000000000000005,
+      "drop_cm": 5.4,
+      "reach_cm": 39.3,
+      "clear_p05_cm": 40.8,
+      "peak_cm": [
+        6.0,
+        0.4
+      ],
+      "excursions": [
+        1,
+        0
+      ]
+    },
+    {
+      "depth": 0.4,
+      "h": 0.2,
+      "v": 0.9,
+      "outcome": "THREE_SECONDS_AFTER_EXIT",
+      "b1": 0.6000000000000004,
+      "drop_cm": 4.7,
+      "reach_cm": 40.0,
+      "clear_p05_cm": 40.5,
+      "peak_cm": [
+        4.1,
+        0.5
+      ],
+      "excursions": [
+        1,
+        0
+      ]
+    }
+  ]
+}

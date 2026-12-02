@@ -1,0 +1,661 @@
+{
+  "scope": "Offline saved-trace geometry; evaluator contact/on masks, not exact Isaac state replay; phase times sampled at 20ms",
+  "results": [
+    {
+      "iteration": 8600,
+      "case": "platform50_50cm_v0.6",
+      "front_first_times_s": [
+        0.8600000000000007,
+        1.3199999999999938
+      ],
+      "both_front_confirmed_s": 1.3199999999999938,
+      "four_confirmed_s": 2.159999999999976,
+      "phases": {
+        "before_front": {
+          "duration_s": 0.84,
+          "support_plane_valid_fraction": 0.2857142857142857,
+          "support_clearance_p05_m": 0.4442209794918251,
+          "support_clearance_min_m": 0.4439175963451272,
+          "min_proxy_leg_gap_m": 0.30638518929481506,
+          "wall_peak_n": 558.1863115012316,
+          "pitch_min_max_deg": [
+            -27.835073974315883,
+            1.1193649871706555
+          ],
+          "default_joint_error_mean_rad": 0.43694099508424356,
+          "torque_saturated_control_fraction": 0.19047619047619047
+        },
+        "one_front": {
+          "duration_s": 0.46,
+          "support_plane_valid_fraction": 0.34782608695652173,
+          "support_clearance_p05_m": 0.4434409454381209,
+          "support_clearance_min_m": 0.44332786358249865,
+          "min_proxy_leg_gap_m": 0.31952062249183655,
+          "wall_peak_n": 0.0,
+          "pitch_min_max_deg": [
+            -27.910372334341574,
+            -21.05269794487336
+          ],
+          "default_joint_error_mean_rad": 0.5942545167855104,
+          "torque_saturated_control_fraction": 0.30434782608695654
+        },
+        "rear_transfer": {
+          "duration_s": 0.84,
+          "support_plane_valid_fraction": 0.47619047619047616,
+          "support_clearance_p05_m": 0.36438577732675603,
+          "support_clearance_min_m": 0.3642070152370147,
+          "min_proxy_leg_gap_m": 0.2811606228351593,
+          "wall_peak_n": 88.93470172392324,
+          "pitch_min_max_deg": [
+            -27.77482956622729,
+            24.146383079101195
+          ],
+          "default_joint_error_mean_rad": 0.7131878066403065,
+          "torque_saturated_control_fraction": 0.19047619047619047
+        },
+        "top_first_half_second": {
+          "duration_s": 0.52,
+          "support_plane_valid_fraction": 1.0,
+          "support_clearance_p05_m": 0.4456977312817324,
+          "support_clearance_min_m": 0.4306433011356531,
+          "min_proxy_leg_gap_m": 0.3749772608280182,
+          "wall_peak_n": 0.0,
+          "pitch_min_max_deg": [
+            1.271872143762132,
+            10.282120797556605
+          ],
+          "default_joint_error_mean_rad": 0.2530361362087783,
+          "torque_saturated_control_fraction": 0.0
+        },
+        "top_after_one_second": {
+          "duration_s": 1.76,
+          "support_plane_valid_fraction": 1.0,
+          "support_clearance_p05_m": 0.5126026481820037,
+          "support_clearance_min_m": 0.5125958766823078,
+          "min_proxy_leg_gap_m": 0.53033846616745,
+          "wall_peak_n": 0.0,
+          "pitch_min_max_deg": [
+            0.6918258075402733,
+            1.2245601805502309
+          ],
+          "default_joint_error_mean_rad": 0.20462678140364315,
+          "torque_saturated_control_fraction": 0.0
+        }
+      }
+    },
+    {
+      "iteration": 8600,
+      "case": "platform50_50cm_v0.9",
+      "front_first_times_s": [
+        0.6800000000000005,
+        0.9400000000000007
+      ],
+      "both_front_confirmed_s": 0.9400000000000007,
+      "four_confirmed_s": 1.7999999999999836,
+      "phases": {
+        "before_front": {
+          "duration_s": 0.66,
+          "support_plane_valid_fraction": 0.2727272727272727,
+          "support_clearance_p05_m": 0.42640289879384374,
+          "support_clearance_min_m": 0.4246947329580134,
+          "min_proxy_leg_gap_m": 0.30579566955566406,
+          "wall_peak_n": 0.0,
+          "pitch_min_max_deg": [
+            -23.783882140859316,
+            0.4804996902110387
+          ],
+          "default_joint_error_mean_rad": 0.40534256378212574,
+          "torque_saturated_control_fraction": 0.24242424242424243
+        },
+        "one_front": {
+          "duration_s": 0.26,
+          "support_plane_valid_fraction": 0.38461538461538464,
+          "support_clearance_p05_m": 0.43479396864124226,
+          "support_clearance_min_m": 0.434587970992509,
+          "min_proxy_leg_gap_m": 0.575441837310791,
+          "wall_peak_n": 0.0,
+          "pitch_min_max_deg": [
+            -27.665397755234316,
+            -24.578292300582632
+          ],
+          "default_joint_error_mean_rad": 0.5940296089427339,
+          "torque_saturated_control_fraction": 0.15384615384615385
+        },
+        "rear_transfer": {
+          "duration_s": 0.86,
+          "support_plane_valid_fraction": 0.46511627906976744,
+          "support_clearance_p05_m": 0.37296223356965946,
+          "support_clearance_min_m": 0.3726489878193452,
+          "min_proxy_leg_gap_m": 0.27043184638023376,
+          "wall_peak_n": 98.0636324631806,
+          "pitch_min_max_deg": [
+            -28.38064486597872,
+            22.451644696827668
+          ],
+          "default_joint_error_mean_rad": 0.719530079744533,
+          "torque_saturated_control_fraction": 0.13953488372093023
+        },
+        "top_first_half_second": {
+          "duration_s": 0.52,
+          "support_plane_valid_fraction": 1.0,
+          "support_clearance_p05_m": 0.45508320746565084,
+          "support_clearance_min_m": 0.44016819147257025,
+          "min_proxy_leg_gap_m": 0.3735845983028412,
+          "wall_peak_n": 0.0,
+          "pitch_min_max_deg": [
+            0.0477109330991616,
+            7.069818871434802
+          ],
+          "default_joint_error_mean_rad": 0.24693779838820898,
+          "torque_saturated_control_fraction": 0.0
+        },
+        "top_after_one_second": {
+          "duration_s": 1.52,
+          "support_plane_valid_fraction": 1.0,
+          "support_clearance_p05_m": 0.5146313819818455,
+          "support_clearance_min_m": 0.5146249592757286,
+          "min_proxy_leg_gap_m": 0.5437490344047546,
+          "wall_peak_n": 0.0,
+          "pitch_min_max_deg": [
+            0.7106716665020606,
+            1.275958720036015
+          ],
+          "default_joint_error_mean_rad": 0.21021372362439528,
+          "torque_saturated_control_fraction": 0.0
+        }
+      }
+    },
+    {
+      "iteration": 8600,
+      "case": "platform60_60cm_v0.6",
+      "front_first_times_s": [
+        0.8200000000000006,
+        1.0599999999999994
+      ],
+      "both_front_confirmed_s": 1.7999999999999836,
+      "four_confirmed_s": 2.0399999999999787,
+      "phases": {
+        "before_front": {
+          "duration_s": 0.8,
+          "support_plane_valid_fraction": 0.175,
+          "support_clearance_p05_m": 0.4107147921305565,
+          "support_clearance_min_m": 0.40962810502552116,
+          "min_proxy_leg_gap_m": 0.30744361877441406,
+          "wall_peak_n": 363.8662799354944,
+          "pitch_min_max_deg": [
+            -31.893049462960498,
+            0.7214267568601758
+          ],
+          "default_joint_error_mean_rad": 0.4764473102721559,
+          "torque_saturated_control_fraction": 0.225
+        },
+        "one_front": {
+          "duration_s": 0.98,
+          "support_plane_valid_fraction": 0.20408163265306123,
+          "support_clearance_p05_m": 0.38037384214166303,
+          "support_clearance_min_m": 0.3786797296389204,
+          "min_proxy_leg_gap_m": 0.27556541562080383,
+          "wall_peak_n": 424.67483498157327,
+          "pitch_min_max_deg": [
+            -32.756380073190584,
+            22.9159383111326
+          ],
+          "default_joint_error_mean_rad": 0.7043579941205776,
+          "torque_saturated_control_fraction": 0.14285714285714285
+        },
+        "rear_transfer": {
+          "duration_s": 0.24,
+          "support_plane_valid_fraction": 1.0,
+          "support_clearance_p05_m": 0.3750222393071522,
+          "support_clearance_min_m": 0.3748213575054258,
+          "min_proxy_leg_gap_m": 0.3505636751651764,
+          "wall_peak_n": 0.0,
+          "pitch_min_max_deg": [
+            12.573504494890438,
+            23.387749621661992
+          ],
+          "default_joint_error_mean_rad": 0.6600679640203532,
+          "torque_saturated_control_fraction": 0.0
+        },
+        "top_first_half_second": {
+          "duration_s": 0.52,
+          "support_plane_valid_fraction": 1.0,
+          "support_clearance_p05_m": 0.4408193221380891,
+          "support_clearance_min_m": 0.4267146938920382,
+          "min_proxy_leg_gap_m": 0.3762442171573639,
+          "wall_peak_n": 0.0,
+          "pitch_min_max_deg": [
+            1.2395591498859642,
+            10.947928662344632
+          ],
+          "default_joint_error_mean_rad": 0.26107253351967813,
+          "torque_saturated_control_fraction": 0.0
+        },
+        "top_after_one_second": {
+          "duration_s": 1.78,
+          "support_plane_valid_fraction": 1.0,
+          "support_clearance_p05_m": 0.5139818301957522,
+          "support_clearance_min_m": 0.5138124981852586,
+          "min_proxy_leg_gap_m": 0.5245739817619324,
+          "wall_peak_n": 0.0,
+          "pitch_min_max_deg": [
+            0.6958099907284733,
+            1.1572060819509318
+          ],
+          "default_joint_error_mean_rad": 0.19843785621662163,
+          "torque_saturated_control_fraction": 0.0
+        }
+      }
+    },
+    {
+      "iteration": 8600,
+      "case": "platform60_60cm_v0.9",
+      "front_first_times_s": [
+        0.8600000000000007,
+        0.9600000000000007
+      ],
+      "both_front_confirmed_s": 1.5999999999999879,
+      "four_confirmed_s": 1.739999999999985,
+      "phases": {
+        "before_front": {
+          "duration_s": 0.84,
+          "support_plane_valid_fraction": 0.11904761904761904,
+          "support_clearance_p05_m": 0.42944667783611656,
+          "support_clearance_min_m": 0.42494774462696927,
+          "min_proxy_leg_gap_m": 0.31489577889442444,
+          "wall_peak_n": 1187.6401569698282,
+          "pitch_min_max_deg": [
+            -31.8761823305823,
+            0.1413207199493486
+          ],
+          "default_joint_error_mean_rad": 0.4951900647581497,
+          "torque_saturated_control_fraction": 0.2857142857142857
+        },
+        "one_front": {
+          "duration_s": 0.74,
+          "support_plane_valid_fraction": 0.2702702702702703,
+          "support_clearance_p05_m": 0.40005149634837606,
+          "support_clearance_min_m": 0.3986779309592623,
+          "min_proxy_leg_gap_m": 0.29926955699920654,
+          "wall_peak_n": 516.8449271458505,
+          "pitch_min_max_deg": [
+            -33.22172284439535,
+            20.20531771746955
+          ],
+          "default_joint_error_mean_rad": 0.7405582890064145,
+          "torque_saturated_control_fraction": 0.21621621621621623
+        },
+        "rear_transfer": {
+          "duration_s": 0.14,
+          "support_plane_valid_fraction": 1.0,
+          "support_clearance_p05_m": 0.40345506169105505,
+          "support_clearance_min_m": 0.4030456444211946,
+          "min_proxy_leg_gap_m": 0.3561825752258301,
+          "wall_peak_n": 0.0,
+          "pitch_min_max_deg": [
+            8.138116114362164,
+            16.848352826774928
+          ],
+          "default_joint_error_mean_rad": 0.5520147068534214,
+          "torque_saturated_control_fraction": 0.0
+        },
+        "top_first_half_second": {
+          "duration_s": 0.52,
+          "support_plane_valid_fraction": 1.0,
+          "support_clearance_p05_m": 0.45469052366641893,
+          "support_clearance_min_m": 0.44256376482623605,
+          "min_proxy_leg_gap_m": 0.4072456955909729,
+          "wall_peak_n": 0.0,
+          "pitch_min_max_deg": [
+            -0.18671356275214393,
+            6.652139641523509
+          ],
+          "default_joint_error_mean_rad": 0.25286596059644273,
+          "torque_saturated_control_fraction": 0.0
+        },
+        "top_after_one_second": {
+          "duration_s": 1.6,
+          "support_plane_valid_fraction": 1.0,
+          "support_clearance_p05_m": 0.5160310684272609,
+          "support_clearance_min_m": 0.5156125520143294,
+          "min_proxy_leg_gap_m": 0.54185950756073,
+          "wall_peak_n": 0.0,
+          "pitch_min_max_deg": [
+            1.1230163428230182,
+            1.4389260652074993
+          ],
+          "default_joint_error_mean_rad": 0.204433568377074,
+          "torque_saturated_control_fraction": 0.0
+        }
+      }
+    },
+    {
+      "iteration": 10200,
+      "case": "platform50_50cm_v0.6",
+      "front_first_times_s": [
+        0.9600000000000007,
+        1.219999999999996
+      ],
+      "both_front_confirmed_s": 1.219999999999996,
+      "four_confirmed_s": 2.5199999999999685,
+      "phases": {
+        "before_front": {
+          "duration_s": 0.9400000000000001,
+          "support_plane_valid_fraction": 0.40425531914893614,
+          "support_clearance_p05_m": 0.4115365610270582,
+          "support_clearance_min_m": 0.38559665472192395,
+          "min_proxy_leg_gap_m": 0.2977408766746521,
+          "wall_peak_n": 331.6742872397126,
+          "pitch_min_max_deg": [
+            -27.469377174841544,
+            1.3541566703659922
+          ],
+          "default_joint_error_mean_rad": 0.47665498480741036,
+          "torque_saturated_control_fraction": 0.1276595744680851
+        },
+        "one_front": {
+          "duration_s": 0.26,
+          "support_plane_valid_fraction": 0.9230769230769231,
+          "support_clearance_p05_m": 0.3879391584342416,
+          "support_clearance_min_m": 0.3871838845447155,
+          "min_proxy_leg_gap_m": 0.5781999230384827,
+          "wall_peak_n": 0.0,
+          "pitch_min_max_deg": [
+            -28.549657809607986,
+            -26.518763894925343
+          ],
+          "default_joint_error_mean_rad": 0.5769828898312468,
+          "torque_saturated_control_fraction": 0.0
+        },
+        "rear_transfer": {
+          "duration_s": 1.3,
+          "support_plane_valid_fraction": 0.6307692307692307,
+          "support_clearance_p05_m": 0.3831189221980732,
+          "support_clearance_min_m": 0.3818689674601291,
+          "min_proxy_leg_gap_m": 0.2432527095079422,
+          "wall_peak_n": 1579.4918645592647,
+          "pitch_min_max_deg": [
+            -33.664633998599314,
+            30.28196065204908
+          ],
+          "default_joint_error_mean_rad": 0.6241487138468477,
+          "torque_saturated_control_fraction": 0.09230769230769231
+        },
+        "top_first_half_second": {
+          "duration_s": 0.52,
+          "support_plane_valid_fraction": 1.0,
+          "support_clearance_p05_m": 0.49818454765571873,
+          "support_clearance_min_m": 0.4981713912329211,
+          "min_proxy_leg_gap_m": 0.521966278553009,
+          "wall_peak_n": 0.0,
+          "pitch_min_max_deg": [
+            3.706587998813164,
+            4.2038605872898795
+          ],
+          "default_joint_error_mean_rad": 0.27929671923784044,
+          "torque_saturated_control_fraction": 0.0
+        },
+        "top_after_one_second": {
+          "duration_s": 1.54,
+          "support_plane_valid_fraction": 1.0,
+          "support_clearance_p05_m": 0.4986618161026307,
+          "support_clearance_min_m": 0.4986245096228733,
+          "min_proxy_leg_gap_m": 0.5225153565406799,
+          "wall_peak_n": 0.0,
+          "pitch_min_max_deg": [
+            4.40438973999943,
+            4.443836974780041
+          ],
+          "default_joint_error_mean_rad": 0.2820108260792893,
+          "torque_saturated_control_fraction": 0.0
+        }
+      }
+    },
+    {
+      "iteration": 10200,
+      "case": "platform50_50cm_v0.9",
+      "front_first_times_s": [
+        0.6600000000000005,
+        0.9000000000000007
+      ],
+      "both_front_confirmed_s": 0.9000000000000007,
+      "four_confirmed_s": 2.0399999999999787,
+      "phases": {
+        "before_front": {
+          "duration_s": 0.64,
+          "support_plane_valid_fraction": 0.09375,
+          "support_clearance_p05_m": 0.48099123536100125,
+          "support_clearance_min_m": 0.4808976038839882,
+          "min_proxy_leg_gap_m": 0.32277771830558777,
+          "wall_peak_n": 1085.1218738072573,
+          "pitch_min_max_deg": [
+            -11.132758061265399,
+            1.4893718743373827
+          ],
+          "default_joint_error_mean_rad": 0.3924556930919807,
+          "torque_saturated_control_fraction": 0.0625
+        },
+        "one_front": {
+          "duration_s": 0.24,
+          "support_plane_valid_fraction": 0.25,
+          "support_clearance_p05_m": 0.40298638885646604,
+          "support_clearance_min_m": 0.3999692678586584,
+          "min_proxy_leg_gap_m": 0.30616137385368347,
+          "wall_peak_n": 0.0,
+          "pitch_min_max_deg": [
+            -30.505243538692127,
+            -12.89782843761277
+          ],
+          "default_joint_error_mean_rad": 0.7568378364951931,
+          "torque_saturated_control_fraction": 0.16666666666666666
+        },
+        "rear_transfer": {
+          "duration_s": 1.1400000000000001,
+          "support_plane_valid_fraction": 0.6140350877192983,
+          "support_clearance_p05_m": 0.3988052449952216,
+          "support_clearance_min_m": 0.38829413437060734,
+          "min_proxy_leg_gap_m": 0.30411219596862793,
+          "wall_peak_n": 365.7492071062321,
+          "pitch_min_max_deg": [
+            -31.957901136757474,
+            29.98612502493981
+          ],
+          "default_joint_error_mean_rad": 0.5949221722148428,
+          "torque_saturated_control_fraction": 0.07017543859649122
+        },
+        "top_first_half_second": {
+          "duration_s": 0.52,
+          "support_plane_valid_fraction": 1.0,
+          "support_clearance_p05_m": 0.49258202672504114,
+          "support_clearance_min_m": 0.49254643653091634,
+          "min_proxy_leg_gap_m": 0.5045348405838013,
+          "wall_peak_n": 0.0,
+          "pitch_min_max_deg": [
+            2.5121011384144967,
+            3.0348256575775685
+          ],
+          "default_joint_error_mean_rad": 0.2759267461741578,
+          "torque_saturated_control_fraction": 0.0
+        },
+        "top_after_one_second": {
+          "duration_s": 1.54,
+          "support_plane_valid_fraction": 1.0,
+          "support_clearance_p05_m": 0.5027120648405163,
+          "support_clearance_min_m": 0.5026452215877744,
+          "min_proxy_leg_gap_m": 0.5052404999732971,
+          "wall_peak_n": 0.0,
+          "pitch_min_max_deg": [
+            3.1069766412283633,
+            3.1862746200540983
+          ],
+          "default_joint_error_mean_rad": 0.26701389599679753,
+          "torque_saturated_control_fraction": 0.0
+        }
+      }
+    },
+    {
+      "iteration": 10200,
+      "case": "platform60_60cm_v0.6",
+      "front_first_times_s": [
+        0.7800000000000006,
+        1.0999999999999985
+      ],
+      "both_front_confirmed_s": 1.0999999999999985,
+      "four_confirmed_s": 2.399999999999971,
+      "phases": {
+        "before_front": {
+          "duration_s": 0.76,
+          "support_plane_valid_fraction": 0.23684210526315788,
+          "support_clearance_p05_m": 0.43495944552071497,
+          "support_clearance_min_m": 0.4343392571377923,
+          "min_proxy_leg_gap_m": 0.30977150797843933,
+          "wall_peak_n": 1029.2634153262889,
+          "pitch_min_max_deg": [
+            -27.556878043327448,
+            1.0366552039920045
+          ],
+          "default_joint_error_mean_rad": 0.46808105166869357,
+          "torque_saturated_control_fraction": 0.07894736842105263
+        },
+        "one_front": {
+          "duration_s": 0.32,
+          "support_plane_valid_fraction": 0.8125,
+          "support_clearance_p05_m": 0.3681112902186135,
+          "support_clearance_min_m": 0.3664600543543327,
+          "min_proxy_leg_gap_m": 0.4486164450645447,
+          "wall_peak_n": 0.0,
+          "pitch_min_max_deg": [
+            -33.54040012934342,
+            -30.29141110084416
+          ],
+          "default_joint_error_mean_rad": 0.6865738572714923,
+          "torque_saturated_control_fraction": 0.0625
+        },
+        "rear_transfer": {
+          "duration_s": 1.3,
+          "support_plane_valid_fraction": 0.5692307692307692,
+          "support_clearance_p05_m": 0.3808599196993172,
+          "support_clearance_min_m": 0.3800439798460268,
+          "min_proxy_leg_gap_m": 0.2781393527984619,
+          "wall_peak_n": 171.56232180219746,
+          "pitch_min_max_deg": [
+            -39.18123869670644,
+            28.515391209595897
+          ],
+          "default_joint_error_mean_rad": 0.6200013202073966,
+          "torque_saturated_control_fraction": 0.15384615384615385
+        },
+        "top_first_half_second": {
+          "duration_s": 0.52,
+          "support_plane_valid_fraction": 1.0,
+          "support_clearance_p05_m": 0.49293410734669757,
+          "support_clearance_min_m": 0.492928607543046,
+          "min_proxy_leg_gap_m": 0.5208743810653687,
+          "wall_peak_n": 0.0,
+          "pitch_min_max_deg": [
+            4.134385317420164,
+            4.432575807105738
+          ],
+          "default_joint_error_mean_rad": 0.2816566576047773,
+          "torque_saturated_control_fraction": 0.0
+        },
+        "top_after_one_second": {
+          "duration_s": 1.48,
+          "support_plane_valid_fraction": 1.0,
+          "support_clearance_p05_m": 0.4977140007377412,
+          "support_clearance_min_m": 0.49768274315423155,
+          "min_proxy_leg_gap_m": 0.5199794769287109,
+          "wall_peak_n": 0.0,
+          "pitch_min_max_deg": [
+            4.603752302439047,
+            4.641135322511656
+          ],
+          "default_joint_error_mean_rad": 0.2768330015471084,
+          "torque_saturated_control_fraction": 0.0
+        }
+      }
+    },
+    {
+      "iteration": 10200,
+      "case": "platform60_60cm_v0.9",
+      "front_first_times_s": [
+        0.6400000000000005,
+        0.7800000000000006
+      ],
+      "both_front_confirmed_s": 0.8000000000000006,
+      "four_confirmed_s": 2.019999999999979,
+      "phases": {
+        "before_front": {
+          "duration_s": 0.62,
+          "support_plane_valid_fraction": 0.06451612903225806,
+          "support_clearance_p05_m": 0.554134715428009,
+          "support_clearance_min_m": 0.553738410025105,
+          "min_proxy_leg_gap_m": 0.33878272771835327,
+          "wall_peak_n": 0.0,
+          "pitch_min_max_deg": [
+            -9.303432183714465,
+            1.5457391995754965
+          ],
+          "default_joint_error_mean_rad": 0.4373610959141385,
+          "torque_saturated_control_fraction": 0.22580645161290322
+        },
+        "one_front": {
+          "duration_s": 0.16,
+          "support_plane_valid_fraction": 0.375,
+          "support_clearance_p05_m": 0.34858306763118385,
+          "support_clearance_min_m": 0.347251822020438,
+          "min_proxy_leg_gap_m": 0.3668142557144165,
+          "wall_peak_n": 0.0,
+          "pitch_min_max_deg": [
+            -30.98231410296195,
+            -11.845191325191713
+          ],
+          "default_joint_error_mean_rad": 0.8475170571121711,
+          "torque_saturated_control_fraction": 0.75
+        },
+        "rear_transfer": {
+          "duration_s": 1.22,
+          "support_plane_valid_fraction": 0.5901639344262295,
+          "support_clearance_p05_m": 0.3699525329621004,
+          "support_clearance_min_m": 0.3532707086512258,
+          "min_proxy_leg_gap_m": 0.27206626534461975,
+          "wall_peak_n": 386.08350501188147,
+          "pitch_min_max_deg": [
+            -38.01996035990607,
+            29.418078350675177
+          ],
+          "default_joint_error_mean_rad": 0.6323076868354198,
+          "torque_saturated_control_fraction": 0.13114754098360656
+        },
+        "top_first_half_second": {
+          "duration_s": 0.52,
+          "support_plane_valid_fraction": 1.0,
+          "support_clearance_p05_m": 0.4940642348956227,
+          "support_clearance_min_m": 0.49400982389383985,
+          "min_proxy_leg_gap_m": 0.5111557841300964,
+          "wall_peak_n": 0.0,
+          "pitch_min_max_deg": [
+            2.2116370254578888,
+            3.343548716830009
+          ],
+          "default_joint_error_mean_rad": 0.2788536838159355,
+          "torque_saturated_control_fraction": 0.0
+        },
+        "top_after_one_second": {
+          "duration_s": 1.4000000000000001,
+          "support_plane_valid_fraction": 1.0,
+          "support_clearance_p05_m": 0.5005950223242529,
+          "support_clearance_min_m": 0.5002947675362784,
+          "min_proxy_leg_gap_m": 0.5131146311759949,
+          "wall_peak_n": 0.0,
+          "pitch_min_max_deg": [
+            2.895276412735164,
+            3.08134694253921
+          ],
+          "default_joint_error_mean_rad": 0.27266412998743816,
+          "torque_saturated_control_fraction": 0.0
+        }
+      }
+    }
+  ]
+}

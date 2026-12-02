@@ -1,0 +1,9 @@
+{
+  "iteration": "12092/12100",
+  "checkpoints": [
+    "model_11800.pt",
+    "model_12000.pt",
+    "model_11600.pt"
+  ],
+  "running": "zxmulu-m20-python-20261120-074857-403565\n"
+}

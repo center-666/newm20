@@ -1,0 +1,615 @@
+{
+  "contract": {
+    "policy": "one shared MLP actor; no MoE, terrain routing or expert selection",
+    "observations": "perfect collision-terrain height scan + proprioception + velocity command",
+    "scan_size_m": [
+      4.0,
+      3.0
+    ],
+    "scan_resolution_m": 0.1,
+    "height_scan_shape": [
+      41,
+      31
+    ],
+    "actor_observation_dim": 1328,
+    "critic_observation_dim": 1331,
+    "observation_noise": false,
+    "lidar": false,
+    "stair_heights_m": [
+      0.08,
+      0.1,
+      0.12,
+      0.14,
+      0.16,
+      0.18,
+      0.2,
+      0.22
+    ],
+    "stair_tread_range_m": [
+      0.3,
+      0.4
+    ],
+    "platform_targets_m": [
+      0.5,
+      0.6,
+      0.7,
+      0.8
+    ],
+    "platform_curriculum_m": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8
+    ],
+    "body_length_m": 0.82,
+    "hip_wheelbase_m": 0.6282,
+    "platform_width_m": 2.0,
+    "reward_weights": {
+      "track_lin_vel_xy": 5.0,
+      "forward_progress": 6.0,
+      "nonstair_forward_progress": 1.1,
+      "stair_speed_tracking": 3.0,
+      "stair_heading_velocity": 3.0,
+      "flight_completion_bonus": 10.0,
+      "lateral_detour": -4.0,
+      "heading_error": -4.0,
+      "non_wheel_contact": -4.0,
+      "non_wheel_scrape": -1.8,
+      "wheel_impact": -1.4,
+      "platform_sequence": 1.0,
+      "rough_high_lift": -2.0,
+      "rough_jump": -3.0
+    },
+    "riser_guard": {
+      "max_risers": 16,
+      "wheel_radius_m": 0.09,
+      "face_force_threshold_n": 30.0,
+      "severe_force_threshold_n": 110.0,
+      "normal_vertical_ratio": 0.45,
+      "normal_lateral_ratio": 0.8,
+      "encounter_distance_m": 0.45,
+      "lateral_match_m": 0.18,
+      "crossing_margin_m": 0.02,
+      "support_confirm_s": 0.1,
+      "clearance_margin_m": 0.025,
+      "face_event_penalty": 0.5,
+      "severe_event_penalty": 0.75,
+      "clean_crossing_bonus": 1.0,
+      "clearance_cost_weight": 0.5
+    },
+    "rough_guard": {
+      "nearby_surface_radius_m": 0.22,
+      "extra_clearance_m": 0.08,
+      "clearance_scale_m": 0.08,
+      "all_airborne_grace_s": 0.12,
+      "rearm_clearance_m": 0.04
+    },
+    "contact_rules": {
+      "support_force_n": 12.0,
+      "surface_height_tolerance_m": 0.045,
+      "stable_vertical_speed_mps": 0.3,
+      "face_height_margin_m": 0.015,
+      "face_position_tolerance_m": 0.055,
+      "landing_speed_threshold_mps": 0.45
+    },
+    "platform_sequence": {
+      "approach_distance_m": [
+        0.15,
+        0.3
+      ],
+      "front_support_s": 0.1,
+      "front_advance_m": 0.15,
+      "stable_finish_s": 0.2,
+      "front_attempt_timeout_s": 1.5,
+      "rear_follow_timeout_s": 2.0,
+      "front_support_bonus": 2.0,
+      "front_drive_bonus": 1.0,
+      "rear_completion_bonus": 4.0,
+      "failed_jump_penalty": 0.75,
+      "repeat_jump_penalty": 0.75
+    },
+    "platform_relief": {
+      "vertical_velocity": 0.15,
+      "pitch_orientation": 0.15,
+      "pitch_rate": 0.25,
+      "base_height": 0.2,
+      "leg_action_rate": 0.35,
+      "front_hip_pitch": 0.1,
+      "rear_hip_pitch": 0.35,
+      "leg_power": 0.5,
+      "leg_symmetry": 0.35
+    },
+    "terrain_mix": {
+      "flat_v3": 0.2,
+      "continuous_stairs_up_v3": 0.15,
+      "continuous_stairs_down_v3": 0.15,
+      "single_stairs_up_teacher": 0.05,
+      "single_stairs_down_teacher": 0.05,
+      "random_rough": 0.1,
+      "perlin_rough": 0.05,
+      "gravel_rough": 0.1,
+      "single_stairs_up_high_platform": 0.05,
+      "single_stairs_down_high_platform": 0.05,
+      "hf_pyramid_slope": 0.025,
+      "hf_pyramid_slope_inv": 0.025
+    },
+    "columns": [
+      "flat_v3",
+      "flat_v3",
+      "flat_v3",
+      "flat_v3",
+      "flat_v3",
+      "flat_v3",
+      "flat_v3",
+      "flat_v3",
+      "continuous_stairs_up_v3",
+      "continuous_stairs_up_v3",
+      "continuous_stairs_up_v3",
+      "continuous_stairs_up_v3",
+      "continuous_stairs_up_v3",
+      "continuous_stairs_up_v3",
+      "continuous_stairs_down_v3",
+      "continuous_stairs_down_v3",
+      "continuous_stairs_down_v3",
+      "continuous_stairs_down_v3",
+      "continuous_stairs_down_v3",
+      "continuous_stairs_down_v3",
+      "single_stairs_up_teacher",
+      "single_stairs_up_teacher",
+      "single_stairs_down_teacher",
+      "single_stairs_down_teacher",
+      "random_rough",
+      "random_rough",
+      "random_rough",
+      "random_rough",
+      "perlin_rough",
+      "perlin_rough",
+      "gravel_rough",
+      "gravel_rough",
+      "gravel_rough",
+      "gravel_rough",
+      "single_stairs_up_high_platform",
+      "single_stairs_up_high_platform",
+      "single_stairs_down_high_platform",
+      "single_stairs_down_high_platform",
+      "hf_pyramid_slope",
+      "hf_pyramid_slope_inv"
+    ],
+    "required_runtime": {
+      "python": "3.11",
+      "isaac_sim": "5.1.0",
+      "isaac_lab": "2.3.2",
+      "rsl_rl_lib": "3.0.1"
+    }
+  },
+  "kinematics": {
+    "reference_urdf": "M20.urdf",
+    "sha256": "1643c65b3992afc2298ce7bfe7c5498cd784243bb791c9b3aa4c74b689efcfa7",
+    "official_model_commit": "119a332c544fe7cedc48d83754bbc20d8cddcf40",
+    "hip_wheelbase_m": 0.6282,
+    "legs": {
+      "fl": {
+        "hip_origin_m": [
+          0.3141,
+          0.0685,
+          0.0
+        ],
+        "upper_m": 0.25,
+        "lower_m": 0.25,
+        "wheel_radius_m": 0.09,
+        "joint_limits": {
+          "hipx": {
+            "lower": -0.436,
+            "upper": 0.611,
+            "effort": 76.4,
+            "velocity": 22.4
+          },
+          "hipy": {
+            "lower": -2.583,
+            "upper": 2.286,
+            "effort": 76.4,
+            "velocity": 22.4
+          },
+          "knee": {
+            "lower": -2.792,
+            "upper": 2.809,
+            "effort": 76.4,
+            "velocity": 22.4
+          }
+        }
+      },
+      "fr": {
+        "hip_origin_m": [
+          0.3141,
+          -0.0685,
+          0.0
+        ],
+        "upper_m": 0.25,
+        "lower_m": 0.25,
+        "wheel_radius_m": 0.09,
+        "joint_limits": {
+          "hipx": {
+            "lower": -0.611,
+            "upper": 0.436,
+            "effort": 76.4,
+            "velocity": 22.4
+          },
+          "hipy": {
+            "lower": -2.583,
+            "upper": 2.286,
+            "effort": 76.4,
+            "velocity": 22.4
+          },
+          "knee": {
+            "lower": -2.792,
+            "upper": 2.809,
+            "effort": 76.4,
+            "velocity": 22.4
+          }
+        }
+      },
+      "hl": {
+        "hip_origin_m": [
+          -0.3141,
+          0.0685,
+          0.0
+        ],
+        "upper_m": 0.25,
+        "lower_m": 0.25,
+        "wheel_radius_m": 0.09,
+        "joint_limits": {
+          "hipx": {
+            "lower": -0.436,
+            "upper": 0.611,
+            "effort": 76.4,
+            "velocity": 22.4
+          },
+          "hipy": {
+            "lower": -2.286,
+            "upper": 2.583,
+            "effort": 76.4,
+            "velocity": 22.4
+          },
+          "knee": {
+            "lower": -2.809,
+            "upper": 2.792,
+            "effort": 76.4,
+            "velocity": 22.4
+          }
+        }
+      },
+      "hr": {
+        "hip_origin_m": [
+          -0.3141,
+          -0.0685,
+          0.0
+        ],
+        "upper_m": 0.25,
+        "lower_m": 0.25,
+        "wheel_radius_m": 0.09,
+        "joint_limits": {
+          "hipx": {
+            "lower": -0.611,
+            "upper": 0.436,
+            "effort": 76.4,
+            "velocity": 22.4
+          },
+          "hipy": {
+            "lower": -2.286,
+            "upper": 2.583,
+            "effort": 76.4,
+            "velocity": 22.4
+          },
+          "knee": {
+            "lower": -2.809,
+            "upper": 2.792,
+            "effort": 76.4,
+            "velocity": 22.4
+          }
+        }
+      }
+    },
+    "straight_sagittal_hip_to_wheel_center_m": 0.5,
+    "straight_sagittal_base_to_ground_m": 0.59,
+    "nominal_base_to_ground_m": 0.5265991522281408,
+    "note": "Geometric bounds for hipx=0 and straight sagittal legs, excluding collision/torque/stability constraints."
+  },
+  "reward_audit": {
+    "method": "Static AST audit of the default source inheritance; runtime env.yaml remains authoritative.",
+    "inheritance": [
+      "LocomotionVelocityRoughEnvCfg",
+      "DeeproboticsM20RoughEnvCfg",
+      "DeeproboticsM20RoughBalancedLongEnvCfg",
+      "DeeproboticsM20PerceptiveMoEEnvCfg",
+      "DeeproboticsM20PerceptiveMoEStairTraverseEnvCfg",
+      "DeeproboticsM20PerceptiveMoEStairTraverseV9EnvCfg",
+      "DeeproboticsM20PerceptiveMoEStairTeacher27cmEnvCfg",
+      "DeeproboticsM20PerceptiveMoEStairTeacherBalancedEnvCfg",
+      "DeeproboticsM20PerceptiveMoEStairTeacherRandomV3EnvCfg",
+      "DeeproboticsM20PerceptiveMoEStairTeacherRandomV3HeadingVelocityHoldEnvCfg",
+      "DeeproboticsM20PerceptiveMoEStairTeacherRandomV4OfficialBalancedEnvCfg",
+      "SinglePolicyTeacherEnvCfg"
+    ],
+    "rewards": {
+      "action_mirror": {
+        "weight": -0.15,
+        "function": "mdp.action_term_mirror",
+        "weight_source": "perceptive_moe_env_cfg.py:930"
+      },
+      "action_rate_l2": {
+        "weight": -0.018,
+        "function": "rewards.platform_action_rate_cost",
+        "weight_source": "perceptive_moe_env_cfg.py:1064"
+      },
+      "ang_vel_xy_l2": {
+        "weight": -0.08,
+        "function": "rewards.platform_angular_cost",
+        "weight_source": "perceptive_moe_env_cfg.py:1063"
+      },
+      "base_ang_vel_z_l2_without_cmd": {
+        "weight": -1.2,
+        "function": "mdp.base_ang_vel_z_l2_without_cmd",
+        "weight_source": "perceptive_moe_env_cfg.py:1061"
+      },
+      "base_height_l2": {
+        "weight": -0.8,
+        "function": "rewards.platform_base_height_cost",
+        "weight_source": "perceptive_moe_env_cfg.py:572"
+      },
+      "base_lin_vel_xy_l2_without_cmd": {
+        "weight": -3.0,
+        "function": "mdp.base_lin_vel_xy_l2_without_cmd",
+        "weight_source": "perceptive_moe_env_cfg.py:1060"
+      },
+      "feet_contact_without_cmd": {
+        "weight": 0.25,
+        "function": "mdp.feet_contact_without_cmd",
+        "weight_source": "flat_env_cfg.py:266"
+      },
+      "first_attempt_outcomes": {
+        "weight": 1.0,
+        "function": "first_attempt_reward",
+        "weight_source": "env_cfg.py:162"
+      },
+      "flat_leg_motion_l2": {
+        "weight": -0.08,
+        "function": "mdp.flat_leg_motion_l2",
+        "weight_source": "perceptive_moe_env_cfg.py:710"
+      },
+      "flat_orientation_l2": {
+        "weight": -0.25,
+        "function": "rewards.platform_orientation_cost",
+        "weight_source": "perceptive_moe_env_cfg.py:1062"
+      },
+      "foot_impact_velocity": {
+        "weight": -1.4,
+        "function": "rewards.support_landing_speed_cost",
+        "weight_source": "env_cfg.py:137"
+      },
+      "front_step_approach_clearance": {
+        "weight": -0.9,
+        "function": "mdp.front_step_approach_clearance",
+        "weight_source": "perceptive_moe_env_cfg.py:1100"
+      },
+      "hipx_joint_pos_penalty": {
+        "weight": -0.4,
+        "function": "mdp.joint_pos_penalty",
+        "weight_source": "rough_env_cfg.py:208"
+      },
+      "hipy_joint_pos_penalty": {
+        "weight": -0.1,
+        "function": "rewards.platform_joint_position_cost",
+        "weight_source": "rough_env_cfg.py:210"
+      },
+      "is_terminated": {
+        "weight": -5.0,
+        "function": "mdp.is_terminated",
+        "weight_source": "perceptive_moe_env_cfg.py:961"
+      },
+      "joint_acc_l2": {
+        "weight": -2e-07,
+        "function": "mdp.joint_acc_l2",
+        "weight_source": "rough_env_cfg.py:195"
+      },
+      "joint_acc_wheel_l2": {
+        "weight": -1e-07,
+        "function": "mdp.joint_acc_l2",
+        "weight_source": "rough_env_cfg.py:197"
+      },
+      "joint_mirror": {
+        "weight": -0.03,
+        "function": "rewards.platform_symmetry_cost",
+        "weight_source": "rough_env_cfg.py:217"
+      },
+      "joint_pos_limits": {
+        "weight": -5.0,
+        "function": "mdp.joint_pos_limits",
+        "weight_source": "rough_env_cfg.py:200"
+      },
+      "joint_power": {
+        "weight": -9e-05,
+        "function": "rewards.platform_power_cost",
+        "weight_source": "perceptive_moe_env_cfg.py:1118"
+      },
+      "joint_torques_l2": {
+        "weight": -3e-05,
+        "function": "mdp.joint_torques_l2",
+        "weight_source": "perceptive_moe_env_cfg.py:1117"
+      },
+      "knee_joint_pos_penalty": {
+        "weight": -0.1,
+        "function": "mdp.joint_pos_penalty",
+        "weight_source": "rough_env_cfg.py:212"
+      },
+      "lin_vel_xy_l2_with_ang_z_command": {
+        "weight": -1.0,
+        "function": "mdp.lin_vel_xy_l2_with_ang_z_command",
+        "weight_source": "flat_env_cfg.py:277"
+      },
+      "lin_vel_z_l2": {
+        "weight": -3.0,
+        "function": "rewards.platform_vertical_cost",
+        "weight_source": "perceptive_moe_env_cfg.py:569"
+      },
+      "non_wheel_leg_contact_force": {
+        "weight": -4.0,
+        "function": "mdp.non_wheel_contact_force",
+        "weight_source": "env_cfg.py:128"
+      },
+      "non_wheel_leg_scrape": {
+        "weight": -1.8,
+        "function": "mdp.non_wheel_scrape",
+        "weight_source": "env_cfg.py:129"
+      },
+      "path_heading_error_l2": {
+        "weight": -4.0,
+        "function": "mdp.path_heading_error_l2",
+        "weight_source": "env_cfg.py:123"
+      },
+      "path_lateral_deviation_l2": {
+        "weight": -4.0,
+        "function": "rewards.lateral_detour_cost",
+        "weight_source": "env_cfg.py:125"
+      },
+      "platform_sequence": {
+        "weight": 1.0,
+        "function": "platform_sequence_reward",
+        "weight_source": "env_cfg.py:144"
+      },
+      "rough_base_speed_limit": {
+        "weight": -0.7,
+        "function": "mdp.rough_base_speed_limit",
+        "weight_source": "perceptive_moe_env_cfg.py:723"
+      },
+      "rough_forward_stall": {
+        "weight": -0.75,
+        "function": "mdp.rough_forward_stall",
+        "weight_source": "perceptive_moe_env_cfg.py:1113"
+      },
+      "rough_high_lift": {
+        "weight": -2.0,
+        "function": "rough_high_lift_cost",
+        "weight_source": "env_cfg.py:156"
+      },
+      "rough_jump": {
+        "weight": -3.0,
+        "function": "rough_jump_cost",
+        "weight_source": "env_cfg.py:159"
+      },
+      "rough_wheel_blocked_drive": {
+        "weight": -0.25,
+        "function": "mdp.rough_wheel_blocked_drive",
+        "weight_source": "perceptive_moe_env_cfg.py:1112"
+      },
+      "rough_wheel_height_symmetry": {
+        "weight": -0.2,
+        "function": "rewards.platform_wheel_symmetry_cost",
+        "weight_source": "perceptive_moe_env_cfg.py:1110"
+      },
+      "rough_wheel_impact": {
+        "weight": -1.4,
+        "function": "rewards.support_landing_force_cost",
+        "weight_source": "env_cfg.py:130"
+      },
+      "rough_wheel_over_clearance": {
+        "weight": -0.65,
+        "function": "rewards.platform_foot_clearance_cost",
+        "weight_source": "perceptive_moe_env_cfg.py:1201"
+      },
+      "stair_flight_progress": {
+        "weight": 1.15,
+        "function": "mdp.stair_flight_progress",
+        "weight_source": "perceptive_moe_env_cfg.py:1340"
+      },
+      "stair_heading_velocity_hold": {
+        "weight": 3.0,
+        "function": "mdp.stair_heading_velocity_hold",
+        "weight_source": "env_cfg.py:122"
+      },
+      "stair_height_matching": {
+        "weight": -0.55,
+        "function": "mdp.stair_height_matching",
+        "weight_source": "perceptive_moe_env_cfg.py:1198"
+      },
+      "stair_riser_guard": {
+        "weight": 1.0,
+        "function": "stair_riser_reward",
+        "weight_source": "env_cfg.py:154"
+      },
+      "stair_speed_tracking": {
+        "weight": 3.0,
+        "function": "rewards.stair_speed_tracking",
+        "weight_source": "env_cfg.py:119"
+      },
+      "stair_step_timing": {
+        "weight": -0.6,
+        "function": "mdp.stair_step_timing",
+        "weight_source": "perceptive_moe_env_cfg.py:1199"
+      },
+      "stair_wheel_clearance": {
+        "weight": -0.7,
+        "function": "mdp.stair_wheel_clearance",
+        "weight_source": "perceptive_moe_env_cfg.py:1200"
+      },
+      "stand_still": {
+        "weight": -4.0,
+        "function": "mdp.stand_still_joint_deviation_l1",
+        "weight_source": "perceptive_moe_env_cfg.py:1286"
+      },
+      "track_ang_vel_z_exp": {
+        "weight": 3.2,
+        "function": "mdp.track_ang_vel_z_exp",
+        "weight_source": "perceptive_moe_env_cfg.py:1285"
+      },
+      "track_lin_vel_xy_exp": {
+        "weight": 5.0,
+        "function": "mdp.track_lin_vel_xy_exp",
+        "weight_source": "env_cfg.py:116"
+      },
+      "track_lin_vel_y_exp": {
+        "weight": 2.8,
+        "function": "mdp.track_lin_vel_y_exp",
+        "weight_source": "perceptive_moe_env_cfg.py:1283"
+      },
+      "undesired_contacts": {
+        "weight": -2.0,
+        "function": "mdp.undesired_contacts",
+        "weight_source": "perceptive_moe_env_cfg.py:574"
+      },
+      "wheel_action_mirror": {
+        "weight": -0.05,
+        "function": "mdp.action_term_mirror",
+        "weight_source": "perceptive_moe_env_cfg.py:941"
+      },
+      "wheel_face_collision": {
+        "weight": -1.0,
+        "function": "rewards.wheel_face_collision",
+        "weight_source": "env_cfg.py:140"
+      },
+      "wheel_vel_penalty": {
+        "weight": -0.04,
+        "function": "mdp.wheel_vel_penalty",
+        "weight_source": "flat_env_cfg.py:268"
+      },
+      "world_forward_progress_score": {
+        "weight": 6.0,
+        "function": "rewards.signed_forward_progress",
+        "weight_source": "env_cfg.py:118"
+      },
+      "world_forward_speed_deficit": {
+        "weight": -1.3,
+        "function": "mdp.world_forward_speed_deficit",
+        "weight_source": "perceptive_moe_env_cfg.py:1332"
+      },
+      "zero_command_wheel_speed_l2": {
+        "weight": -0.4,
+        "function": "mdp.zero_command_wheel_speed_l2",
+        "weight_source": "perceptive_moe_env_cfg.py:1287"
+      }
+    }
+  }
+}

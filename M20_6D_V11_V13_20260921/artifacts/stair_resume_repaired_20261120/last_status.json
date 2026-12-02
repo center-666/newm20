@@ -1,0 +1,381 @@
+{
+  "smoke": {
+    "status": "PASS",
+    "config_delta": [
+      "commands.base_velocity.class_type",
+      "curriculum.terrain_levels.func",
+      "events.randomize_reset_base.func",
+      "events.reset_v11_platform_transition",
+      "observations.policy.height_scan.func",
+      "observations.policy.height_scan.params.sensor_cfg",
+      "rewards.action_rate_l2.func",
+      "rewards.action_smooth_l2.func",
+      "rewards.ang_vel_xy_l2.func",
+      "rewards.bad_orientation_penalty.func",
+      "rewards.clearance_progress.func",
+      "rewards.contact_forces.func",
+      "rewards.descent_rear_follow_delay.func",
+      "rewards.descent_rear_roll_consistency.func",
+      "rewards.descent_step_complete.func",
+      "rewards.feet_slide_ang_z_cmd.func",
+      "rewards.first_lead_l1",
+      "rewards.flat_orientation_l2.func",
+      "rewards.front_hipy_participation_settlement.func",
+      "rewards.front_knee_excess.func",
+      "rewards.front_riser_contact.func",
+      "rewards.high_platform_failure",
+      "rewards.high_platform_front_clear",
+      "rewards.high_platform_front_lift",
+      "rewards.high_platform_front_reach",
+      "rewards.high_platform_front_top_support",
+      "rewards.high_platform_heading",
+      "rewards.high_platform_rear_lift_progress",
+      "rewards.high_platform_rear_reach_progress",
+      "rewards.high_platform_rear_top_support",
+      "rewards.high_platform_rear_transfer_stall",
+      "rewards.high_platform_restore",
+      "rewards.high_platform_route_progress",
+      "rewards.high_platform_stable_recovery",
+      "rewards.high_platform_stages",
+      "rewards.high_platform_success",
+      "rewards.high_platform_support_loss",
+      "rewards.high_platform_transfer_height",
+      "rewards.high_platform_wall_impact",
+      "rewards.high_platform_wall_squeeze",
+      "rewards.hipx_joint_pos_penalty.func",
+      "rewards.hipy_joint_pos_penalty.func",
+      "rewards.is_terminated.func",
+      "rewards.joint_acc_l2.func",
+      "rewards.joint_acc_wheel_l2.func",
+      "rewards.joint_mirror.func",
+      "rewards.joint_pos_limits.func",
+      "rewards.joint_torques_l2.func",
+      "rewards.knee_joint_pos_penalty.func",
+      "rewards.landing_center.func",
+      "rewards.landing_edge.func",
+      "rewards.landing_event.func",
+      "rewards.landing_event.weight",
+      "rewards.lin_vel_z_l2.func",
+      "rewards.non_wheel_leg_contact.func",
+      "rewards.non_wheel_leg_scrape.func",
+      "rewards.path_heading_error.func",
+      "rewards.path_lateral_deviation.func",
+      "rewards.platform_exit_success.func",
+      "rewards.pure_yaw_xy_drift.func",
+      "rewards.stair_straightness.func",
+      "rewards.stand_still.func",
+      "rewards.track_ang_vel_z_exp.func",
+      "rewards.track_lin_vel_xy_exp.func",
+      "rewards.transition_clearance",
+      "rewards.transition_descent_body",
+      "rewards.transition_descent_four_support",
+      "rewards.transition_descent_leg_compaction",
+      "rewards.transition_descent_pitch",
+      "rewards.transition_first_approach",
+      "rewards.transition_first_tread_bypass",
+      "rewards.transition_front_pair_liftoff",
+      "rewards.transition_rear_drag",
+      "rewards.transition_rear_knee",
+      "rewards.transition_rear_swing",
+      "rewards.transition_rear_thigh",
+      "rewards.transition_recovery_rear_posture",
+      "rewards.transition_stair_skip",
+      "rewards.transition_top_front_hold",
+      "rewards.undesired_contacts.func",
+      "rewards.wheel_impact.func",
+      "rewards.world_forward_deficit.func",
+      "rewards.world_forward_progress.func",
+      "scene.terrain.terrain_generator.num_cols",
+      "scene.terrain.terrain_generator.num_rows",
+      "scene.terrain.terrain_generator.sub_terrains.boxes.proportion",
+      "scene.terrain.terrain_generator.sub_terrains.double_high_platform",
+      "scene.terrain.terrain_generator.sub_terrains.hf_pyramid_slope.proportion",
+      "scene.terrain.terrain_generator.sub_terrains.hf_pyramid_slope_inv.proportion",
+      "scene.terrain.terrain_generator.sub_terrains.pyramid_stairs.proportion",
+      "scene.terrain.terrain_generator.sub_terrains.pyramid_stairs.step_height_range",
+      "scene.terrain.terrain_generator.sub_terrains.pyramid_stairs_inv.proportion",
+      "scene.terrain.terrain_generator.sub_terrains.pyramid_stairs_inv.step_height_range",
+      "scene.terrain.terrain_generator.sub_terrains.random_rough.proportion",
+      "scene.terrain.terrain_generator.sub_terrains.single_high_platform",
+      "single_platform",
+      "terminations.bad_orientation_2.func",
+      "terminations.front_riser_collision.func",
+      "terminations.high_platform_bounds",
+      "terminations.high_platform_success",
+      "v10_perception.full_stair_column_end",
+      "v10_perception.full_stair_column_start",
+      "v10_perception.num_terrain_columns",
+      "v11_perception.ascending_stair_terrain_type_ids",
+      "v11_perception.enable_persistent_descent_rear_phase",
+      "v11_perception.enable_stair_credit_repair",
+      "v11_perception.incline_terrain_type_ids",
+      "v11_perception.max_step_height",
+      "v11_perception.min_step_height",
+      "v11_perception.require_first_l1_before_next_edge",
+      "v11_perception.soft_alternation",
+      "v11_perception.soft_alternation_curriculum_gate",
+      "v11_perception.stair_entry_geometry_guard",
+      "v11_perception.stair_terrain_type_ids",
+      "v11_perception.strict_stair_step_order",
+      "v11_perception.terrain_identity_tracking",
+      "v11_platform_transition"
+    ],
+    "ppo_delta": [
+      "class_name",
+      "experiment_name",
+      "pretrained_v11_checkpoint",
+      "save_interval"
+    ],
+    "actor_dim": 63,
+    "critic_dim": 568,
+    "envs": 16,
+    "steps": 32,
+    "metrics": [
+      "Transition/descent/edge_armed_fraction"
+    ],
+    "rear_knee_mean_deg": [
+      146.72882080078125,
+      140.2215118408203
+    ],
+    "high_platform_envs": 2,
+    "ppo_updates": 1,
+    "checkpoint_reload": true,
+    "height_coverage": [
+      {
+        "height": 0.25,
+        "actor_6d": [
+          [
+            1.0,
+            0.25,
+            0.9999995827674866,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.25,
+            0.9999995827674866,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "height": 0.3,
+        "actor_6d": [
+          [
+            1.0,
+            0.2999992370605469,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.2999992370605469,
+            0.9999994039535522,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "height": 0.35,
+        "actor_6d": [
+          [
+            1.0,
+            0.35000038146972656,
+            0.9999998807907104,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.35000038146972656,
+            1.0000004768371582,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "height": 0.4,
+        "actor_6d": [
+          [
+            1.0,
+            0.39999961853027344,
+            1.0000004768371582,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.39999961853027344,
+            1.0000008344650269,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "height": 0.45,
+        "actor_6d": [
+          [
+            1.0,
+            0.4500007629394531,
+            0.9999998807907104,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.4500007629394531,
+            1.000000238418579,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "height": 0.5,
+        "actor_6d": [
+          [
+            1.0,
+            0.5000019073486328,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.5000019073486328,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "height": 0.55,
+        "actor_6d": [
+          [
+            1.0,
+            0.5499992370605469,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.5499992370605469,
+            1.0000001192092896,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "height": 0.6,
+        "actor_6d": [
+          [
+            1.0,
+            0.6000003814697266,
+            1.000000238418579,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.6000003814697266,
+            1.0000001192092896,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "height": 0.65,
+        "actor_6d": [
+          [
+            1.0,
+            0.6499996185302734,
+            1.0000008344650269,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.6499996185302734,
+            1.0000004768371582,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "height": 0.7,
+        "actor_6d": [
+          [
+            1.0,
+            0.7000007629394531,
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.7000007629394531,
+            1.0000004768371582,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "height": 0.75,
+        "actor_6d": [
+          [
+            1.0,
+            0.75,
+            1.0000001192092896,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.75,
+            1.0000008344650269,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ],
+    "limitation": "Execution/ABI test only, not learned transition performance."
+  },
+  "smoke_tail": "ception.require_first_l1_before_next_edge\",\n    \"v11_perception.soft_alternation\",\n    \"v11_perception.soft_alternation_curriculum_gate\",\n    \"v11_perception.stair_entry_geometry_guard\",\n    \"v11_perception.stair_terrain_type_ids\",\n    \"v11_perception.strict_stair_step_order\",\n    \"v11_perception.terrain_identity_tracking\",\n    \"v11_platform_transition\"\n  ],\n  \"ppo_delta\": [\n    \"class_name\",\n    \"experiment_name\",\n    \"pretrained_v11_checkpoint\",\n    \"save_interval\"\n  ],\n  \"actor_dim\": 63,\n  \"critic_dim\": 568,\n  \"envs\": 16,\n  \"steps\": 32,\n  \"metrics\": [\n    \"Transition/descent/edge_armed_fraction\"\n  ],\n  \"rear_knee_mean_deg\": [\n    146.72882080078125,\n    140.2215118408203\n  ],\n  \"high_platform_envs\": 2,\n  \"ppo_updates\": 1,\n  \"checkpoint_reload\": true,\n  \"height_coverage\": [\n    {\n      \"height\": 0.25,\n      \"actor_6d\": [\n        [\n          1.0,\n          0.25,\n          0.9999995827674866,\n          0.0,\n          0.0,\n          0.0\n        ],\n        [\n          1.0,\n          0.25,\n          0.9999995827674866,\n          0.0,\n          0.0,\n          0.0\n        ]\n      ]\n    },\n    {\n      \"height\": 0.3,\n      \"actor_6d\": [\n        [\n          1.0,\n          0.2999992370605469,\n          1.0,\n          0.0,\n          0.0,\n          0.0\n        ],\n        [\n          1.0,\n          0.2999992370605469,\n          0.9999994039535522,\n          0.0,\n          0.0,\n          0.0\n        ]\n      ]\n    },\n    {\n      \"height\": 0.35,\n      \"actor_6d\": [\n        [\n          1.0,\n          0.35000038146972656,\n          0.9999998807907104,\n          0.0,\n          0.0,\n          0.0\n        ],\n        [\n          1.0,\n          0.35000038146972656,\n          1.0000004768371582,\n          0.0,\n          0.0,\n          0.0\n        ]\n      ]\n    },\n    {\n      \"height\": 0.4,\n      \"actor_6d\": [\n        [\n          1.0,\n          0.39999961853027344,\n          1.0000004768371582,\n          0.0,\n          0.0,\n          0.0\n        ],\n        [\n          1.0,\n          0.39999961853027344,\n          1.0000008344650269,\n          0.0,\n          0.0,\n          0.0\n        ]\n      ]\n    },\n    {\n      \"height\": 0.45,\n      \"actor_6d\": [\n        [\n          1.0,\n          0.4500007629394531,\n          0.9999998807907104,\n          0.0,\n          0.0,\n          0.0\n        ],\n        [\n          1.0,\n          0.4500007629394531,\n          1.000000238418579,\n          0.0,\n          0.0,\n          0.0\n        ]\n      ]\n    },\n    {\n      \"height\": 0.5,\n      \"actor_6d\": [\n        [\n          1.0,\n          0.5000019073486328,\n          1.0,\n          0.0,\n          0.0,\n          0.0\n        ],\n        [\n          1.0,\n          0.5000019073486328,\n          1.0,\n          0.0,\n          0.0,\n          0.0\n        ]\n      ]\n    },\n    {\n      \"height\": 0.55,\n      \"actor_6d\": [\n        [\n          1.0,\n          0.5499992370605469,\n          1.0,\n          0.0,\n          0.0,\n          0.0\n        ],\n        [\n          1.0,\n          0.5499992370605469,\n          1.0000001192092896,\n          0.0,\n          0.0,\n          0.0\n        ]\n      ]\n    },\n    {\n      \"height\": 0.6,\n      \"actor_6d\": [\n        [\n          1.0,\n          0.6000003814697266,\n          1.000000238418579,\n          0.0,\n          0.0,\n          0.0\n        ],\n        [\n          1.0,\n          0.6000003814697266,\n          1.0000001192092896,\n          0.0,\n          0.0,\n          0.0\n        ]\n      ]\n    },\n    {\n      \"height\": 0.65,\n      \"actor_6d\": [\n        [\n          1.0,\n          0.6499996185302734,\n          1.0000008344650269,\n          0.0,\n          0.0,\n          0.0\n        ],\n        [\n          1.0,\n          0.6499996185302734,\n          1.0000004768371582,\n          0.0,\n          0.0,\n          0.0\n        ]\n      ]\n    },\n    {\n      \"height\": 0.7,\n      \"actor_6d\": [\n        [\n          1.0,\n          0.7000007629394531,\n          1.0,\n          0.0,\n          0.0,\n          0.0\n        ],\n        [\n          1.0,\n          0.7000007629394531,\n          1.0000004768371582,\n          0.0,\n          0.0,\n          0.0\n        ]\n      ]\n    },\n    {\n      \"height\": 0.75,\n      \"actor_6d\": [\n        [\n          1.0,\n          0.75,\n          1.0000001192092896,\n          0.0,\n          0.0,\n          0.0\n        ],\n        [\n          1.0,\n          0.75,\n          1.0000008344650269,\n          0.0,\n          0.0,\n          0.0\n        ]\n      ]\n    }\n  ],\n  \"limitation\": \"Execution/ABI test only, not learned transition performance.\"\n}\n",
+  "training_tail": "",
+  "docker_ps": ""
+}

@@ -1,0 +1,9 @@
+2026-11-15T12:58:06+00:00
+name, memory.used [MiB], memory.total [MiB], utilization.gpu [%], temperature.gpu
+NVIDIA GeForce RTX 4090 D, 8241 MiB, 24564 MiB, 48 %, 49
+    PID     ELAPSED COMMAND
+      1 16-09:54:38 /nix/store/fvcmm299294nvcdmg519si6a7ixqrb0r-python3-3.8.13/bin/python3.8 /nix/store/5mc40v8qa34jyilh5jgsfi1sc42f77hv-python3.8-supervisor-4.2.2/bin/.supervisord-wrapped -n -c /mlplatform/supervisord/supervisord.conf
+    139 16-09:54:33 /mlplatform/supervisord/listener/supervisor-listener --metrics=false
+    140 16-09:54:33 /nix/store/h2barca1k5pmvcyl9fwrzwrb4cn1b248-nodejs-22.22.2/bin/node /nix/store/amn89xbadwriv3i12i9x7nsxnf74d8q8-mlp-code-server-4.111.0/libexec/code-server/out/node/entry.js --enable-get-requests --auth password --bind-addr=0.0.0.0:10000 --log debug --config /root/.config/code-server/config.yaml --user-data-dir /root/.local/share/code-server/
+    141 16-09:54:33 /nix/var/ml-platform-env/bin/sh /mlplatform/supervisord/sshd/format_sshd_log.sh
+    142 16-09:54:33 /nix/var/ml-platform-env/bin/sh /mlplatform/supervisord/sshd/start_sshd.sh

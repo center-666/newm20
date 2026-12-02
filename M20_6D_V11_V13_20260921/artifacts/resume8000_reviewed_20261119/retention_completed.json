@@ -1,0 +1,268 @@
+{
+  "directory": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/fresh_from_zero_reapply_20261118_222356/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-18_14-25-40_v11_platform_fresh_reapply_20261118_222356",
+  "delete": [
+    {
+      "name": "model_2600.pt",
+      "bytes": 7946037
+    },
+    {
+      "name": "model_3800.pt",
+      "bytes": 7946037
+    },
+    {
+      "name": "model_11800.pt",
+      "bytes": 7946434
+    },
+    {
+      "name": "model_12800.pt",
+      "bytes": 7946434
+    },
+    {
+      "name": "model_10800.pt",
+      "bytes": 7946434
+    },
+    {
+      "name": "model_2400.pt",
+      "bytes": 7946037
+    },
+    {
+      "name": "model_10200.pt",
+      "bytes": 7946434
+    },
+    {
+      "name": "model_6400.pt",
+      "bytes": 7946357
+    },
+    {
+      "name": "model_8600.pt",
+      "bytes": 7946357
+    },
+    {
+      "name": "model_5800.pt",
+      "bytes": 7946357
+    },
+    {
+      "name": "model_10600.pt",
+      "bytes": 7946434
+    },
+    {
+      "name": "model_400.pt",
+      "bytes": 7945960
+    },
+    {
+      "name": "model_5600.pt",
+      "bytes": 7946357
+    },
+    {
+      "name": "model_8400.pt",
+      "bytes": 7946357
+    },
+    {
+      "name": "model_8800.pt",
+      "bytes": 7946357
+    },
+    {
+      "name": "model_4200.pt",
+      "bytes": 7946037
+    },
+    {
+      "name": "model_9400.pt",
+      "bytes": 7946357
+    },
+    {
+      "name": "model_3600.pt",
+      "bytes": 7946037
+    },
+    {
+      "name": "model_3000.pt",
+      "bytes": 7946037
+    },
+    {
+      "name": "model_7600.pt",
+      "bytes": 7946357
+    },
+    {
+      "name": "model_8200.pt",
+      "bytes": 7946357
+    },
+    {
+      "name": "model_9000.pt",
+      "bytes": 7946357
+    },
+    {
+      "name": "model_5200.pt",
+      "bytes": 7946357
+    },
+    {
+      "name": "model_12200.pt",
+      "bytes": 7946434
+    },
+    {
+      "name": "model_4400.pt",
+      "bytes": 7946037
+    },
+    {
+      "name": "model_4800.pt",
+      "bytes": 7946229
+    },
+    {
+      "name": "model_7200.pt",
+      "bytes": 7946357
+    },
+    {
+      "name": "model_200.pt",
+      "bytes": 7945960
+    },
+    {
+      "name": "model_1600.pt",
+      "bytes": 7946037
+    },
+    {
+      "name": "model_7400.pt",
+      "bytes": 7946357
+    },
+    {
+      "name": "model_1200.pt",
+      "bytes": 7946037
+    },
+    {
+      "name": "model_11000.pt",
+      "bytes": 7946434
+    },
+    {
+      "name": "model_1800.pt",
+      "bytes": 7946037
+    },
+    {
+      "name": "model_9200.pt",
+      "bytes": 7946357
+    },
+    {
+      "name": "model_6800.pt",
+      "bytes": 7946357
+    },
+    {
+      "name": "model_5000.pt",
+      "bytes": 7946293
+    },
+    {
+      "name": "model_6600.pt",
+      "bytes": 7946357
+    },
+    {
+      "name": "model_7800.pt",
+      "bytes": 7946357
+    },
+    {
+      "name": "model_7000.pt",
+      "bytes": 7946357
+    },
+    {
+      "name": "model_12600.pt",
+      "bytes": 7946434
+    },
+    {
+      "name": "model_12400.pt",
+      "bytes": 7946434
+    },
+    {
+      "name": "model_2800.pt",
+      "bytes": 7946037
+    },
+    {
+      "name": "model_9600.pt",
+      "bytes": 7946357
+    },
+    {
+      "name": "model_10400.pt",
+      "bytes": 7946434
+    },
+    {
+      "name": "model_800.pt",
+      "bytes": 7945960
+    },
+    {
+      "name": "model_3200.pt",
+      "bytes": 7946037
+    },
+    {
+      "name": "model_9800.pt",
+      "bytes": 7946357
+    },
+    {
+      "name": "model_1000.pt",
+      "bytes": 7946037
+    },
+    {
+      "name": "model_600.pt",
+      "bytes": 7945960
+    },
+    {
+      "name": "model_11600.pt",
+      "bytes": 7946434
+    },
+    {
+      "name": "model_1400.pt",
+      "bytes": 7946037
+    },
+    {
+      "name": "model_6200.pt",
+      "bytes": 7946357
+    },
+    {
+      "name": "model_3400.pt",
+      "bytes": 7946037
+    },
+    {
+      "name": "model_4600.pt",
+      "bytes": 7946165
+    },
+    {
+      "name": "model_11200.pt",
+      "bytes": 7946434
+    },
+    {
+      "name": "model_5400.pt",
+      "bytes": 7946357
+    },
+    {
+      "name": "model_2200.pt",
+      "bytes": 7946037
+    },
+    {
+      "name": "model_11400.pt",
+      "bytes": 7946434
+    }
+  ],
+  "keep": [
+    {
+      "name": "model_10000.pt",
+      "bytes": 7946434
+    },
+    {
+      "name": "model_12000.pt",
+      "bytes": 7946434
+    },
+    {
+      "name": "model_2000.pt",
+      "bytes": 7946037
+    },
+    {
+      "name": "model_6000.pt",
+      "bytes": 7946357
+    },
+    {
+      "name": "model_8000.pt",
+      "bytes": 7946357
+    },
+    {
+      "name": "model_0.pt",
+      "bytes": 7944846
+    },
+    {
+      "name": "model_4000.pt",
+      "bytes": 7946037
+    }
+  ],
+  "source8000_sha256": "720a33dea1e8d36c51ad39c08b5dcfa2cedfd66ca954eb53c69e23334826ed00"
+}

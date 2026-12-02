@@ -1,0 +1,22 @@
+{
+  "task": "M20-Stair-Continuous-Landing-V11-v0",
+  "iteration": 20000,
+  "seed": 42,
+  "num_envs": 8192,
+  "source": "onepolicy_releases/m20_v11_6d_20260921",
+  "server_run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/m20_v11_6d_20260921/training/logs/rsl_rl/M20-V11-Continuous-Landing/2026-11-15_04-25-20_v11_6d_env8192_fresh_30000",
+  "files": {
+    "checkpoint.pt": {
+      "bytes": 7878079,
+      "sha256": "28e91e7331f78b48a14bc6fe381b02e9c9ba9bc5a33bea9005742c59a08908df"
+    },
+    "agent.yaml": {
+      "bytes": 1076,
+      "sha256": "8c5824b97d3ae06eb2294bf976d9d69f4bb868a81c041a82beebb9e5aac742ed"
+    },
+    "env.yaml": {
+      "bytes": 84110,
+      "sha256": "99c672475200bc708ca8119537774833511f91c958ec601d1f82da31a0fcf324"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "source_job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_descent_support_expanded_resume11800_20261120_20261120_211458",
+  "source_run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_descent_support_expanded_resume11800_20261120_20261120_211458/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-20_13-17-37_stair_descent_support_expanded_resume11800_20261120_20261120_211458",
+  "checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_descent_support_expanded_resume11800_20261120_20261120_211458/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-20_13-17-37_stair_descent_support_expanded_resume11800_20261120_20261120_211458/model_21800.pt",
+  "iteration": 21800,
+  "bytes": 7946498,
+  "sha256": "fa9ffe70a836e4a4dc53ff3f611dc716d88d11a656b31301eecbf9e9070a42b1",
+  "containers": [
+    "zxmulu-m20-python-20261120-131709-409899"
+  ]
+}

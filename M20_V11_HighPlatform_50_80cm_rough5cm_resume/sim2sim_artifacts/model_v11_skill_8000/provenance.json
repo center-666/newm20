@@ -1,0 +1,19 @@
+{
+  "run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-17_11-03-51_v11_platform_skill_20261117_190252",
+  "checkpoint": "model_8000.pt",
+  "iteration": 8000,
+  "files": {
+    "checkpoint.pt": {
+      "sha256": "349e74f95851d394e4256b60be3a529c09edcdf7d93828897741183abeedd5c5",
+      "bytes": 8010677
+    },
+    "env.yaml": {
+      "sha256": "ea2c3f9ce007760384a3758facb059801c99437da307aae8bb4e1d6ed0789e10",
+      "bytes": 88356
+    },
+    "agent.yaml": {
+      "sha256": "94edc8de00008d46c9527955cb7a1eba8eeda6332f6e84e788cc5b0be5ee40ef",
+      "bytes": 1154
+    }
+  }
+}

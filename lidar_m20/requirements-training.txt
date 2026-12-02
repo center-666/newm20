@@ -1,0 +1,7 @@
+# Install inside the activated Isaac Lab 2.3.2 Python 3.11 environment.
+# Keep that environment's Isaac-compatible torch/CUDA build.
+rsl-rl-lib==3.0.1
+tensorboard>=2.14
+toml>=0.10
+trimesh>=4.0,<5
+scipy>=1.11

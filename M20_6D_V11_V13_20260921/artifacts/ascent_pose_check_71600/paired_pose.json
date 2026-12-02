@@ -1,0 +1,210 @@
+[
+  {
+    "depth": 0.3,
+    "height": 0.18,
+    "v": 0.6,
+    "exit": 5.419999999999907,
+    "old": {
+      "drop_cm": 4.3,
+      "body_min_cm": 50.1,
+      "rear_lag_cm": 67.1,
+      "knee_max": 171.9,
+      "relift_cm": 23.9,
+      "flat_lift_cm": 0.3,
+      "b1_time": 0.66,
+      "pitch_b1": -9.7
+    },
+    "new": {
+      "drop_cm": 3.4,
+      "body_min_cm": 51.9,
+      "rear_lag_cm": 64.8,
+      "knee_max": 171.9,
+      "relift_cm": 16.3,
+      "flat_lift_cm": 0.2,
+      "b1_time": 0.76,
+      "pitch_b1": -11.5
+    }
+  },
+  {
+    "depth": 0.3,
+    "height": 0.18,
+    "v": 0.9,
+    "exit": 3.8799999999999395,
+    "old": {
+      "drop_cm": 3.9,
+      "body_min_cm": 50.2,
+      "rear_lag_cm": 66.5,
+      "knee_max": 171.9,
+      "relift_cm": 19.0,
+      "flat_lift_cm": 0.3,
+      "b1_time": 0.56,
+      "pitch_b1": -11.5
+    },
+    "new": {
+      "drop_cm": 2.9,
+      "body_min_cm": 51.9,
+      "rear_lag_cm": 65.1,
+      "knee_max": 171.9,
+      "relift_cm": 13.5,
+      "flat_lift_cm": 0.3,
+      "b1_time": 0.58,
+      "pitch_b1": -11.3
+    }
+  },
+  {
+    "depth": 0.3,
+    "height": 0.2,
+    "v": 0.6,
+    "exit": 5.479999999999905,
+    "old": {
+      "drop_cm": 3.6,
+      "body_min_cm": 51.0,
+      "rear_lag_cm": 66.2,
+      "knee_max": 171.7,
+      "relift_cm": 27.2,
+      "flat_lift_cm": 0.3,
+      "b1_time": 0.64,
+      "pitch_b1": -10.5
+    },
+    "new": {
+      "drop_cm": 2.8,
+      "body_min_cm": 52.5,
+      "rear_lag_cm": 65.3,
+      "knee_max": 171.1,
+      "relift_cm": 16.2,
+      "flat_lift_cm": 0.2,
+      "b1_time": 0.76,
+      "pitch_b1": -12.0
+    }
+  },
+  {
+    "depth": 0.3,
+    "height": 0.2,
+    "v": 0.9,
+    "exit": 3.9199999999999386,
+    "old": {
+      "drop_cm": 4.0,
+      "body_min_cm": 50.4,
+      "rear_lag_cm": 66.5,
+      "knee_max": 171.8,
+      "relift_cm": 17.4,
+      "flat_lift_cm": 0.3,
+      "b1_time": 0.56,
+      "pitch_b1": -11.8
+    },
+    "new": {
+      "drop_cm": 2.6,
+      "body_min_cm": 52.5,
+      "rear_lag_cm": 64.9,
+      "knee_max": 171.6,
+      "relift_cm": 13.3,
+      "flat_lift_cm": 0.2,
+      "b1_time": 0.58,
+      "pitch_b1": -11.6
+    }
+  },
+  {
+    "depth": 0.4,
+    "height": 0.18,
+    "v": 0.6,
+    "exit": 6.4599999999998845,
+    "old": {
+      "drop_cm": 4.3,
+      "body_min_cm": 50.1,
+      "rear_lag_cm": 67.0,
+      "knee_max": 171.9,
+      "relift_cm": 15.3,
+      "flat_lift_cm": 0.3,
+      "b1_time": 0.68,
+      "pitch_b1": -8.5
+    },
+    "new": {
+      "drop_cm": 3.6,
+      "body_min_cm": 51.6,
+      "rear_lag_cm": 65.8,
+      "knee_max": 171.9,
+      "relift_cm": 10.5,
+      "flat_lift_cm": 0.3,
+      "b1_time": 0.76,
+      "pitch_b1": -11.3
+    }
+  },
+  {
+    "depth": 0.4,
+    "height": 0.18,
+    "v": 0.9,
+    "exit": 4.599999999999924,
+    "old": {
+      "drop_cm": 3.8,
+      "body_min_cm": 50.3,
+      "rear_lag_cm": 65.8,
+      "knee_max": 171.9,
+      "relift_cm": 20.3,
+      "flat_lift_cm": 0.3,
+      "b1_time": 0.58,
+      "pitch_b1": -9.7
+    },
+    "new": {
+      "drop_cm": 3.8,
+      "body_min_cm": 51.0,
+      "rear_lag_cm": 66.7,
+      "knee_max": 171.9,
+      "relift_cm": 4.7,
+      "flat_lift_cm": 0.3,
+      "b1_time": 0.6,
+      "pitch_b1": -11.5
+    }
+  },
+  {
+    "depth": 0.4,
+    "height": 0.2,
+    "v": 0.6,
+    "exit": 6.499999999999884,
+    "old": {
+      "drop_cm": 4.1,
+      "body_min_cm": 50.6,
+      "rear_lag_cm": 66.3,
+      "knee_max": 171.7,
+      "relift_cm": 19.4,
+      "flat_lift_cm": 0.3,
+      "b1_time": 0.66,
+      "pitch_b1": -8.6
+    },
+    "new": {
+      "drop_cm": 3.3,
+      "body_min_cm": 52.0,
+      "rear_lag_cm": 65.0,
+      "knee_max": 171.1,
+      "relift_cm": 11.3,
+      "flat_lift_cm": 0.2,
+      "b1_time": 0.74,
+      "pitch_b1": -11.1
+    }
+  },
+  {
+    "depth": 0.4,
+    "height": 0.2,
+    "v": 0.9,
+    "exit": 4.8199999999999195,
+    "old": {
+      "drop_cm": 4.1,
+      "body_min_cm": 50.3,
+      "rear_lag_cm": 66.7,
+      "knee_max": 171.8,
+      "relift_cm": 22.7,
+      "flat_lift_cm": 0.3,
+      "b1_time": 0.56,
+      "pitch_b1": -10.6
+    },
+    "new": {
+      "drop_cm": 3.6,
+      "body_min_cm": 51.5,
+      "rear_lag_cm": 65.6,
+      "knee_max": 171.6,
+      "relift_cm": 6.6,
+      "flat_lift_cm": 0.3,
+      "b1_time": 0.58,
+      "pitch_b1": -11.0
+    }
+  }
+]

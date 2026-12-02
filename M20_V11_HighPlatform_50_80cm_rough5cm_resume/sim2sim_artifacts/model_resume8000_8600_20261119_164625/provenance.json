@@ -1,0 +1,20 @@
+{
+  "files": [
+    {
+      "name": "checkpoint.pt",
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_platform_resume8000_20261119_153921/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-19_07-44-22_stair_platform_resume8000_20261119_153921/model_8600.pt",
+      "sha256": "efa0ee4e5d4bb598486aefde48d93f658c264df91a52c205b633e7b384aa0e2e"
+    },
+    {
+      "name": "env.yaml",
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_platform_resume8000_20261119_153921/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-19_07-44-22_stair_platform_resume8000_20261119_153921/params/env.yaml",
+      "sha256": "db07e707b7e8e5e5480f542284668522f30702f60bbe1cd98dd550bee715d2be"
+    },
+    {
+      "name": "agent.yaml",
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_platform_resume8000_20261119_153921/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-19_07-44-22_stair_platform_resume8000_20261119_153921/params/agent.yaml",
+      "sha256": "d92ba292349013c6b68d8e5119ece332f7d12404444af7b3d2644c31badf3909"
+    }
+  ],
+  "iteration": 8600
+}

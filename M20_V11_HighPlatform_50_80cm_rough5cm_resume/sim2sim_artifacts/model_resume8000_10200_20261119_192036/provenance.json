@@ -1,0 +1,21 @@
+{
+  "bundle": "C:\\Users\\zhongxin\\shixidoc\\DeepRobotics_M20\\M20_V11_HighPlatform_50_80cm_rough5cm_resume\\sim2sim_artifacts\\model_resume8000_10200_20261119_192036",
+  "iteration": 10200,
+  "files": [
+    {
+      "file": "checkpoint.pt",
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_platform_resume8000_20261119_153921/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-19_07-44-22_stair_platform_resume8000_20261119_153921/model_10200.pt",
+      "sha256": "2da6227d0bd291d97c6daeee49f637cbab0bac49faaacf66e4263a17d78d6489"
+    },
+    {
+      "file": "env.yaml",
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_platform_resume8000_20261119_153921/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-19_07-44-22_stair_platform_resume8000_20261119_153921/params/env.yaml",
+      "sha256": "db07e707b7e8e5e5480f542284668522f30702f60bbe1cd98dd550bee715d2be"
+    },
+    {
+      "file": "agent.yaml",
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_platform_resume8000_20261119_153921/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-19_07-44-22_stair_platform_resume8000_20261119_153921/params/agent.yaml",
+      "sha256": "d92ba292349013c6b68d8e5119ece332f7d12404444af7b3d2644c31badf3909"
+    }
+  ]
+}

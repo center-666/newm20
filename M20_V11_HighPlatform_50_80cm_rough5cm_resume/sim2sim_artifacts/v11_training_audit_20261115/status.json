@@ -1,0 +1,16 @@
+{
+  "state": "TRAINING_PROGRESS",
+  "fresh": true,
+  "task": "M20-Stair-Continuous-Landing-V11-v0",
+  "num_envs": 8192,
+  "iteration_target": 30000,
+  "seed": 42,
+  "project": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921",
+  "training_log": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/m20_v11_6d_20260921/training_8192env_30000iter.log",
+  "started_unix": 1794716695.99053,
+  "launcher_pid": 85559,
+  "updated_unix": 1794747480.9399729,
+  "latest_iteration": 10432,
+  "tensorboard_run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/m20_v11_6d_20260921/training/logs/rsl_rl/M20-V11-Continuous-Landing/2026-11-15_04-25-20_v11_6d_env8192_fresh_30000",
+  "latest_checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/m20_v11_6d_20260921/training/logs/rsl_rl/M20-V11-Continuous-Landing/2026-11-15_04-25-20_v11_6d_env8192_fresh_30000/model_10400.pt"
+}

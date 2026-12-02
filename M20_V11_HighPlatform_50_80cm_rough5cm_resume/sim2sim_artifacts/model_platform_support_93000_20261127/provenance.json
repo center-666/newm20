@@ -1,0 +1,14 @@
+{
+  "iteration": 93000,
+  "latest_log_iteration": [
+    "93186",
+    "99800"
+  ],
+  "server_checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/platform_support_heading_resume89800_to99800_20261127/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-27_03-04-23_platform_support_heading_resume89800_to99800_20261127/model_93000.pt",
+  "source_run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/platform_support_heading_resume89800_to99800_20261127/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-27_03-04-23_platform_support_heading_resume89800_to99800_20261127",
+  "sha256": {
+    "checkpoint.pt": "5879477f9e03a83a27cbf2534e4035fb60a7e63f42d42bbdcbe6a9f506ac609a",
+    "env.yaml": "7dea50050e389ca48ede1665f481d6734dcd688efd629561c7b438e6c270032c",
+    "agent.yaml": "270cb9b1dc6d21c4a7e712e11ca4b46bde8bf9c8eb393129abab66c2df9d747b"
+  }
+}

@@ -1,0 +1,750 @@
+{
+  "stair_platform_resume8000_20261119_153921": {
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/high_platform_wall_impact": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/high_platform_rear_transfer_stall": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/mean_episode_seconds": [
+      11433,
+      18.741561889648438
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/completed_episodes_total": [
+      11433,
+      102470.0
+    ],
+    "Episode_Termination/high_platform_bounds": [
+      11433,
+      0.13916015625
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/restore_nonlevel_support_samples": [
+      11433,
+      6116.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/high_platform_rear_lift_progress": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/restore_bad_joint_pose_fraction": [
+      11433,
+      0.147837832570076
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/descent_rear_follow_delay": [
+      11433,
+      -0.27422478795051575
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/descent_rear_follow_delay": [
+      11433,
+      -0.3907872140407562
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/at_least_one_completed_descent_step_rate": [
+      11433,
+      0.953125
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/descent_rear_roll_consistency": [
+      11433,
+      -0.2029675543308258
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/joint_acc_l2": [
+      11433,
+      -1.4349106550216675
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/action_smooth_l2": [
+      11433,
+      -10.588112831115723
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/high_platform_rear_reach_progress": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/mean_abs_vy_error": [
+      11433,
+      0.10029980540275574
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/high_platform_rear_transfer_stall": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/flat_orientation_l2": [
+      11433,
+      -0.6808249354362488
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/world_forward_progress": [
+      11433,
+      33.52993392944336
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/ang_vel_xy_l2": [
+      11433,
+      -1.727172613143921
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/v11_top_confirmed_rate": [
+      11433,
+      0.9375
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/transition_rear_knee": [
+      11433,
+      -0.4234093725681305
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/termination_front_riser_collision_rate": [
+      11433,
+      0.03125
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/high_platform_rear_reach_progress": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/transition_rear_drag": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/landing_event": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/hr_knee_valid_samples": [
+      11433,
+      20495.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/episodes_with_crossing_rate": [
+      11433,
+      0.984375
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/mean_completed_risers": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/restore_lt2_support_fraction": [
+      11433,
+      0.05938917025923729
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/mean_abs_vx_error": [
+      11433,
+      0.18578284978866577
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/hl_knee_valid_samples": [
+      11433,
+      17283.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/ang_vel_xy_l2": [
+      11433,
+      -1.8335195779800415
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/termination_illegal_contact_rate": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/diagnosis/hl_knee_valid_samples": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/termination_bad_orientation_2_rate": [
+      11433,
+      0.015625
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/restore_requested_samples": [
+      11433,
+      18303.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/diagnosis/restore_nonlevel_support_fraction": [
+      11433,
+      0.5130970478057861
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/restore_low_clearance_samples": [
+      11433,
+      2266.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/window_episodes": [
+      11433,
+      64.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/diagnosis/restore_bad_joint_pose_samples": [
+      11433,
+      1009.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/restore_pass_pose_samples": [
+      11433,
+      8692.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/high_platform_wall_squeeze": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/joint_acc_l2": [
+      11433,
+      -1.4563775062561035
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/hr_knee_outside_samples": [
+      11433,
+      5433.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/transition_rear_thigh": [
+      11433,
+      -1.752119541168213
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/joint_pos_limits": [
+      11433,
+      -0.061267927289009094
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/diagnosis/rear_pending_fraction": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/hl_knee_outside_fraction": [
+      11433,
+      0.4677428603172302
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/mean_completed_steps": [
+      11433,
+      4.078125
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/track_lin_vel_xy_exp": [
+      11433,
+      83.56547546386719
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/hl_knee_angle_deg": [
+      11433,
+      137.3187713623047
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/transition_rear_knee": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/diagnosis/restore_pass_pose_samples": [
+      11433,
+      2957.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/flat_orientation_l2": [
+      11433,
+      -0.5020759701728821
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/diagnosis/restore_lt2_support_fraction": [
+      11433,
+      0.07731351256370544
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/diagnosis/restore_nonlevel_support_samples": [
+      11433,
+      5661.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/restore_pass_pose_fraction": [
+      11433,
+      0.7830630540847778
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/hipy_joint_pos_penalty": [
+      11433,
+      -0.342988520860672
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/transition_first_tread_bypass": [
+      11433,
+      -0.73828125
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/contact_forces": [
+      11433,
+      -0.7316912412643433
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/hipy_joint_pos_penalty": [
+      11433,
+      -1.337303638458252
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/transition_descent_body": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/rear_pending_samples": [
+      11433,
+      6614.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/high_platform_stable_recovery": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/termination_stair_cross_step_rate": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/high_platform_front_lift": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/joint_pos_limits": [
+      11433,
+      -0.04010556638240814
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/transition_descent_body": [
+      11433,
+      -0.21936537325382233
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/diagnosis/restore_requested_samples": [
+      11433,
+      11033.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/transition_rear_thigh": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/at_least_one_completed_descent_step_episodes": [
+      11433,
+      61.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/hr_knee_angle_deg": [
+      11433,
+      127.53650665283203
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/completed_episodes_total": [
+      11433,
+      202477.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/action_smooth_l2": [
+      11433,
+      -11.090274810791016
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/rear_pending_fraction": [
+      11433,
+      0.10536041110754013
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/transition_clearance": [
+      11433,
+      -0.022353405132889748
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/knee_joint_pos_penalty": [
+      11433,
+      -0.5133894085884094
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/termination_stair_cross_step_rate": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/high_platform_rear_lift_progress": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/episodes_with_clearance_rate": [
+      11433,
+      0.65625
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/descent_step_complete": [
+      11433,
+      12.140625
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/action_rate_l2": [
+      11433,
+      -2.838257312774658
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/mean_episode_seconds": [
+      11433,
+      19.6171875
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/pitch_valid_samples": [
+      11433,
+      12661.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/transition_clearance": [
+      11433,
+      -0.04815323278307915
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/restore_nonlevel_support_fraction": [
+      11433,
+      0.33415287733078003
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/transition_first_tread_bypass": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/diagnosis/rear_constraint_samples": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/diagnosis/restore_low_clearance_samples": [
+      11433,
+      1450.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/high_platform_wall_impact": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/track_ang_vel_z_exp": [
+      11433,
+      50.26960372924805
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/termination_bad_orientation_2_rate": [
+      11433,
+      0.015625
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/restore_bad_joint_pose_samples": [
+      11433,
+      1641.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/pitch_excess_samples": [
+      11433,
+      628.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/pitch_excess_fraction": [
+      11433,
+      0.04960113763809204
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/restore_low_clearance_fraction": [
+      11433,
+      0.20414415001869202
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/descent_rear_roll_consistency": [
+      11433,
+      -0.1554083228111267
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/world_forward_progress": [
+      11433,
+      36.37799835205078
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/descent_step_complete": [
+      11433,
+      12.234375
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/platform_exit_success": [
+      11433,
+      0.003124999813735485
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/high_platform_stable_recovery": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/v11_top_confirmed_episodes": [
+      11433,
+      60.0
+    ],
+    "Episode_Termination/time_out": [
+      11433,
+      0.7451324462890625
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/mean_abs_wz_error": [
+      11433,
+      0.1957627832889557
+    ],
+    "Episode_Termination/bad_orientation_2": [
+      11433,
+      0.0163218192756176
+    ],
+    "Episode_Termination/front_riser_collision": [
+      11433,
+      0.0963541716337204
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/diagnosis/hr_knee_valid_samples": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/transition_descent_pitch": [
+      11433,
+      -0.01003233715891838
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/episodes_with_target_rate": [
+      11433,
+      1.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/diagnosis/restore_bad_joint_pose_fraction": [
+      11433,
+      0.22327949106693268
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/episodes_with_support_rate": [
+      11433,
+      0.09375
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/contact_forces": [
+      11433,
+      -0.7337068915367126
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/rear_overreach_fraction": [
+      11433,
+      0.07099577784538269
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/observed_control_steps_samples": [
+      11433,
+      62775.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/high_platform_wall_squeeze": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/episodes_with_front_landing_rate": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/platform_exit_success": [
+      11433,
+      0.0937499925494194
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/restore_level_support_samples": [
+      11433,
+      11100.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/clearance_progress": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/high_platform_front_reach": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/restore_lt2_support_samples": [
+      11433,
+      1087.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/high_platform_front_lift": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/termination_illegal_contact_rate": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/action_rate_l2": [
+      11433,
+      -2.865208864212036
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/termination_front_riser_collision_rate": [
+      11433,
+      0.140625
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/diagnosis/rear_overreach_samples": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/diagnosis/restore_low_clearance_fraction": [
+      11433,
+      0.3208674490451813
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/joint_torques_l2": [
+      11433,
+      -1.5328136682510376
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/diagnosis/restore_lt2_support_samples": [
+      11433,
+      853.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/window_episodes": [
+      11433,
+      64.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/diagnosis/pitch_excess_samples": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/landing_event": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/lin_vel_z_l2": [
+      11433,
+      -1.0463004112243652
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/transition_rear_drag": [
+      11433,
+      -0.009615829214453697
+    ],
+    "Episode_Termination/illegal_contact": [
+      11433,
+      0.0032958984375
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/diagnosis/restore_pass_pose_fraction": [
+      11433,
+      0.6543483138084412
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/track_lin_vel_xy_exp": [
+      11433,
+      82.97964477539062
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/knee_joint_pos_penalty": [
+      11433,
+      -1.7560741901397705
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/diagnosis/restore_level_support_samples": [
+      11433,
+      4519.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/lin_vel_z_l2": [
+      11433,
+      -0.9494414329528809
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/mean_abs_wz_error": [
+      11433,
+      0.18704716861248016
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/diagnosis/rear_pending_samples": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/mean_abs_vy_error": [
+      11433,
+      0.09387814253568649
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/transition_descent_pitch": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/hl_knee_outside_samples": [
+      11433,
+      8084.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/diagnosis/hr_knee_outside_samples": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/hr_knee_outside_fraction": [
+      11433,
+      0.2650890350341797
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/joint_torques_l2": [
+      11433,
+      -1.6710463762283325
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/rear_overreach_samples": [
+      11433,
+      2238.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/clearance_progress": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/reward_return/high_platform_front_reach": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/diagnosis/rear_constraint_samples": [
+      11433,
+      31523.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/diagnosis/observed_control_steps_samples": [
+      11433,
+      59973.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/reward_return/track_ang_vel_z_exp": [
+      11433,
+      49.08530807495117
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/mean_abs_vx_error": [
+      11433,
+      0.1653253585100174
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/diagnosis/pitch_valid_samples": [
+      11433,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/diagnosis/hl_knee_outside_samples": [
+      11433,
+      0.0
+    ]
+  },
+  "stair_support_repaired_resume11400_20261120_133233": {
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/quality/first_tread_hit_given_known": [
+      11940,
+      0.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/v11_top_confirmed_rate": [
+      11940,
+      0.0
+    ],
+    "Episode_Termination/high_platform_bounds": [
+      11940,
+      0.1377716064453125
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/quality/four_wheel_support_fraction": [
+      11940,
+      0.29039087891578674
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/mean_abs_vx_error": [
+      11940,
+      0.19610442221164703
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/quality/pose_envelope_pass_fraction": [
+      11940,
+      0.7638556361198425
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/quality/first_tread_bypass_per_attempt": [
+      11940,
+      0.0625
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/quality/entry_attempts": [
+      11940,
+      64.0
+    ],
+    "Episode_Termination/bad_orientation_2": [
+      11940,
+      0.020721435546875
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/quality/pose_evidence_coverage": [
+      11940,
+      0.6458473205566406
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/quality/confirmed_four_wheel_support_fraction": [
+      11940,
+      0.1224936917424202
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/at_least_one_completed_descent_step_rate": [
+      11940,
+      0.84375
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/quality/rear_thigh_tucked_fraction": [
+      11940,
+      0.006097836419939995
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/quality/descent_samples": [
+      11940,
+      34279.0
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/window_episodes": [
+      11940,
+      64.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/window_episodes": [
+      11940,
+      64.0
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/mean_episode_seconds": [
+      11940,
+      3.239375114440918
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/quality/first_outcome_coverage": [
+      11940,
+      0.0625
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/quality/first_tread_hit_per_attempt": [
+      11940,
+      0.0
+    ],
+    "Episode_Termination/illegal_contact": [
+      11940,
+      0.0873616561293602
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/quality/low_body_fraction": [
+      11940,
+      0.01224084198474884
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/quality/unloaded_follow_bad_fraction": [
+      11940,
+      0.002752654254436493
+    ],
+    "TerrainEpisodes/pyramid_stairs_inv/all_levels/mean_abs_vx_error": [
+      11940,
+      0.32703539729118347
+    ],
+    "Episode_Termination/time_out": [
+      11940,
+      0.4549458920955658
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/mean_episode_seconds": [
+      11940,
+      17.59749984741211
+    ],
+    "Episode_Termination/front_riser_collision": [
+      11940,
+      0.31353759765625
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/quality/quadruped_footprint_valid_fraction": [
+      11940,
+      0.995507538318634
+    ],
+    "TerrainEpisodes/pyramid_stairs/all_levels/quality/unloaded_follow_coverage": [
+      11940,
+      0.22255608439445496
+    ]
+  }
+}

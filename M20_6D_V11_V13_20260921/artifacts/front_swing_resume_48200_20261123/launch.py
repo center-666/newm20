@@ -1,0 +1,47 @@
+import hashlib
+import json
+import os
+import runpy
+import sys
+from pathlib import Path
+
+
+job = Path("/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_B1_alternating_swing_resume48200_to60000_20261123_114915")
+release = Path("/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921")
+source = str(release / "source/rl_training")
+checkpoint = job / "logs/rsl_rl/M20-V11-Platform-Foundation/resume_source/model_48200.pt"
+expected_sha256 = "7ebc0ad773f7e275c61233dc52b2f5a476de50c608b30906799c13b48d8e1599"
+
+os.chdir(job)
+sys.path.insert(0, source)
+os.environ["PYTHONPATH"] = source + os.pathsep + os.environ.get("PYTHONPATH", "")
+os.environ["PYTHONUNBUFFERED"] = "1"
+
+assert checkpoint.is_file(), f"Missing resume checkpoint: {checkpoint}"
+actual_sha256 = hashlib.sha256(checkpoint.read_bytes()).hexdigest()
+assert actual_sha256 == expected_sha256, (actual_sha256, expected_sha256)
+
+script = release / "scripts/reinforcement_learning/rsl_rl/train.py"
+sys.path.insert(0, str(script.parent))
+sys.argv = [
+    str(script),
+    "--task", "M20-HighPlatform-V11-Foundation-v0",
+    "--headless",
+    "--device", "cuda:0",
+    "--seed", "42",
+    "--num_envs", "8192",
+    "--max_iterations", "11800",
+    "--resume",
+    "--load_run", "resume_source",
+    "--checkpoint", checkpoint.name,
+    "--run_name", "stair_B1_alternating_swing_resume48200_to60000_20261123_114915",
+]
+
+print(json.dumps({
+    "job": str(job),
+    "release": str(release),
+    "checkpoint": str(checkpoint),
+    "checkpoint_sha256": actual_sha256,
+    "args": sys.argv,
+}, sort_keys=True), flush=True)
+runpy.run_path(str(script), run_name="__main__")

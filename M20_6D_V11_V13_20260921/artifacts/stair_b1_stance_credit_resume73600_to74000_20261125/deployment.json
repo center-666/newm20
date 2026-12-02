@@ -1,0 +1,25 @@
+{
+  "checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_rear_flex_resume72600_to74000_20261125/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-25_09-43-07_stair_rear_flex_resume72600_to74000_20261125/model_73600.pt",
+  "sha256": "f1742f065967fe54546b84003393e54e0019d72b098971622a0ebedc463ad973",
+  "job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_b1_stance_credit_resume73600_to74000_20261125",
+  "release": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/stair_b1_stance_credit_resume73600_to74000_20261125",
+  "run_name": "stair_b1_stance_credit_resume73600_to74000_20261125",
+  "resume_iteration": 73600,
+  "target_iteration": 74000,
+  "num_envs": 8192,
+  "source_sha256": "2c5891895abd7de1843eab657acf24d3a546a7e97e41ea124ee983b32c0fca71",
+  "source_manifest": {
+    "source/rl_training/rl_training/v11_platform_transition.py": "2c5891895abd7de1843eab657acf24d3a546a7e97e41ea124ee983b32c0fca71",
+    "source/rl_training/rl_training/v11_platform_training_env.py": "2377a60c8174e3d5f6c2b4c782fbccdf66b69bb488d10f11322824c070c60927",
+    "scripts/tools/test_v11_platform_transition.py": "77a6df4e92c4931e490f0850f318e7c2405001a61adf43eb8e072527e2defe7b"
+  },
+  "verified_iteration": 73601,
+  "settlement_events": [
+    "25.4583"
+  ],
+  "settlement_withheld": [
+    "15.2120"
+  ],
+  "run_dir": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_b1_stance_credit_resume73600_to74000_20261125/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-25_11-34-36_stair_b1_stance_credit_resume73600_to74000_20261125",
+  "tensorboard_alias": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/tensorboard_view/stair_b1_stance_credit_resume73600_to74000_20261125"
+}

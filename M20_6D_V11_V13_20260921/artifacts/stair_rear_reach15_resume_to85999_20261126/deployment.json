@@ -1,0 +1,17 @@
+{
+  "checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_b1_stance_credit_resume75999_plus10000_20261126/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-26_02-48-19_stair_b1_stance_credit_resume75999_plus10000_20261126/model_78800.pt",
+  "iteration": 78800,
+  "sha256": "a53f907bd3e801a5b957d6690adaf0027fea86ae6b706a903b63dc6e0521c592",
+  "job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_rear_reach15_resume_to85999_20261126",
+  "release": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/stair_b1_stance_credit_resume73600_to74000_20261125",
+  "run_name": "stair_rear_reach15_resume_to85999_20261126",
+  "resume_iteration": 78800,
+  "target_iteration": 85999,
+  "source_manifest": {
+    "source/rl_training/rl_training/v11_platform_transition.py": "7a7cfd43ca846a57fab7ad8ad05d4396600cdae0604acee5a49da400c3734e5d",
+    "scripts/tools/test_v11_platform_transition.py": "429b61be53f05a6bd7a26f36d8be210e4a8d13707b2eacc4fdde9e8c3a87ab1f"
+  },
+  "run_dir": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_rear_reach15_resume_to85999_20261126/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-26_07-46-58_stair_rear_reach15_resume_to85999_20261126",
+  "tensorboard_alias": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/tensorboard_view/stair_rear_reach15_resume_to85999_20261126",
+  "verified_iteration": 78801
+}

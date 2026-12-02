@@ -1,0 +1,30 @@
+[
+  {
+    "path": "source/rl_training/rl_training/v11_platform_transition.py",
+    "sha256": "48de4937f5e37ccf9cbaae38e0a9955ab7fde0ded5096d1360aef2d3890960a1",
+    "after_sha256": "b3129f21dff001f95a9e900b60664e300e13a5fb4473845c2f9fc792c34ef0cc"
+  },
+  {
+    "path": "source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/mdp/v11_continuous.py",
+    "sha256": "4b4588d5936049ad7490c0c72deb1f94f65b53ccd7fba0b5e25a33d75527e148",
+    "after_sha256": "ba42946c3cfcd42d02ec373c20374c38332c425f63791414ca5681cc37103380"
+  },
+  {
+    "path": "source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/config/wheeled/deeprobotics_m20/v11_continuous_env_cfg.py",
+    "sha256": "9fa4398b1550a41b930fc2d9f6e4b0ca27fc9bcad214dcf761798bb575430e7f",
+    "after_sha256": "aa5e002c2b9daaeba1369161e9d2ee6a36f0ff685392d8e3aa95919025dd1ed3"
+  },
+  {
+    "path": "source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/config/wheeled/deeprobotics_m20/v11_platform_foundation_env_cfg.py",
+    "sha256": "a8f2cee43897701e7284410084f917d18ce147d47b60b769d442ed763aa5f46e",
+    "after_sha256": "180f77c8d9996014b9f2ab5b7512c69c9277feffed92a0c08489d095715f92a9"
+  },
+  {
+    "path": "scripts\\tools\\test_v11_platform_transition.py",
+    "after_sha256": "74161068976b9f368b7708b32ca87fe483f36b8bb2a84a201cb77c8d24107ddd"
+  },
+  {
+    "path": "scripts\\tools\\test_v11_stair_target_integration.py",
+    "after_sha256": "6e44f8d5731e63300352fc6a4f435140a76b19bdf04208698f93d656239025cd"
+  }
+]

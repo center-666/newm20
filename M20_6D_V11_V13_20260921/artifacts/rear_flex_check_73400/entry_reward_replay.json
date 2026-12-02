@@ -1,0 +1,106 @@
+{
+  "note": "MuJoCo shadow replay, first valid actor edge approximates Isaac target acquisition; first 3 physical B1 contacts approximate the B1 payout event. Does not modify actor.",
+  "cases": [
+    {
+      "depth": 0.3,
+      "height": 0.18,
+      "vx": 0.6,
+      "first_B1_s": 0.86,
+      "weighted_seconds": 0.0933,
+      "old_event": 2,
+      "new_event": 1.378,
+      "key_frames": []
+    },
+    {
+      "depth": 0.3,
+      "height": 0.18,
+      "vx": 0.9,
+      "first_B1_s": 0.62,
+      "weighted_seconds": 0.12,
+      "old_event": 2,
+      "new_event": 1.2,
+      "key_frames": []
+    },
+    {
+      "depth": 0.3,
+      "height": 0.2,
+      "vx": 0.6,
+      "first_B1_s": 0.82,
+      "weighted_seconds": 0.0938,
+      "old_event": 2,
+      "new_event": 1.375,
+      "key_frames": []
+    },
+    {
+      "depth": 0.3,
+      "height": 0.2,
+      "vx": 0.9,
+      "first_B1_s": 0.6,
+      "weighted_seconds": 0.1078,
+      "old_event": 2,
+      "new_event": 1.281,
+      "key_frames": [
+        [
+          0.5,
+          0.486,
+          0.0243
+        ],
+        [
+          0.56,
+          0.853,
+          0.0681
+        ],
+        [
+          0.58,
+          0.985,
+          0.0878
+        ],
+        [
+          0.6,
+          1.0,
+          0.1078
+        ]
+      ]
+    },
+    {
+      "depth": 0.4,
+      "height": 0.18,
+      "vx": 0.6,
+      "first_B1_s": 0.86,
+      "weighted_seconds": 0.0852,
+      "old_event": 2,
+      "new_event": 1.432,
+      "key_frames": []
+    },
+    {
+      "depth": 0.4,
+      "height": 0.18,
+      "vx": 0.9,
+      "first_B1_s": 0.64,
+      "weighted_seconds": 0.12,
+      "old_event": 2,
+      "new_event": 1.2,
+      "key_frames": []
+    },
+    {
+      "depth": 0.4,
+      "height": 0.2,
+      "vx": 0.6,
+      "first_B1_s": 0.82,
+      "weighted_seconds": 0.0867,
+      "old_event": 2,
+      "new_event": 1.422,
+      "key_frames": []
+    },
+    {
+      "depth": 0.4,
+      "height": 0.2,
+      "vx": 0.9,
+      "first_B1_s": 0.64,
+      "weighted_seconds": 0.12,
+      "old_event": 2,
+      "new_event": 1.2,
+      "key_frames": []
+    }
+  ]
+}

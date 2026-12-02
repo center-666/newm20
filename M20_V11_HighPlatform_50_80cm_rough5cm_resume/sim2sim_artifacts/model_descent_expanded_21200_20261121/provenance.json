@@ -1,0 +1,9 @@
+{
+  "job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_descent_support_expanded_resume11800_20261120_20261120_211458",
+  "run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_descent_support_expanded_resume11800_20261120_20261120_211458/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-20_13-17-37_stair_descent_support_expanded_resume11800_20261120_20261120_211458",
+  "checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_descent_support_expanded_resume11800_20261120_20261120_211458/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-20_13-17-37_stair_descent_support_expanded_resume11800_20261120_20261120_211458/model_21200.pt",
+  "iteration": 21200,
+  "bytes": 7946498,
+  "sha256": "a2e21ff2f20e361ba30c88ab99c0f9a6d66effc79d2d461e2c148c0340e4512e",
+  "bundle": "C:\\Users\\zhongxin\\shixidoc\\DeepRobotics_M20\\M20_V11_HighPlatform_50_80cm_rough5cm_resume\\sim2sim_artifacts\\model_descent_expanded_21200_20261121"
+}

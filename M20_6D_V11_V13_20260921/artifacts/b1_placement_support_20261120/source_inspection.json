@@ -1,0 +1,8 @@
+{
+  "source_job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_B1_bonus_fullspeed_resume11400_20261120_144157",
+  "source_run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_B1_bonus_fullspeed_resume11400_20261120_144157/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-20_06-44-27_stair_B1_bonus_fullspeed_resume11400_20261120_144157",
+  "checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_B1_bonus_fullspeed_resume11400_20261120_144157/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-20_06-44-27_stair_B1_bonus_fullspeed_resume11400_20261120_144157/model_11600.pt",
+  "iteration": 11600,
+  "bytes": 7946498,
+  "sha256": "33058f1b108084a829d86590d54373df02bfdf7670e50fdf516a1db8a1c1e3bd"
+}

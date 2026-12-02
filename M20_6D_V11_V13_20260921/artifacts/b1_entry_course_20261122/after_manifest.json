@@ -1,0 +1,52 @@
+[
+  {
+    "path": "source/rl_training/rl_training/v11_high_platform_cfg.py",
+    "before_sha256": "9f5b85881dfd927da421c904068b097564d1d878f23f85c0073bcbc040c23a3f",
+    "sha256": "f3232a9b96eb084cea01c336d0f472b538fea1fe714dac6c27d4ea340a243e58"
+  },
+  {
+    "path": "source/rl_training/rl_training/v11_high_platform.py",
+    "before_sha256": "b518ea51974f470e7d691d98f5125fdc44d8bdfab774ce712e8a9bd1eefd646f",
+    "sha256": "86cfbede279cee2df316c7843c6229e2c2622e8aca78ab4452fb35fb6c020e8f"
+  },
+  {
+    "path": "source/rl_training/rl_training/v11_platform_training_env.py",
+    "before_sha256": "d4b0346b2b342ddf0d1750d167da46a0679ad293931b05b45f44f53cb1374c89",
+    "sha256": "8502c2eec1f896dbf430198ee1d678a2480ccb0d0a5f8111cf164edbca8c129c"
+  },
+  {
+    "path": "source/rl_training/rl_training/v11_stair_episode_metrics.py",
+    "before_sha256": "bfefe2649bc5b197e5bc0ea79f6d570c1243165f5e68f31c55415e7880829be3",
+    "sha256": "c8500337c4ba79e00c480010e3a307fe5e6e3dc2aa7a9ccb37347797b76b4e8b"
+  },
+  {
+    "path": "source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/config/wheeled/deeprobotics_m20/v11_platform_foundation_env_cfg.py",
+    "before_sha256": "ab17993f27adb237f815f8df82ec179a0525b41f225b4e2c5d6c0d669f426fe5",
+    "sha256": "843860ce9073791274f4d31063b2009db7daab9a0916eadc7b59f2f029465a5a"
+  },
+  {
+    "path": "scripts/tools/smoke_v11_platform_foundation.py",
+    "before_sha256": "7684132e8f236301b554e364ded4b32b0fe206146e4e93715039cc6083759d51",
+    "sha256": "76d62afd8e33c1fdef998e3d6780a99565be2bdacbdad4da5b9819ee3f623a1b"
+  },
+  {
+    "path": "scripts/tools/deploy_stair_repaired_resume.py",
+    "before_sha256": "03b7603e53e9197e2f42a85b17c34a1a658062a009dd3e079de6e66d61a75de0",
+    "sha256": "e2ab19caa1a2b1f3554b1106604f741e54649b6d78aeea6bf1b5b44e82720705"
+  },
+  {
+    "path": "source/rl_training/rl_training/v11_b1_course.py",
+    "new": true,
+    "sha256": "3db39a5170055aec5731bc71c5af76fcd7eea926d91eec08fad973c8710704ac"
+  },
+  {
+    "path": "source/rl_training/rl_training/v11_b1_course_cfg.py",
+    "new": true,
+    "sha256": "f6d059fb9eb290a78994dca3b5b5f388ca45e34352221b0527bd42c54d5b3f21"
+  },
+  {
+    "path": "scripts/tools/test_v11_b1_course.py",
+    "new": true,
+    "sha256": "15ab43d4e95976aba778b0e4858649de920e473cad7bf8c0b9527977df2423fd"
+  }
+]

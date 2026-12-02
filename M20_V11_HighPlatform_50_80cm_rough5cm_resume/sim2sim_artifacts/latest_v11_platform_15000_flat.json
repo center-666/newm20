@@ -1,0 +1,327 @@
+{
+  "policy_iteration": 15000,
+  "bundle": "C:\\Users\\zhongxin\\shixidoc\\DeepRobotics_M20\\M20_V11_HighPlatform_50_80cm_rough5cm_resume\\sim2sim_artifacts\\model_v11_platform_15000",
+  "checkpoint_sha256": "db0f368cd4cdb8f5e7e6c6b7eecb43e7014dd514af4ed7f74bcbc7f29c22c95e",
+  "model_sha256": "557f8b9e5f886d5eb9915a9d3c77c95f7560670a54efe41e6a97d8625578bb09",
+  "seconds_per_station": 5.0,
+  "command_vx_mps": 0.2,
+  "noise": false,
+  "control_dt_s": 0.02,
+  "stations": [
+    {
+      "station": 1,
+      "terrain": "flat",
+      "title": "平地",
+      "platform_height_m": null,
+      "outcome": "TIME_LIMIT",
+      "simulated_s": 4.999999999999916,
+      "wall_s": 0.9986052999738604,
+      "final_position": [
+        1.1416233595604435,
+        4.995483159482453,
+        0.5557540476533348
+      ],
+      "max_x": 1.1416233595604435,
+      "all_wheels_supported_max_s": 0.0,
+      "saturated_control_steps": 0,
+      "mujoco_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "station": 2,
+      "terrain": "rough",
+      "title": "块状起伏 ±2.5 cm",
+      "platform_height_m": null,
+      "outcome": "TIME_LIMIT",
+      "simulated_s": 4.999999999999916,
+      "wall_s": 0.9874205000232905,
+      "final_position": [
+        12.918257292812093,
+        4.9890434659499565,
+        0.5601621493948088
+      ],
+      "max_x": 12.918257292812093,
+      "all_wheels_supported_max_s": 0.0,
+      "saturated_control_steps": 0,
+      "mujoco_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "station": 3,
+      "terrain": "gravel",
+      "title": "固定碎石 ≤5 cm",
+      "platform_height_m": null,
+      "outcome": "TIME_LIMIT",
+      "simulated_s": 4.999999999999916,
+      "wall_s": 1.1887828000471927,
+      "final_position": [
+        25.115144826061417,
+        4.973588492897166,
+        0.5605450737057898
+      ],
+      "max_x": 25.115144826061417,
+      "all_wheels_supported_max_s": 0.0,
+      "saturated_control_steps": 0,
+      "mujoco_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "station": 4,
+      "terrain": "slope-up",
+      "title": "上坡 10°",
+      "platform_height_m": null,
+      "outcome": "TIME_LIMIT",
+      "simulated_s": 4.999999999999916,
+      "wall_s": 1.1098196000093594,
+      "final_position": [
+        1.0793605088728848,
+        -0.010673958337959226,
+        0.5762412668387992
+      ],
+      "max_x": 1.0793605088728848,
+      "all_wheels_supported_max_s": 0.0,
+      "saturated_control_steps": 0,
+      "mujoco_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "station": 5,
+      "terrain": "slope-down",
+      "title": "下坡 10°",
+      "platform_height_m": null,
+      "outcome": "TIME_LIMIT",
+      "simulated_s": 4.999999999999916,
+      "wall_s": 1.2556283000158146,
+      "final_position": [
+        13.183139092749036,
+        -0.0018179230881452538,
+        1.062550817200504
+      ],
+      "max_x": 13.183139092749036,
+      "all_wheels_supported_max_s": 0.0,
+      "saturated_control_steps": 0,
+      "mujoco_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "station": 6,
+      "terrain": "stairs-up",
+      "title": "上楼 8 cm / 踏深 30 cm",
+      "platform_height_m": null,
+      "outcome": "TIME_LIMIT",
+      "simulated_s": 4.999999999999916,
+      "wall_s": 1.1045054999995045,
+      "final_position": [
+        24.67229851851995,
+        -0.005894911824282883,
+        0.5644016768826945
+      ],
+      "max_x": 24.67229851851995,
+      "all_wheels_supported_max_s": 0.0,
+      "saturated_control_steps": 0,
+      "mujoco_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "station": 7,
+      "terrain": "stairs-down",
+      "title": "下楼 8 cm / 踏深 30 cm",
+      "platform_height_m": null,
+      "outcome": "TIME_LIMIT",
+      "simulated_s": 4.999999999999916,
+      "wall_s": 1.197476600005757,
+      "final_position": [
+        0.5957090280463004,
+        -5.002008317566228,
+        1.0369284869006892
+      ],
+      "max_x": 0.5957090280463004,
+      "all_wheels_supported_max_s": 0.0,
+      "saturated_control_steps": 0,
+      "mujoco_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "station": 8,
+      "terrain": "platform40",
+      "title": "40 cm 高台",
+      "platform_height_m": 0.4,
+      "outcome": "TIME_LIMIT",
+      "simulated_s": 4.999999999999916,
+      "wall_s": 1.2479435999994166,
+      "final_position": [
+        12.137874380579438,
+        -4.992270347804335,
+        0.5568732092538198
+      ],
+      "max_x": 12.19020379857565,
+      "all_wheels_supported_max_s": 0.0,
+      "saturated_control_steps": 0,
+      "mujoco_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "station": 9,
+      "terrain": "platform50",
+      "title": "50 cm 高台",
+      "platform_height_m": 0.5,
+      "outcome": "TIME_LIMIT",
+      "simulated_s": 4.999999999999916,
+      "wall_s": 1.2354747999925166,
+      "final_position": [
+        24.03624049081339,
+        -4.98041766726664,
+        0.5478915264205831
+      ],
+      "max_x": 24.10107576692546,
+      "all_wheels_supported_max_s": 0.0,
+      "saturated_control_steps": 0,
+      "mujoco_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "station": 10,
+      "terrain": "platform60",
+      "title": "60 cm 高台",
+      "platform_height_m": 0.6,
+      "outcome": "TIME_LIMIT",
+      "simulated_s": 4.999999999999916,
+      "wall_s": 1.1818046999978833,
+      "final_position": [
+        0.0606841929085644,
+        -10.014181346946108,
+        0.5564918928480577
+      ],
+      "max_x": 0.07783629316627166,
+      "all_wheels_supported_max_s": 0.0,
+      "saturated_control_steps": 0,
+      "mujoco_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "station": 11,
+      "terrain": "platform70",
+      "title": "70 cm 高台",
+      "platform_height_m": 0.7,
+      "outcome": "TIME_LIMIT",
+      "simulated_s": 4.999999999999916,
+      "wall_s": 1.0195752999861725,
+      "final_position": [
+        12.034039981174677,
+        -10.028670953982703,
+        0.5586527976444118
+      ],
+      "max_x": 12.073016802122256,
+      "all_wheels_supported_max_s": 0.0,
+      "saturated_control_steps": 0,
+      "mujoco_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "station": 12,
+      "terrain": "platform80",
+      "title": "80 cm 高台",
+      "platform_height_m": 0.8,
+      "outcome": "TIME_LIMIT",
+      "simulated_s": 4.999999999999916,
+      "wall_s": 1.197813100006897,
+      "final_position": [
+        23.948020749705037,
+        -10.012927817479287,
+        0.5557821336651205
+      ],
+      "max_x": 24.071076398095805,
+      "all_wheels_supported_max_s": 0.0,
+      "saturated_control_steps": 0,
+      "mujoco_warning_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "passed": 0,
+  "total": 12,
+  "note": "A completed route/top-support check is a MuJoCo rollout result, not Isaac/PhysX or sim2real certification."
+}

@@ -1,0 +1,37 @@
+{
+    "run_name":  "stair_attributed_widths_resume59999_to70000_20261124",
+    "job":  "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_attributed_widths_resume59999_to70000_20261124",
+    "release":  "/mnt/afs2/zxmulu/isaac/onepolicy_releases/stair_attributed_widths_resume59999_to70000_20261124",
+    "source_run":  "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_owned_B1_stride2_creditfix_resume50000_to60000_20261123_194713/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-23_12-09-25_stair_owned_B1_stride2_creditfix_resume50000_to60000_20261123_194713",
+    "checkpoint":  "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_owned_B1_stride2_creditfix_resume50000_to60000_20261123_194713/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-23_12-09-25_stair_owned_B1_stride2_creditfix_resume50000_to60000_20261123_194713/model_59999.pt",
+    "resume_checkpoint":  "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_attributed_widths_resume59999_to70000_20261124/logs/rsl_rl/M20-V11-Platform-Foundation/resume_source/model_59999.pt",
+    "checkpoint_iteration":  59999,
+    "checkpoint_sha256":  "3b1d0c9a5106ca86186630094675e1319f2e9fcfb0f7508f417374b90d379145",
+    "target_iteration":  70000,
+    "planned_updates":  10001,
+    "container":  "zxmulu-stair-attributed-20261124",
+    "num_envs":  8192,
+    "seed":  42,
+    "stage_sampling":  {
+                           "50cm":  0.2,
+                           "40cm":  0.35,
+                           "30cm":  0.45
+                       },
+    "promotion":  {
+                      "50_to_40":  "first-leg stable B1, width-attributed; target rate 0.65",
+                      "40_to_30":  "B1 plus opposite-leg B1/B2 continuation and speed; target rate 0.40"
+                  },
+    "height_sampling":  "Each width stage rotates reset episodes across all 11 height rows.",
+    "source_sha256":  {
+                          "source/rl_training/rl_training/v11_b1_course.py":  "d039e564b53e73c3280ceb9ebef214068178bc251a954debc5544291034602fe",
+                          "source/rl_training/rl_training/v11_b1_course_cfg.py":  "357607a4ffbe8e620f3c74e15c755ecab64e05b19b5057a670bb83903a2eab35",
+                          "source/rl_training/rl_training/v11_stair_stride.py":  "afe3931d522fa907fa61df3842d48ebea07bfe2b177d1efdfb23cee8cfdd52a1",
+                          "source/rl_training/rl_training/v11_stair_episode_metrics.py":  "a28203a84ce31e6b5e81b7c3168128897a8ba859ac2ba09a7c0bb2b6863006f2",
+                          "source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/config/wheeled/deeprobotics_m20/v11_platform_foundation_env_cfg.py":  "9d1763070f15494a04998fc645d6775ea4c7969611b0117deecdec5643a26050",
+                          "scripts/tools/test_v11_b1_course.py":  "be84084eb51ebee176edd6ec6cd813d313840c6e3277668e3673e380ce3d7e97"
+                      },
+    "cpu_tests":  "PASS",
+    "isaac_smoke":  "PASS",
+    "state":  "FAILED_BEFORE_FIRST_UPDATE",
+    "failure":  "Course stride metric accumulation used full-environment event tensors with filtered reserved-environment IDs. No optimizer update completed."
+}

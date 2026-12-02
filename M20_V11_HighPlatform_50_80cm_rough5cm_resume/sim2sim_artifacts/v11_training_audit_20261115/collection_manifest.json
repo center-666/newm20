@@ -1,0 +1,631 @@
+{
+  "snapshot_utc": "2026-11-15T12:57:34.125461+00:00",
+  "job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/m20_v11_6d_20260921",
+  "release": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921",
+  "files": [
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/m20_v11_6d_20260921/status_v11_8192.json",
+      "local": "status.json",
+      "remote_size": 850,
+      "remote_mtime": 1794747480,
+      "downloaded_size": 850,
+      "sha256": "f715dee8525a3f937f1a82559f0d6d669596a7b446cea9ced0e79646b5eda6a1"
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/m20_v11_6d_20260921/training_8192env_30000iter.log",
+      "local": "training_tail.log",
+      "remote_size": 61095707,
+      "remote_mtime": 1794747482,
+      "downloaded_size": 150000,
+      "sha256": "e789c31e87001fd1a2df0b25270444d72aaf438103e371c26e3567c978b371c2"
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/m20_v11_6d_20260921/training/logs/rsl_rl/M20-V11-Continuous-Landing/2026-11-15_04-25-20_v11_6d_env8192_fresh_30000/events.out.tfevents.1794716758.d2796926b3ab.1.0",
+      "local": "events/events.out.tfevents.1794716758.d2796926b3ab.1.0",
+      "remote_size": 83915778,
+      "remote_mtime": 1794747482,
+      "downloaded_size": 83923823,
+      "sha256": "995b66767989ef3db0e024a24017d4c41cad8b9a8c5449f75c4b988dd1d12c6a"
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/m20_v11_6d_20260921/training/logs/rsl_rl/M20-V11-Continuous-Landing/2026-11-15_04-25-20_v11_6d_env8192_fresh_30000/params/env.yaml",
+      "local": "env.yaml",
+      "remote_size": 84110,
+      "remote_mtime": 1794716757,
+      "downloaded_size": 84110,
+      "sha256": "99c672475200bc708ca8119537774833511f91c958ec601d1f82da31a0fcf324"
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/m20_v11_6d_20260921/training/logs/rsl_rl/M20-V11-Continuous-Landing/2026-11-15_04-25-20_v11_6d_env8192_fresh_30000/params/agent.yaml",
+      "local": "agent.yaml",
+      "remote_size": 1076,
+      "remote_mtime": 1794716757,
+      "downloaded_size": 1076,
+      "sha256": "8c5824b97d3ae06eb2294bf976d9d69f4bb868a81c041a82beebb9e5aac742ed"
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921/source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/config/wheeled/deeprobotics_m20/v11_continuous_env_cfg.py",
+      "local": "server_source/v11_continuous_env_cfg.py",
+      "remote_size": 27022,
+      "remote_mtime": 1789563916,
+      "downloaded_size": 27022,
+      "sha256": "c64b36b860361824477da0bbdbf35179d292a699a15f302c325105dfa7c017a8"
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921/source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/config/wheeled/deeprobotics_m20/rough_env_cfg.py",
+      "local": "server_source/rough_env_cfg.py",
+      "remote_size": 16045,
+      "remote_mtime": 1788493530,
+      "downloaded_size": 16045,
+      "sha256": "38ff27cb3863bab9b0b0509c06082eb98b6b357a5335d780eb508026bb3d8fba"
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921/source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/mdp/curriculums.py",
+      "local": "server_source/curriculums.py",
+      "remote_size": 20365,
+      "remote_mtime": 1789378286,
+      "downloaded_size": 20365,
+      "sha256": "ad40ae6e6ec86dfec28095569c5aa80f7e833d6cf2af3dd9b40798a069c8e066"
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921/source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/mdp/v11_continuous.py",
+      "local": "server_source/v11_continuous.py",
+      "remote_size": 132889,
+      "remote_mtime": 1794716216,
+      "downloaded_size": 132889,
+      "sha256": "c1daf7eb362c31603d6743e2a6a2b55e60ee2729abe429b2d11348d49e738ea3"
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921/source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/mdp/v11_landing.py",
+      "local": "server_source/v11_landing.py",
+      "remote_size": 26293,
+      "remote_mtime": 1788868524,
+      "downloaded_size": 26293,
+      "sha256": "a2a16a1a1b9d3ade5d3b6fb81f5d1cff6d4c3460711018f46bdd6c38273a8395"
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921/source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/mdp/commands.py",
+      "local": "server_source/commands.py",
+      "remote_size": 42286,
+      "remote_mtime": 1789794396,
+      "downloaded_size": 42286,
+      "sha256": "dbbad294f1f5faea9ee75ce0fe128eb8052642c7bb38a0f33ef2d3a9b0d45fec"
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921/source/rl_training/rl_training/v11_continuous_runner.py",
+      "local": "server_source/v11_continuous_runner.py",
+      "remote_size": 9641,
+      "remote_mtime": 1789777858,
+      "downloaded_size": 9641,
+      "sha256": "d426320ee57a344101d95672513b2c5d759c44633ccf92f654e0c6b1afa38945"
+    }
+  ],
+  "run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/m20_v11_6d_20260921/training/logs/rsl_rl/M20-V11-Continuous-Landing/2026-11-15_04-25-20_v11_6d_env8192_fresh_30000",
+  "checkpoints": [
+    {
+      "name": "model_2600.pt",
+      "bytes": 7878005,
+      "mtime": 1794724385
+    },
+    {
+      "name": "model_5900.pt",
+      "bytes": 7878005,
+      "mtime": 1794734076
+    },
+    {
+      "name": "model_8700.pt",
+      "bytes": 7878005,
+      "mtime": 1794742349
+    },
+    {
+      "name": "model_3800.pt",
+      "bytes": 7878005,
+      "mtime": 1794727915
+    },
+    {
+      "name": "model_10000.pt",
+      "bytes": 7878079,
+      "mtime": 1794746183
+    },
+    {
+      "name": "model_2300.pt",
+      "bytes": 7878005,
+      "mtime": 1794723514
+    },
+    {
+      "name": "model_300.pt",
+      "bytes": 7877931,
+      "mtime": 1794717638
+    },
+    {
+      "name": "model_7700.pt",
+      "bytes": 7878005,
+      "mtime": 1794739405
+    },
+    {
+      "name": "model_2400.pt",
+      "bytes": 7878005,
+      "mtime": 1794723804
+    },
+    {
+      "name": "model_9100.pt",
+      "bytes": 7878005,
+      "mtime": 1794743522
+    },
+    {
+      "name": "model_10200.pt",
+      "bytes": 7878079,
+      "mtime": 1794746788
+    },
+    {
+      "name": "model_8100.pt",
+      "bytes": 7878005,
+      "mtime": 1794740580
+    },
+    {
+      "name": "model_6400.pt",
+      "bytes": 7878005,
+      "mtime": 1794735562
+    },
+    {
+      "name": "model_5700.pt",
+      "bytes": 7878005,
+      "mtime": 1794733486
+    },
+    {
+      "name": "model_8600.pt",
+      "bytes": 7878005,
+      "mtime": 1794742055
+    },
+    {
+      "name": "model_5800.pt",
+      "bytes": 7878005,
+      "mtime": 1794733775
+    },
+    {
+      "name": "model_1300.pt",
+      "bytes": 7878005,
+      "mtime": 1794720583
+    },
+    {
+      "name": "model_5100.pt",
+      "bytes": 7878005,
+      "mtime": 1794731736
+    },
+    {
+      "name": "model_2700.pt",
+      "bytes": 7878005,
+      "mtime": 1794724676
+    },
+    {
+      "name": "model_400.pt",
+      "bytes": 7877931,
+      "mtime": 1794717931
+    },
+    {
+      "name": "model_5600.pt",
+      "bytes": 7878005,
+      "mtime": 1794733197
+    },
+    {
+      "name": "model_8400.pt",
+      "bytes": 7878005,
+      "mtime": 1794741460
+    },
+    {
+      "name": "model_8800.pt",
+      "bytes": 7878005,
+      "mtime": 1794742642
+    },
+    {
+      "name": "model_3700.pt",
+      "bytes": 7878005,
+      "mtime": 1794727612
+    },
+    {
+      "name": "model_2000.pt",
+      "bytes": 7878005,
+      "mtime": 1794722639
+    },
+    {
+      "name": "model_4300.pt",
+      "bytes": 7878005,
+      "mtime": 1794729398
+    },
+    {
+      "name": "model_6700.pt",
+      "bytes": 7878005,
+      "mtime": 1794736432
+    },
+    {
+      "name": "model_9300.pt",
+      "bytes": 7878005,
+      "mtime": 1794744113
+    },
+    {
+      "name": "model_4200.pt",
+      "bytes": 7878005,
+      "mtime": 1794729105
+    },
+    {
+      "name": "model_8300.pt",
+      "bytes": 7878005,
+      "mtime": 1794741167
+    },
+    {
+      "name": "model_700.pt",
+      "bytes": 7877931,
+      "mtime": 1794718808
+    },
+    {
+      "name": "model_9400.pt",
+      "bytes": 7878005,
+      "mtime": 1794744403
+    },
+    {
+      "name": "model_3600.pt",
+      "bytes": 7878005,
+      "mtime": 1794727308
+    },
+    {
+      "name": "model_6000.pt",
+      "bytes": 7878005,
+      "mtime": 1794734377
+    },
+    {
+      "name": "model_1100.pt",
+      "bytes": 7878005,
+      "mtime": 1794719978
+    },
+    {
+      "name": "model_3000.pt",
+      "bytes": 7878005,
+      "mtime": 1794725556
+    },
+    {
+      "name": "model_10300.pt",
+      "bytes": 7878079,
+      "mtime": 1794747090
+    },
+    {
+      "name": "model_2900.pt",
+      "bytes": 7878005,
+      "mtime": 1794725262
+    },
+    {
+      "name": "model_10100.pt",
+      "bytes": 7878079,
+      "mtime": 1794746485
+    },
+    {
+      "name": "model_9700.pt",
+      "bytes": 7878005,
+      "mtime": 1794745287
+    },
+    {
+      "name": "model_7600.pt",
+      "bytes": 7878005,
+      "mtime": 1794739113
+    },
+    {
+      "name": "model_7300.pt",
+      "bytes": 7878005,
+      "mtime": 1794738234
+    },
+    {
+      "name": "model_8200.pt",
+      "bytes": 7878005,
+      "mtime": 1794740873
+    },
+    {
+      "name": "model_9000.pt",
+      "bytes": 7878005,
+      "mtime": 1794743230
+    },
+    {
+      "name": "model_1900.pt",
+      "bytes": 7878005,
+      "mtime": 1794722347
+    },
+    {
+      "name": "model_7500.pt",
+      "bytes": 7878005,
+      "mtime": 1794738820
+    },
+    {
+      "name": "model_8000.pt",
+      "bytes": 7878005,
+      "mtime": 1794740288
+    },
+    {
+      "name": "model_5200.pt",
+      "bytes": 7878005,
+      "mtime": 1794732028
+    },
+    {
+      "name": "model_9500.pt",
+      "bytes": 7878005,
+      "mtime": 1794744695
+    },
+    {
+      "name": "model_0.pt",
+      "bytes": 7877207,
+      "mtime": 1794716763
+    },
+    {
+      "name": "model_8900.pt",
+      "bytes": 7878005,
+      "mtime": 1794742935
+    },
+    {
+      "name": "model_6100.pt",
+      "bytes": 7878005,
+      "mtime": 1794734673
+    },
+    {
+      "name": "model_6300.pt",
+      "bytes": 7878005,
+      "mtime": 1794735261
+    },
+    {
+      "name": "model_4400.pt",
+      "bytes": 7878005,
+      "mtime": 1794729691
+    },
+    {
+      "name": "model_4800.pt",
+      "bytes": 7878005,
+      "mtime": 1794730862
+    },
+    {
+      "name": "model_7100.pt",
+      "bytes": 7878005,
+      "mtime": 1794737640
+    },
+    {
+      "name": "model_1500.pt",
+      "bytes": 7878005,
+      "mtime": 1794721167
+    },
+    {
+      "name": "model_7200.pt",
+      "bytes": 7878005,
+      "mtime": 1794737941
+    },
+    {
+      "name": "model_200.pt",
+      "bytes": 7877931,
+      "mtime": 1794717344
+    },
+    {
+      "name": "model_1600.pt",
+      "bytes": 7878005,
+      "mtime": 1794721459
+    },
+    {
+      "name": "model_7400.pt",
+      "bytes": 7878005,
+      "mtime": 1794738527
+    },
+    {
+      "name": "model_2100.pt",
+      "bytes": 7878005,
+      "mtime": 1794722931
+    },
+    {
+      "name": "model_3900.pt",
+      "bytes": 7878005,
+      "mtime": 1794728211
+    },
+    {
+      "name": "model_8500.pt",
+      "bytes": 7878005,
+      "mtime": 1794741764
+    },
+    {
+      "name": "model_4100.pt",
+      "bytes": 7878005,
+      "mtime": 1794728809
+    },
+    {
+      "name": "model_3100.pt",
+      "bytes": 7878005,
+      "mtime": 1794725848
+    },
+    {
+      "name": "model_1200.pt",
+      "bytes": 7878005,
+      "mtime": 1794720284
+    },
+    {
+      "name": "model_3300.pt",
+      "bytes": 7878005,
+      "mtime": 1794726428
+    },
+    {
+      "name": "model_4500.pt",
+      "bytes": 7878005,
+      "mtime": 1794729981
+    },
+    {
+      "name": "model_2500.pt",
+      "bytes": 7878005,
+      "mtime": 1794724095
+    },
+    {
+      "name": "model_100.pt",
+      "bytes": 7877931,
+      "mtime": 1794717054
+    },
+    {
+      "name": "model_1800.pt",
+      "bytes": 7878005,
+      "mtime": 1794722042
+    },
+    {
+      "name": "model_9200.pt",
+      "bytes": 7878005,
+      "mtime": 1794743814
+    },
+    {
+      "name": "model_5500.pt",
+      "bytes": 7878005,
+      "mtime": 1794732907
+    },
+    {
+      "name": "model_6800.pt",
+      "bytes": 7878005,
+      "mtime": 1794736725
+    },
+    {
+      "name": "model_5000.pt",
+      "bytes": 7878005,
+      "mtime": 1794731445
+    },
+    {
+      "name": "model_3500.pt",
+      "bytes": 7878005,
+      "mtime": 1794727013
+    },
+    {
+      "name": "model_6600.pt",
+      "bytes": 7878005,
+      "mtime": 1794736142
+    },
+    {
+      "name": "model_1700.pt",
+      "bytes": 7878005,
+      "mtime": 1794721750
+    },
+    {
+      "name": "model_500.pt",
+      "bytes": 7877931,
+      "mtime": 1794718223
+    },
+    {
+      "name": "model_7800.pt",
+      "bytes": 7878005,
+      "mtime": 1794739701
+    },
+    {
+      "name": "model_7000.pt",
+      "bytes": 7878005,
+      "mtime": 1794737335
+    },
+    {
+      "name": "model_2800.pt",
+      "bytes": 7878005,
+      "mtime": 1794724969
+    },
+    {
+      "name": "model_9600.pt",
+      "bytes": 7878005,
+      "mtime": 1794744989
+    },
+    {
+      "name": "model_10400.pt",
+      "bytes": 7878079,
+      "mtime": 1794747385
+    },
+    {
+      "name": "model_9900.pt",
+      "bytes": 7878005,
+      "mtime": 1794745878
+    },
+    {
+      "name": "model_800.pt",
+      "bytes": 7877931,
+      "mtime": 1794719100
+    },
+    {
+      "name": "model_3200.pt",
+      "bytes": 7878005,
+      "mtime": 1794726138
+    },
+    {
+      "name": "model_5300.pt",
+      "bytes": 7878005,
+      "mtime": 1794732321
+    },
+    {
+      "name": "model_9800.pt",
+      "bytes": 7878005,
+      "mtime": 1794745578
+    },
+    {
+      "name": "model_1000.pt",
+      "bytes": 7878005,
+      "mtime": 1794719683
+    },
+    {
+      "name": "model_600.pt",
+      "bytes": 7877931,
+      "mtime": 1794718514
+    },
+    {
+      "name": "model_4900.pt",
+      "bytes": 7878005,
+      "mtime": 1794731154
+    },
+    {
+      "name": "model_6500.pt",
+      "bytes": 7878005,
+      "mtime": 1794735853
+    },
+    {
+      "name": "model_6900.pt",
+      "bytes": 7878005,
+      "mtime": 1794737027
+    },
+    {
+      "name": "model_7900.pt",
+      "bytes": 7878005,
+      "mtime": 1794739995
+    },
+    {
+      "name": "model_1400.pt",
+      "bytes": 7878005,
+      "mtime": 1794720876
+    },
+    {
+      "name": "model_6200.pt",
+      "bytes": 7878005,
+      "mtime": 1794734963
+    },
+    {
+      "name": "model_3400.pt",
+      "bytes": 7878005,
+      "mtime": 1794726719
+    },
+    {
+      "name": "model_4600.pt",
+      "bytes": 7878005,
+      "mtime": 1794730275
+    },
+    {
+      "name": "model_5400.pt",
+      "bytes": 7878005,
+      "mtime": 1794732616
+    },
+    {
+      "name": "model_4700.pt",
+      "bytes": 7878005,
+      "mtime": 1794730569
+    },
+    {
+      "name": "model_900.pt",
+      "bytes": 7877931,
+      "mtime": 1794719392
+    },
+    {
+      "name": "model_4000.pt",
+      "bytes": 7878005,
+      "mtime": 1794728505
+    },
+    {
+      "name": "model_2200.pt",
+      "bytes": 7878005,
+      "mtime": 1794723223
+    }
+  ]
+}

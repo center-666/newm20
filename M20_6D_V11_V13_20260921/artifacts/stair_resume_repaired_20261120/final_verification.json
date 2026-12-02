@@ -1,0 +1,8 @@
+{
+  "last_logged_iteration": 11413,
+  "source_checkpoint_sha256": "5f52ef680295fb718076d9f9a593ea0a5ae6d644d9a3db3579b72ed5dd3ea462",
+  "new_checkpoint_bytes": 7946498,
+  "deleted_directory_absent": true,
+  "new_event_files": 1,
+  "docker_ps": "zxmulu-m20-python-20261120-053708-397510 Up 2 minutes\n"
+}

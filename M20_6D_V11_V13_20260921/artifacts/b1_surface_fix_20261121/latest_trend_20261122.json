@@ -1,0 +1,26 @@
+{
+  "TerrainEpisodes/pyramid_stairs_inv/all_levels/quality/first_tread_hit_per_attempt": {
+    "last_step": 32894,
+    "last_time": "2026-11-22T10:24:29.582974+08:00",
+    "last_value": 0.0,
+    "last_500_max": 0.015625,
+    "nonzero_samples": 1,
+    "returned_samples": 66
+  },
+  "TerrainEpisodes/pyramid_stairs_inv/all_levels/quality/first_swing_B1_support_rate": {
+    "last_step": 32894,
+    "last_time": "2026-11-22T10:24:29.583495+08:00",
+    "last_value": 0.0,
+    "last_500_max": 0.0,
+    "nonzero_samples": 0,
+    "returned_samples": 66
+  },
+  "Train/mean_reward": {
+    "last_step": 32894,
+    "last_time": "2026-11-22T10:24:29.492829+08:00",
+    "last_value": 91.67437744140625,
+    "last_500_max": 105.07498931884766,
+    "nonzero_samples": 65,
+    "returned_samples": 65
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "run_dir": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_b1_stance_credit_resume75999_plus10000_20261126/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-26_02-48-19_stair_b1_stance_credit_resume75999_plus10000_20261126",
+  "tensorboard_alias": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/tensorboard_view/stair_b1_stance_credit_resume75999_plus10000_20261126",
+  "job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_b1_stance_credit_resume75999_plus10000_20261126",
+  "run_name": "stair_b1_stance_credit_resume75999_plus10000_20261126",
+  "source_checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_b1_stance_credit_to76000_20261125/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-25_12-18-26_stair_b1_stance_credit_to76000_20261125/model_75999.pt",
+  "checkpoint_sha256": "25eab1eb1aafe174582d9f61eeb7813f257448ff5046ab36c44e006520b947b5",
+  "planned_updates": 10000,
+  "verified_iteration": 76000,
+  "logged_target": 85999,
+  "pid": 486543
+}

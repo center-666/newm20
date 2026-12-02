@@ -1,0 +1,12 @@
+{
+  "directory": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_B1_route_gate_B2_swing_2000_resume11400_20261120_202250",
+  "model_count_removed": 5,
+  "event_count_removed": 2,
+  "tensorboard_aliases_removed": [
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/tensorboard_view/stair_B1_route_gate_B2_swing_2000_resume11400_20261120_202250"
+  ],
+  "stopped": [],
+  "current_job_preserved": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_descent_support_expanded_resume11800_20261120_20261120_211458",
+  "source_checkpoint_preserved": true,
+  "checked_beijing": "2026-11-20T21:21:05.951568+08:00"
+}

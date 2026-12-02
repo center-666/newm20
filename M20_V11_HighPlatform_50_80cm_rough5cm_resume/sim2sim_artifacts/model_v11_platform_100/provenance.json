@@ -1,0 +1,11 @@
+{
+  "task": "M20-HighPlatform-V11-Foundation-v0",
+  "iteration": 100,
+  "run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_8192_20261116_171835/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-16_09-20-23_v11_platform_fresh",
+  "bundle": "C:\\Users\\zhongxin\\shixidoc\\DeepRobotics_M20\\M20_V11_HighPlatform_50_80cm_rough5cm_resume\\sim2sim_artifacts\\model_v11_platform_100",
+  "files": {
+    "checkpoint.pt": "a265894a1014501c1df6bda78c03a061f5ac8c2bf852fb3dae484f198066e5e8",
+    "env.yaml": "b8558017093df0eb289922d3184819d75ac56cef7263fb2a815b14e281c5ae1a",
+    "agent.yaml": "eb74ed4d34fa7dc6b123f2e6dbdc22154506d99d7048c44288e17477a90ba9c3"
+  }
+}

@@ -1,0 +1,91 @@
+{"time": "2026-11-27T11:28:26.256981+08:00", "event": "scene_created", "episode": 0, "stations": [{"id": 1, "title": "平地", "terrain": "flat", "start": 1.2, "end": 6.2, "spawn_height": 0.0, "spawn_x": 0.0, "spawn_y": 5.0, "spawn_yaw": 0.0, "height": 0.08, "depth": 0.3, "steps": 6, "platform_height": null}, {"id": 2, "title": "块状起伏 ±2.5 cm", "terrain": "rough", "start": 13.2, "end": 18.2, "spawn_height": 0.0, "spawn_x": 12.0, "spawn_y": 5.0, "spawn_yaw": 0.0, "height": 0.08, "depth": 0.3, "steps": 6, "platform_height": null}, {"id": 3, "title": "固定碎石 ≤5 cm", "terrain": "gravel", "start": 25.2, "end": 30.2, "spawn_height": 0.0, "spawn_x": 24.0, "spawn_y": 5.0, "spawn_yaw": 0.0, "height": 0.08, "depth": 0.3, "steps": 6, "platform_height": null}, {"id": 4, "title": "上坡 10°", "terrain": "slope-up", "start": 1.2, "end": 4.2, "spawn_height": 0.0, "spawn_x": 0.0, "spawn_y": 0.0, "spawn_yaw": 0.0, "height": 0.08, "depth": 0.3, "steps": 6, "platform_height": null}, {"id": 5, "title": "下坡 10°", "terrain": "slope-down", "start": 13.2, "end": 16.2, "spawn_height": 0.5289809421253949, "spawn_x": 12.0, "spawn_y": 0.0, "spawn_yaw": 0.0, "height": 0.08, "depth": 0.3, "steps": 6, "platform_height": null}, {"id": 6, "title": "上楼 8 cm / 踏深 30 cm", "terrain": "stairs-up", "start": 25.2, "end": 27.0, "spawn_height": 0.0, "spawn_x": 24.0, "spawn_y": 0.0, "spawn_yaw": 0.0, "height": 0.08, "depth": 0.3, "steps": 6, "platform_height": null}, {"id": 7, "title": "下楼 8 cm / 踏深 30 cm", "terrain": "stairs-down", "start": 1.2, "end": 3.0, "spawn_height": 0.48, "spawn_x": 0.0, "spawn_y": -5.0, "spawn_yaw": 0.0, "height": 0.08, "depth": 0.3, "steps": 6, "platform_height": null}, {"id": 8, "title": "25 cm 高台", "terrain": "platform25", "start": 13.2, "end": 17.0, "spawn_height": 0.0, "spawn_x": 12.0, "spawn_y": -5.0, "spawn_yaw": 0.0, "height": 0.08, "depth": 0.3, "steps": 6, "platform_height": 0.25}, {"id": 9, "title": "30 cm 高台", "terrain": "platform30", "start": 25.2, "end": 29.0, "spawn_height": 0.0, "spawn_x": 24.0, "spawn_y": -5.0, "spawn_yaw": 0.0, "height": 0.08, "depth": 0.3, "steps": 6, "platform_height": 0.3}, {"id": 10, "title": "35 cm 高台", "terrain": "platform35", "start": 1.2, "end": 5.0, "spawn_height": 0.0, "spawn_x": 0.0, "spawn_y": -10.0, "spawn_yaw": 0.0, "height": 0.08, "depth": 0.3, "steps": 6, "platform_height": 0.35}, {"id": 11, "title": "40 cm 高台", "terrain": "platform40", "start": 13.2, "end": 17.0, "spawn_height": 0.0, "spawn_x": 12.0, "spawn_y": -10.0, "spawn_yaw": 0.0, "height": 0.08, "depth": 0.3, "steps": 6, "platform_height": 0.4}, {"id": 12, "title": "45 cm 高台", "terrain": "platform45", "start": 25.2, "end": 29.0, "spawn_height": 0.0, "spawn_x": 24.0, "spawn_y": -10.0, "spawn_yaw": 0.0, "height": 0.08, "depth": 0.3, "steps": 6, "platform_height": 0.45}, {"id": 13, "title": "50 cm 高台", "terrain": "platform50", "start": 1.2, "end": 5.0, "spawn_height": 0.0, "spawn_x": 0.0, "spawn_y": -15.0, "spawn_yaw": 0.0, "height": 0.08, "depth": 0.3, "steps": 6, "platform_height": 0.5}, {"id": 14, "title": "55 cm 高台", "terrain": "platform55", "start": 13.2, "end": 17.0, "spawn_height": 0.0, "spawn_x": 12.0, "spawn_y": -15.0, "spawn_yaw": 0.0, "height": 0.08, "depth": 0.3, "steps": 6, "platform_height": 0.55}, {"id": 15, "title": "60 cm 高台", "terrain": "platform60", "start": 25.2, "end": 29.0, "spawn_height": 0.0, "spawn_x": 24.0, "spawn_y": -15.0, "spawn_yaw": 0.0, "height": 0.08, "depth": 0.3, "steps": 6, "platform_height": 0.6}, {"id": 16, "title": "65 cm 高台", "terrain": "platform65", "start": 1.2, "end": 5.0, "spawn_height": 0.0, "spawn_x": 0.0, "spawn_y": -20.0, "spawn_yaw": 0.0, "height": 0.08, "depth": 0.3, "steps": 6, "platform_height": 0.65}, {"id": 17, "title": "70 cm 高台", "terrain": "platform70", "start": 13.2, "end": 17.0, "spawn_height": 0.0, "spawn_x": 12.0, "spawn_y": -20.0, "spawn_yaw": 0.0, "height": 0.08, "depth": 0.3, "steps": 6, "platform_height": 0.7}, {"id": 18, "title": "75 cm 高台", "terrain": "platform75", "start": 25.2, "end": 29.0, "spawn_height": 0.0, "spawn_x": 24.0, "spawn_y": -20.0, "spawn_yaw": 0.0, "height": 0.08, "depth": 0.3, "steps": 6, "platform_height": 0.75}], "policy_iteration": 89800, "bundle": "sim2sim_artifacts\\model_platform_support_89800_20261127", "checkpoint_sha256": "7e4cfa933b89e0c4bb5cb0b83180ddd328a5637e0ef7cb3fd72abd235f0d581e"}
+{"time": "2026-11-27T11:28:32.839538+08:00", "event": "reset", "episode": 1, "station": 6, "title": "上楼 8 cm / 踏深 30 cm"}
+{"time": "2026-11-27T11:28:37.893433+08:00", "event": "scene_created", "episode": 2, "stations": [{"id": 1, "title": "平地", "terrain": "flat", "start": 1.2, "end": 6.2, "spawn_height": 0.0, "spawn_x": 0.0, "spawn_y": 5.0, "spawn_yaw": 0.0, "height": 0.2, "depth": 0.3, "steps": 6, "platform_height": null}, {"id": 2, "title": "块状起伏 ±2.5 cm", "terrain": "rough", "start": 13.2, "end": 18.2, "spawn_height": 0.0, "spawn_x": 12.0, "spawn_y": 5.0, "spawn_yaw": 0.0, "height": 0.2, "depth": 0.3, "steps": 6, "platform_height": null}, {"id": 3, "title": "固定碎石 ≤5 cm", "terrain": "gravel", "start": 25.2, "end": 30.2, "spawn_height": 0.0, "spawn_x": 24.0, "spawn_y": 5.0, "spawn_yaw": 0.0, "height": 0.2, "depth": 0.3, "steps": 6, "platform_height": null}, {"id": 4, "title": "上坡 10°", "terrain": "slope-up", "start": 1.2, "end": 4.2, "spawn_height": 0.0, "spawn_x": 0.0, "spawn_y": 0.0, "spawn_yaw": 0.0, "height": 0.2, "depth": 0.3, "steps": 6, "platform_height": null}, {"id": 5, "title": "下坡 10°", "terrain": "slope-down", "start": 13.2, "end": 16.2, "spawn_height": 0.5289809421253949, "spawn_x": 12.0, "spawn_y": 0.0, "spawn_yaw": 0.0, "height": 0.2, "depth": 0.3, "steps": 6, "platform_height": null}, {"id": 6, "title": "上楼 20 cm / 踏深 30 cm", "terrain": "stairs-up", "start": 25.2, "end": 27.0, "spawn_height": 0.0, "spawn_x": 24.0, "spawn_y": 0.0, "spawn_yaw": 0.0, "height": 0.2, "depth": 0.3, "steps": 6, "platform_height": null}, {"id": 7, "title": "下楼 20 cm / 踏深 30 cm", "terrain": "stairs-down", "start": 1.2, "end": 3.0, "spawn_height": 1.2000000000000002, "spawn_x": 0.0, "spawn_y": -5.0, "spawn_yaw": 0.0, "height": 0.2, "depth": 0.3, "steps": 6, "platform_height": null}, {"id": 8, "title": "25 cm 高台", "terrain": "platform25", "start": 13.2, "end": 17.0, "spawn_height": 0.0, "spawn_x": 12.0, "spawn_y": -5.0, "spawn_yaw": 0.0, "height": 0.2, "depth": 0.3, "steps": 6, "platform_height": 0.25}, {"id": 9, "title": "30 cm 高台", "terrain": "platform30", "start": 25.2, "end": 29.0, "spawn_height": 0.0, "spawn_x": 24.0, "spawn_y": -5.0, "spawn_yaw": 0.0, "height": 0.2, "depth": 0.3, "steps": 6, "platform_height": 0.3}, {"id": 10, "title": "35 cm 高台", "terrain": "platform35", "start": 1.2, "end": 5.0, "spawn_height": 0.0, "spawn_x": 0.0, "spawn_y": -10.0, "spawn_yaw": 0.0, "height": 0.2, "depth": 0.3, "steps": 6, "platform_height": 0.35}, {"id": 11, "title": "40 cm 高台", "terrain": "platform40", "start": 13.2, "end": 17.0, "spawn_height": 0.0, "spawn_x": 12.0, "spawn_y": -10.0, "spawn_yaw": 0.0, "height": 0.2, "depth": 0.3, "steps": 6, "platform_height": 0.4}, {"id": 12, "title": "45 cm 高台", "terrain": "platform45", "start": 25.2, "end": 29.0, "spawn_height": 0.0, "spawn_x": 24.0, "spawn_y": -10.0, "spawn_yaw": 0.0, "height": 0.2, "depth": 0.3, "steps": 6, "platform_height": 0.45}, {"id": 13, "title": "50 cm 高台", "terrain": "platform50", "start": 1.2, "end": 5.0, "spawn_height": 0.0, "spawn_x": 0.0, "spawn_y": -15.0, "spawn_yaw": 0.0, "height": 0.2, "depth": 0.3, "steps": 6, "platform_height": 0.5}, {"id": 14, "title": "55 cm 高台", "terrain": "platform55", "start": 13.2, "end": 17.0, "spawn_height": 0.0, "spawn_x": 12.0, "spawn_y": -15.0, "spawn_yaw": 0.0, "height": 0.2, "depth": 0.3, "steps": 6, "platform_height": 0.55}, {"id": 15, "title": "60 cm 高台", "terrain": "platform60", "start": 25.2, "end": 29.0, "spawn_height": 0.0, "spawn_x": 24.0, "spawn_y": -15.0, "spawn_yaw": 0.0, "height": 0.2, "depth": 0.3, "steps": 6, "platform_height": 0.6}, {"id": 16, "title": "65 cm 高台", "terrain": "platform65", "start": 1.2, "end": 5.0, "spawn_height": 0.0, "spawn_x": 0.0, "spawn_y": -20.0, "spawn_yaw": 0.0, "height": 0.2, "depth": 0.3, "steps": 6, "platform_height": 0.65}, {"id": 17, "title": "70 cm 高台", "terrain": "platform70", "start": 13.2, "end": 17.0, "spawn_height": 0.0, "spawn_x": 12.0, "spawn_y": -20.0, "spawn_yaw": 0.0, "height": 0.2, "depth": 0.3, "steps": 6, "platform_height": 0.7}, {"id": 18, "title": "75 cm 高台", "terrain": "platform75", "start": 25.2, "end": 29.0, "spawn_height": 0.0, "spawn_x": 24.0, "spawn_y": -20.0, "spawn_yaw": 0.0, "height": 0.2, "depth": 0.3, "steps": 6, "platform_height": 0.75}], "policy_iteration": 89800, "bundle": "sim2sim_artifacts\\model_platform_support_89800_20261127", "checkpoint_sha256": "7e4cfa933b89e0c4bb5cb0b83180ddd328a5637e0ef7cb3fd72abd235f0d581e"}
+{"time": "2026-11-27T11:28:56.020736+08:00", "event": "control_mode", "episode": 2, "policy": true}
+{"time": "2026-11-27T11:29:14.112661+08:00", "event": "pause", "episode": 2, "paused": true}
+{"time": "2026-11-27T11:29:15.733966+08:00", "event": "reset", "episode": 3, "station": 6, "title": "上楼 20 cm / 踏深 30 cm"}
+{"time": "2026-11-27T11:29:19.591890+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:19.936623+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:20.132820+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:20.495803+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:20.864792+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:21.227163+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:21.412600+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:21.612523+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:21.968745+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:22.150307+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:22.340005+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:22.524112+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:22.727753+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:23.086350+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:23.440138+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:23.617132+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:23.801744+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:24.153047+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:24.330144+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:24.512584+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:24.683516+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:24.863111+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:25.041913+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:25.228745+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:25.412518+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:25.588229+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:25.777356+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:25.973041+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:26.349857+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:26.525109+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:26.700283+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:27.071166+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:27.429671+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:27.624781+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:27.834445+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:28.187881+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:28.385069+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:28.741145+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:28.925249+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:29.271600+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:29.450937+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:29.642266+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:29.998537+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:30.191763+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:30.399265+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:30.601449+08:00", "event": "keyboard_input", "episode": 3, "key_code": -1}
+{"time": "2026-11-27T11:29:37.771773+08:00", "event": "control_mode", "episode": 3, "policy": true}
+{"time": "2026-11-27T11:30:02.823485+08:00", "event": "pause", "episode": 3, "paused": true}
+{"time": "2026-11-27T11:30:04.861070+08:00", "event": "reset", "episode": 4, "station": 6, "title": "上楼 20 cm / 踏深 30 cm"}
+{"time": "2026-11-27T11:30:06.786328+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:07.132979+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:07.491904+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:07.901189+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:08.119457+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:08.500265+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:08.690457+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:09.061401+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:09.452305+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:09.662093+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:10.034241+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:10.425060+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:10.826490+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:11.205233+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:11.574819+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:11.773748+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:11.981139+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:12.355323+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:12.741996+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:13.113527+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:13.654459+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:13.843112+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:14.244692+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:14.462080+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:14.880152+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:19.651062+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:20.201799+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:20.607135+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:20.818465+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:21.775265+08:00", "event": "keyboard_input", "episode": 4, "key_code": -1}
+{"time": "2026-11-27T11:30:27.522829+08:00", "event": "control_mode", "episode": 4, "policy": true}
+{"time": "2026-11-27T11:30:46.373284+08:00", "event": "reset", "episode": 5, "station": 7, "title": "下楼 20 cm / 踏深 30 cm"}
+{"time": "2026-11-27T11:30:48.936245+08:00", "event": "control_mode", "episode": 5, "policy": true}
+{"time": "2026-11-27T11:31:03.138760+08:00", "event": "reset", "episode": 6, "station": 15, "title": "60 cm 高台"}
+{"time": "2026-11-27T11:31:06.307729+08:00", "event": "control_mode", "episode": 6, "policy": true}
+{"time": "2026-11-27T11:31:18.414242+08:00", "event": "closed", "episode": 6}

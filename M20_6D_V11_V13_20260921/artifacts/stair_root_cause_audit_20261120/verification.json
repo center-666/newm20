@@ -1,0 +1,9 @@
+{
+  "checked_local": "2026-11-20T12:02:39.236160+08:00",
+  "training_sources_unchanged": true,
+  "server_three_core_files_match_deployed_manifest": true,
+  "offline_stair_cases": 24,
+  "physical_simulation_started": false,
+  "training_started_or_stopped": false,
+  "diagnostic_script_sha256": "62b53edc69ca21e756e6575812399d996e299d9cd67fc6fcb0ccccfe3b831984"
+}

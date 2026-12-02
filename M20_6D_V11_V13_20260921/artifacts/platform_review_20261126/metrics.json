@@ -1,0 +1,358 @@
+{
+  "TerrainEpisodes/single_high_platform/level_08/quality/first_front_clean_proxy_given_support": {
+    "step": 80951,
+    "value": 0.703125
+  },
+  "TerrainEpisodes/single_high_platform/level_10/quality/stable_recovery_rate": {
+    "step": 80951,
+    "value": 0.59375
+  },
+  "TerrainEpisodes/single_high_platform/level_06/quality/wall_impact_events_per_episode": {
+    "step": 80951,
+    "value": 0.4375
+  },
+  "TerrainEpisodes/single_high_platform/level_07/quality/wheel_clean_ascent_proxy_rate": {
+    "step": 80951,
+    "value": 0.0
+  },
+  "TerrainEpisodes/single_high_platform/level_07/quality/first_front_clean_proxy_given_support": {
+    "step": 80951,
+    "value": 0.859375
+  },
+  "TerrainEpisodes/single_high_platform/level_08/quality/wall_impact_events_per_episode": {
+    "step": 80951,
+    "value": 0.40625
+  },
+  "TerrainEpisodes/single_high_platform/level_08/platform_success_rate": {
+    "step": 80951,
+    "value": 0.984375
+  },
+  "TerrainEpisodes/single_high_platform/all_levels/quality/wall_contact_episode_rate": {
+    "step": 80951,
+    "value": 0.296875
+  },
+  "TerrainEpisodes/single_high_platform/level_05/quality/post_top_vx_mae_mps": {
+    "step": 80951,
+    "value": 0.07623761892318726
+  },
+  "TerrainEpisodes/double_high_platform/level_07/platform_success_rate": {
+    "step": 80951,
+    "value": 0.20000000298023224
+  },
+  "TerrainEpisodes/single_high_platform/level_09/platform_success_rate": {
+    "step": 80951,
+    "value": 0.953125
+  },
+  "TerrainEpisodes/single_high_platform/level_07/platform_success_rate": {
+    "step": 80951,
+    "value": 0.9375
+  },
+  "TerrainEpisodes/single_high_platform/all_levels/platform_success_rate": {
+    "step": 80951,
+    "value": 0.953125
+  },
+  "TerrainEpisodes/single_high_platform/level_10/quality/first_front_clean_proxy_given_support": {
+    "step": 80951,
+    "value": 0.3125
+  },
+  "TerrainEpisodes/single_high_platform/level_08/quality/pose_relapse_given_stable": {
+    "step": 80951,
+    "value": 1.0
+  },
+  "TerrainEpisodes/double_high_platform/level_09/platform_success_rate": {
+    "step": 80951,
+    "value": 0.0
+  },
+  "TerrainEpisodes/single_high_platform/level_05/platform_success_rate": {
+    "step": 80951,
+    "value": 0.984375
+  },
+  "TerrainEpisodes/single_high_platform/level_10/quality/wall_contact_episode_rate": {
+    "step": 80951,
+    "value": 0.46875
+  },
+  "TerrainEpisodes/single_high_platform/level_10/platform_success_rate": {
+    "step": 80951,
+    "value": 0.9375
+  },
+  "TerrainEpisodes/single_high_platform/level_05/quality/four_support_rate": {
+    "step": 80951,
+    "value": 0.96875
+  },
+  "TerrainEpisodes/double_high_platform/level_07/window_episodes": {
+    "step": 80951,
+    "value": 10.0
+  },
+  "TerrainEpisodes/single_high_platform/level_09/quality/post_top_vx_mae_mps": {
+    "step": 80951,
+    "value": 0.07541400194168091
+  },
+  "TerrainEpisodes/double_high_platform/level_06/platform_success_rate": {
+    "step": 80951,
+    "value": 0.14814814925193787
+  },
+  "TerrainEpisodes/single_high_platform/level_07/quality/wall_contact_episode_rate": {
+    "step": 80951,
+    "value": 0.34375
+  },
+  "TerrainEpisodes/single_high_platform/level_09/quality/wall_impact_events_per_episode": {
+    "step": 80951,
+    "value": 0.40625
+  },
+  "TerrainEpisodes/single_high_platform/level_05/quality/pose_relapse_given_stable": {
+    "step": 80951,
+    "value": 1.0
+  },
+  "TerrainEpisodes/single_high_platform/level_09/quality/wall_contact_episode_rate": {
+    "step": 80951,
+    "value": 0.40625
+  },
+  "TerrainEpisodes/single_high_platform/level_05/window_episodes": {
+    "step": 80951,
+    "value": 64.0
+  },
+  "TerrainEpisodes/single_high_platform/level_07/quality/stable_recovery_rate": {
+    "step": 80951,
+    "value": 0.5
+  },
+  "TerrainEpisodes/single_high_platform/level_10/quality/wall_impact_events_per_episode": {
+    "step": 80951,
+    "value": 0.515625
+  },
+  "TerrainEpisodes/single_high_platform/level_09/quality/stable_recovery_rate": {
+    "step": 80951,
+    "value": 0.5625
+  },
+  "TerrainEpisodes/single_high_platform/level_05/quality/stable_recovery_rate": {
+    "step": 80951,
+    "value": 0.6875
+  },
+  "TerrainEpisodes/single_high_platform/all_levels/quality/first_front_clean_proxy_given_support": {
+    "step": 80951,
+    "value": 0.75
+  },
+  "TerrainEpisodes/single_high_platform/level_05/quality/first_front_clean_proxy_given_support": {
+    "step": 80951,
+    "value": 0.90625
+  },
+  "TerrainEpisodes/double_high_platform/level_05/window_episodes": {
+    "step": 80951,
+    "value": 64.0
+  },
+  "TerrainEpisodes/double_high_platform/level_09/window_episodes": {
+    "step": 80951,
+    "value": 1.0
+  },
+  "TerrainEpisodes/single_high_platform/level_07/quality/post_top_vx_mae_mps": {
+    "step": 80951,
+    "value": 0.07799127697944641
+  },
+  "TerrainEpisodes/single_high_platform/all_levels/quality/wheel_clean_ascent_proxy_rate": {
+    "step": 80951,
+    "value": 0.0
+  },
+  "TerrainEpisodes/single_high_platform/level_10/quality/pose_relapse_given_stable": {
+    "step": 80951,
+    "value": 0.9736841917037964
+  },
+  "TerrainEpisodes/single_high_platform/level_06/window_episodes": {
+    "step": 80951,
+    "value": 64.0
+  },
+  "TerrainEpisodes/single_high_platform/level_08/quality/wall_contact_episode_rate": {
+    "step": 80951,
+    "value": 0.375
+  },
+  "TerrainEpisodes/single_high_platform/level_10/window_episodes": {
+    "step": 80951,
+    "value": 64.0
+  },
+  "TerrainEpisodes/single_high_platform/all_levels/quality/wall_impact_events_per_episode": {
+    "step": 80951,
+    "value": 0.3125
+  },
+  "TerrainEpisodes/single_high_platform/level_06/quality/first_front_support_rate": {
+    "step": 80951,
+    "value": 1.0
+  },
+  "TerrainEpisodes/single_high_platform/level_06/platform_success_rate": {
+    "step": 80951,
+    "value": 0.984375
+  },
+  "TerrainEpisodes/single_high_platform/level_07/quality/first_front_support_rate": {
+    "step": 80951,
+    "value": 1.0
+  },
+  "TerrainEpisodes/double_high_platform/level_06/window_episodes": {
+    "step": 80951,
+    "value": 54.0
+  },
+  "TerrainEpisodes/single_high_platform/level_08/quality/first_front_support_rate": {
+    "step": 80951,
+    "value": 1.0
+  },
+  "TerrainEpisodes/single_high_platform/level_07/window_episodes": {
+    "step": 80951,
+    "value": 64.0
+  },
+  "TerrainEpisodes/single_high_platform/level_10/quality/first_front_support_rate": {
+    "step": 80951,
+    "value": 1.0
+  },
+  "TerrainEpisodes/single_high_platform/all_levels/quality/first_front_support_rate": {
+    "step": 80951,
+    "value": 1.0
+  },
+  "TerrainEpisodes/single_high_platform/level_06/quality/wheel_clean_ascent_proxy_rate": {
+    "step": 80951,
+    "value": 0.0
+  },
+  "TerrainEpisodes/single_high_platform/level_05/quality/wall_contact_episode_rate": {
+    "step": 80951,
+    "value": 0.3125
+  },
+  "TerrainEpisodes/single_high_platform/all_levels/quality/post_top_vx_mae_mps": {
+    "step": 80951,
+    "value": 0.07814697176218033
+  },
+  "TerrainEpisodes/double_high_platform/level_08/platform_success_rate": {
+    "step": 80951,
+    "value": 0.3333333432674408
+  },
+  "TerrainEpisodes/single_high_platform/level_07/quality/four_support_rate": {
+    "step": 80951,
+    "value": 0.859375
+  },
+  "TerrainEpisodes/single_high_platform/level_09/quality/first_front_support_rate": {
+    "step": 80951,
+    "value": 1.0
+  },
+  "TerrainEpisodes/single_high_platform/level_07/quality/wall_impact_events_per_episode": {
+    "step": 80951,
+    "value": 0.40625
+  },
+  "TerrainEpisodes/single_high_platform/all_levels/quality/pose_relapse_given_stable": {
+    "step": 80951,
+    "value": 1.0
+  },
+  "TerrainEpisodes/single_high_platform/level_05/quality/wall_impact_events_per_episode": {
+    "step": 80951,
+    "value": 0.34375
+  },
+  "TerrainEpisodes/single_high_platform/level_06/quality/stable_recovery_rate": {
+    "step": 80951,
+    "value": 0.546875
+  },
+  "TerrainEpisodes/single_high_platform/level_06/quality/wall_contact_episode_rate": {
+    "step": 80951,
+    "value": 0.40625
+  },
+  "TerrainEpisodes/single_high_platform/level_09/quality/pose_relapse_given_stable": {
+    "step": 80951,
+    "value": 1.0
+  },
+  "TerrainEpisodes/single_high_platform/level_08/quality/post_top_vx_mae_mps": {
+    "step": 80951,
+    "value": 0.07781905680894852
+  },
+  "TerrainEpisodes/single_high_platform/level_09/window_episodes": {
+    "step": 80951,
+    "value": 64.0
+  },
+  "TerrainEpisodes/single_high_platform/level_09/quality/first_front_clean_proxy_given_support": {
+    "step": 80951,
+    "value": 0.546875
+  },
+  "TerrainEpisodes/double_high_platform/all_levels/window_episodes": {
+    "step": 80951,
+    "value": 64.0
+  },
+  "TerrainEpisodes/single_high_platform/level_08/window_episodes": {
+    "step": 80951,
+    "value": 64.0
+  },
+  "TerrainEpisodes/single_high_platform/level_05/quality/wheel_clean_ascent_proxy_rate": {
+    "step": 80951,
+    "value": 0.0
+  },
+  "TerrainEpisodes/single_high_platform/level_06/quality/first_front_clean_proxy_given_support": {
+    "step": 80951,
+    "value": 0.875
+  },
+  "TerrainEpisodes/single_high_platform/level_06/quality/post_top_vx_mae_mps": {
+    "step": 80951,
+    "value": 0.07798823714256287
+  },
+  "TerrainEpisodes/double_high_platform/level_08/window_episodes": {
+    "step": 80951,
+    "value": 3.0
+  },
+  "TerrainEpisodes/single_high_platform/all_levels/window_episodes": {
+    "step": 80951,
+    "value": 64.0
+  },
+  "TerrainEpisodes/single_high_platform/level_06/quality/four_support_rate": {
+    "step": 80951,
+    "value": 0.953125
+  },
+  "TerrainEpisodes/single_high_platform/level_09/quality/four_support_rate": {
+    "step": 80951,
+    "value": 0.96875
+  },
+  "TerrainEpisodes/single_high_platform/all_levels/quality/stable_recovery_rate": {
+    "step": 80951,
+    "value": 0.703125
+  },
+  "TerrainEpisodes/single_high_platform/level_08/quality/wheel_clean_ascent_proxy_rate": {
+    "step": 80951,
+    "value": 0.0
+  },
+  "TerrainEpisodes/single_high_platform/level_09/quality/wheel_clean_ascent_proxy_rate": {
+    "step": 80951,
+    "value": 0.0
+  },
+  "TerrainEpisodes/single_high_platform/level_05/quality/first_front_support_rate": {
+    "step": 80951,
+    "value": 1.0
+  },
+  "TerrainEpisodes/single_high_platform/level_08/quality/stable_recovery_rate": {
+    "step": 80951,
+    "value": 0.5625
+  },
+  "TerrainEpisodes/single_high_platform/level_10/quality/wheel_clean_ascent_proxy_rate": {
+    "step": 80951,
+    "value": 0.0
+  },
+  "TerrainEpisodes/single_high_platform/level_10/quality/four_support_rate": {
+    "step": 80951,
+    "value": 0.953125
+  },
+  "TerrainEpisodes/single_high_platform/level_08/quality/four_support_rate": {
+    "step": 80951,
+    "value": 0.9375
+  },
+  "TerrainEpisodes/single_high_platform/level_07/quality/pose_relapse_given_stable": {
+    "step": 80951,
+    "value": 1.0
+  },
+  "TerrainEpisodes/single_high_platform/all_levels/quality/four_support_rate": {
+    "step": 80951,
+    "value": 0.953125
+  },
+  "TerrainEpisodes/double_high_platform/level_05/platform_success_rate": {
+    "step": 80951,
+    "value": 0.296875
+  },
+  "TerrainEpisodes/double_high_platform/all_levels/platform_success_rate": {
+    "step": 80951,
+    "value": 0.21875
+  },
+  "TerrainEpisodes/single_high_platform/level_06/quality/pose_relapse_given_stable": {
+    "step": 80951,
+    "value": 0.9714285731315613
+  },
+  "TerrainEpisodes/single_high_platform/level_10/quality/post_top_vx_mae_mps": {
+    "step": 80951,
+    "value": 0.07988271862268448
+  }
+}

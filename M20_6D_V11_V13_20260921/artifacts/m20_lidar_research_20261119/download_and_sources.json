@@ -1,0 +1,45 @@
+{
+  "downloaded_local": "2026-11-19T14:31:50.042323+08:00",
+  "repository": "https://github.com/iit-DLSLab/elevation_mapping_gpu_ros2.git",
+  "path": "C:\\Users\\zhongxin\\shixidoc\\DeepRobotics_M20\\elevation_mapping_gpu_ros2",
+  "branch": "develop",
+  "commit": "92f32e9620762eacb39d74f5c1d2526db76236a9",
+  "submodules": "1f129e4866dda22bed983e88547f8d5819e555e6 plane_segmentation_ros2 (heads/main)",
+  "worktree_clean": true,
+  "built": false,
+  "installed": false,
+  "official_documents": [
+    {
+      "file": "259675868.json",
+      "sha256": "d166a1d8ea9b3acd98f60766ade9b0e2c13f18f7fde0e51ab5edf4a74ae7d41d"
+    },
+    {
+      "file": "259675870.json",
+      "sha256": "79aa00e60bfc5f44bd53ca2bfc6901d8e2cdce9d093b90cc3414ecf473e679fa"
+    },
+    {
+      "file": "259675874.json",
+      "sha256": "57f2b2ec1d355b99cdc3cec687b719fb5627a2797cee5f33fc404185ca4d32ab"
+    },
+    {
+      "file": "259675875.json",
+      "sha256": "8de1ea46a0b690ef3d8739121b527ce48e1a352d99b3feec7cf3500fefc1c371"
+    },
+    {
+      "file": "259675885.json",
+      "sha256": "4cf13ce869e0a165bbfffb9eb477ef0165926ee0064f5ff11df7ca7a9e969a06"
+    },
+    {
+      "file": "259675890.json",
+      "sha256": "b77ee9a010909a93a011ca69da365ceaf093d1fa85e94499acc612db9a2d9208"
+    },
+    {
+      "file": "259675894.json",
+      "sha256": "797c8311d431bd42639a9a43e0eddeb6f543b0208b9cebe55fb1dbc90e3f300b"
+    },
+    {
+      "file": "official_navigation.json",
+      "sha256": "c8e9044e9d7cdb5c8cf6ac9bca8cd8d14b8c21d718f4b0ed0ceb54a7c8de40f8"
+    }
+  ]
+}

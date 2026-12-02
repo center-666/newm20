@@ -1,0 +1,8 @@
+{
+  "source_job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_B1_placement_load_trial500_resume11400_20261120_172159",
+  "source_run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_B1_placement_load_trial500_resume11400_20261120_172159/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-20_09-24-54_stair_B1_placement_load_trial500_resume11400_20261120_172159",
+  "checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_B1_placement_load_trial500_resume11400_20261120_172159/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-20_09-24-54_stair_B1_placement_load_trial500_resume11400_20261120_172159/model_11899.pt",
+  "iteration": 11899,
+  "bytes": 7946498,
+  "sha256": "1a25435df93e9e3ab3a5d57913fa56ce8980173d9f150a2cb674d16a102acb6e"
+}

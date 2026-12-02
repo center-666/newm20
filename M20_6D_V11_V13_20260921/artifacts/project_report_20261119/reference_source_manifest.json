@@ -1,0 +1,77 @@
+{
+  "job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411",
+  "release": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921",
+  "patch": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/stair_review_20261118_115124",
+  "source_run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-17_11-51-15_v11_platform_fresh_20261117_194852",
+  "run_name": "v11_stair_review_resume4000_20261118_115124",
+  "resume_iteration": 4000,
+  "target_iteration": 30000,
+  "remaining_iterations": 26000,
+  "num_envs": 8192,
+  "save_interval": 200,
+  "files": [
+    {
+      "path": "source/rl_training/rl_training/v11_high_platform_core.py",
+      "before_sha256": "e36896aa211e74c7ba44270f4a5c00beee51f263dab8e4b31838c637f79618ff",
+      "after_sha256": "668c6aafc534dcf6eedbf4c2be1b057933471b46cab206ec7c34494bbcabb91a"
+    },
+    {
+      "path": "source/rl_training/rl_training/v11_high_platform.py",
+      "before_sha256": "4f921b32b461a7c091562ac34b9c5a422ca4ab16f94e83e8c7a86f6517e91a96",
+      "after_sha256": "0af186e861f9b4d617340942edf1bf35b4e5b82edd5cb9c45cc5f2acfe450e44"
+    },
+    {
+      "path": "source/rl_training/rl_training/v11_high_platform_cfg.py",
+      "before_sha256": "91efb4ecff7200929798d2f51fafa8a70e9b4ae0325ac6afbf8a5ed609467448",
+      "after_sha256": "274f8a1755158daa793b21d4ba60c0b8b6214484feb5d607e47aeffb8b96f023"
+    },
+    {
+      "path": "source/rl_training/rl_training/v11_platform_transition.py",
+      "before_sha256": "470b29b9282d527d56efb5a364fc064410b6025315e3361b8d345e90799557e0",
+      "after_sha256": "7646689b8f1ca04cf23b7e2b15da493c7184cc1bd8b6c5ba799ddaab1ebe2b40"
+    },
+    {
+      "path": "source/rl_training/rl_training/v11_stair_episode_metrics.py",
+      "before_sha256": "80aed5cd5cf4637cdb2d9d10427d906085379e10a036d6d4a0ea22c19a018ac6",
+      "after_sha256": "ac2c7f0323f7714c1bc1e0f1dc02175ca3f01b6c86166c26c53024ae2ece6afc"
+    },
+    {
+      "path": "source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/mdp/v11_continuous.py",
+      "before_sha256": "4a6ba7f5a28e41a1f7bb7ac5b0a13a9c5cc1403d3bfa67299b94a77a7d422352",
+      "after_sha256": "42996b385799da77dece3cf504d549eb6644a947f6744da65060e63b0c9fa8d8"
+    },
+    {
+      "path": "source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/config/wheeled/deeprobotics_m20/v11_platform_foundation_env_cfg.py",
+      "before_sha256": "589d114d2f8a0588033fdeca65c403acf051493b8e2aaaafc3864b30fac161bc",
+      "after_sha256": "a44ee7f9680a3f27739b90f3f309a70a484cd5add69ee75b3bdb7175a7712f93"
+    },
+    {
+      "path": "scripts/tools/smoke_v11_platform_foundation.py",
+      "before_sha256": "c5dd5d3f54e9b692b62a088e08c9e97dabfb490d4e7a71c73a586b4a43f491dd",
+      "after_sha256": "38a03bd79efe2572183e86cfe7fd5321c983f4cbebe364147f3140495e2024ce"
+    },
+    {
+      "path": "scripts/tools/test_v11_single_high_platform.py",
+      "before_sha256": "445ee67f8cde4fd6adc473e59bfda52fbe25c3a23cd6bd3e64e64a3f2ab3f4d3",
+      "after_sha256": "ddd43e933ad8f74091f38d563050ee079fd00af0f6fe647389fa7074edda209e"
+    },
+    {
+      "path": "scripts/tools/test_v11_platform_transition.py",
+      "before_sha256": "e3da9cfc610c48b8dbeeac27d13f926c5a74675633274dc9b41f2c0efde99ed0",
+      "after_sha256": "2c90754216aab8de8c63411bff278dd3a322cd1c8be015d298ebd67cdd806004"
+    }
+  ],
+  "checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-17_11-51-15_v11_platform_fresh_20261117_194852/model_4000.pt",
+  "repairs": [
+    {
+      "path": "source/rl_training/rl_training/v11_high_platform.py",
+      "before_sha256": "0af186e861f9b4d617340942edf1bf35b4e5b82edd5cb9c45cc5f2acfe450e44",
+      "after_sha256": "8f31fa574374dd1fa795c394175d62396540782d67c9340490a20a03ec80298a"
+    },
+    {
+      "path": "scripts/tools/test_v11_single_high_platform.py",
+      "before_sha256": "ddd43e933ad8f74091f38d563050ee079fd00af0f6fe647389fa7074edda209e",
+      "after_sha256": "fc9ed053e844bc16a9203a9c159da2189f95a2e147d70d97feecf845bdc3166e"
+    }
+  ]
+}

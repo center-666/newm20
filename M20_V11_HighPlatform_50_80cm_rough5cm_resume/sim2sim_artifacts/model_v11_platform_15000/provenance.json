@@ -1,0 +1,24 @@
+{
+  "task": "M20-HighPlatform-V11-Foundation-v0",
+  "iteration": 15000,
+  "seed": 42,
+  "num_envs": 8192,
+  "total_iterations": 30000,
+  "resume_from_iteration": 2700,
+  "run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-16_12-36-33_global4_resume",
+  "files": {
+    "checkpoint.pt": {
+      "bytes": 7878913,
+      "sha256": "db0f368cd4cdb8f5e7e6c6b7eecb43e7014dd514af4ed7f74bcbc7f29c22c95e"
+    },
+    "env.yaml": {
+      "bytes": 85271,
+      "sha256": "274602913736b274e3561cecaf2891fecbd07647fbdfa7da269c37b646f079e8"
+    },
+    "agent.yaml": {
+      "bytes": 1083,
+      "sha256": "e1556329012e4eb119df729fecb87564fceb8398f57853ee4bb1e5ad35f14f89"
+    }
+  },
+  "source_gate": "non_platform_mean_level >= 4"
+}

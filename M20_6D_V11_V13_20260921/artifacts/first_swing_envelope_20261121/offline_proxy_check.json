@@ -1,0 +1,53 @@
+{
+  "scope": "Saved MuJoCo21200, known faces and vertical-ground-force proxy",
+  "cases": [
+    {
+      "case": "stairs-up_16cm_v0.6",
+      "detected": true,
+      "B1_events": 0,
+      "B2_events": 1,
+      "return_events": 0,
+      "height_cost_total": 0.09519613444805144
+    },
+    {
+      "case": "stairs-up_16cm_v0.9",
+      "detected": true,
+      "B1_events": 0,
+      "B2_events": 1,
+      "return_events": 0,
+      "height_cost_total": 0.11389912281185388
+    },
+    {
+      "case": "stairs-up_18cm_v0.6",
+      "detected": true,
+      "B1_events": 0,
+      "B2_events": 1,
+      "return_events": 0,
+      "height_cost_total": 0.12296771742403506
+    },
+    {
+      "case": "stairs-up_18cm_v0.9",
+      "detected": true,
+      "B1_events": 0,
+      "B2_events": 1,
+      "return_events": 0,
+      "height_cost_total": 0.09799486549571157
+    },
+    {
+      "case": "stairs-up_20cm_v0.6",
+      "detected": true,
+      "B1_events": 0,
+      "B2_events": 1,
+      "return_events": 0,
+      "height_cost_total": 0.11114263102412224
+    },
+    {
+      "case": "stairs-up_20cm_v0.9",
+      "detected": true,
+      "B1_events": 0,
+      "B2_events": 1,
+      "return_events": 0,
+      "height_cost_total": 0.105
+    }
+  ]
+}

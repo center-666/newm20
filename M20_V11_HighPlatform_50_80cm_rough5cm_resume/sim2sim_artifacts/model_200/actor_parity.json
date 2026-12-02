@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "samples": 16,
+  "max_abs_error": 7.62939453125e-06,
+  "reference": "Original server RSL-RL 5.0.1 MLPModel deterministic forward"
+}

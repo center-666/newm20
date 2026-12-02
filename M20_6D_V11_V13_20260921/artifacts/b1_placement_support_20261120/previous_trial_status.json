@@ -1,0 +1,10 @@
+{
+  "iteration": "12099/12100",
+  "checkpoints": [
+    "model_11800.pt",
+    "model_12000.pt",
+    "model_12099.pt",
+    "model_11600.pt"
+  ],
+  "docker": ""
+}

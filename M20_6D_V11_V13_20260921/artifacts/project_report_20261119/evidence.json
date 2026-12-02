@@ -1,0 +1,177 @@
+{
+  "checked_local": "2026-11-19T13:49:32.129380+08:00",
+  "run": {
+    "job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/fresh_from_zero_reapply_20261118_222356",
+    "release": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921",
+    "task": "M20-HighPlatform-V11-Foundation-v0",
+    "run_name": "v11_platform_fresh_reapply_20261118_222356",
+    "container": "zxmulu-m20-python-20261118-142432-358405",
+    "num_envs": 8192,
+    "iterations": 30000,
+    "seed": 42,
+    "resume": false,
+    "actor_dim": 63,
+    "critic_dim": 568,
+    "state": "RUNNING",
+    "started_utc": "2026-11-18T14:25:34Z",
+    "source_task": "v11_stair_review_resume4000_20261118_115124",
+    "source_root": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921/source/rl_training",
+    "source_patch": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/stair_review_reapply_20261118_221326",
+    "smoke_status": "PASS",
+    "tensorboard": {
+      "url": "http://127.0.0.1:16006/#scalars",
+      "server": "127.0.0.1:6006",
+      "run_name": "high_platform_fresh_v11_platform_fresh_reapply_20261118_222356",
+      "logdir_alias": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/tensorboard_view/high_platform_fresh_v11_platform_fresh_reapply_20261118_222356",
+      "refresh_seconds": 10
+    },
+    "run_dir": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/fresh_from_zero_reapply_20261118_222356/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-18_14-25-40_v11_platform_fresh_reapply_20261118_222356",
+    "first_checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/fresh_from_zero_reapply_20261118_222356/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-18_14-25-40_v11_platform_fresh_reapply_20261118_222356/model_0.pt",
+    "verified_at_utc": "2026-11-18T14:29:07Z",
+    "removed_previous_tensorboard_run": {
+      "run_name": "high_platform_fresh_v11_platform_fresh_20261118_190410",
+      "tensorboard_alias_removed": true,
+      "event_files_removed": 1,
+      "model_checkpoints_removed": 12,
+      "run_metadata_preserved": true,
+      "log_directory": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_8192_20261118_190410/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-18_11-05-34_v11_platform_fresh"
+    }
+  },
+  "container_state": {
+    "Status": "running",
+    "Running": true,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 422081,
+    "ExitCode": 0,
+    "Error": "",
+    "StartedAt": "2026-11-18T14:24:32.858558189Z",
+    "FinishedAt": "0001-01-01T00:00:00Z"
+  },
+  "latest_checkpoint": "model_11400.pt",
+  "records": [
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/fresh_from_zero_reapply_20261118_222356/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-18_14-25-40_v11_platform_fresh_reapply_20261118_222356/params/env.yaml",
+      "file": "env.yaml",
+      "sha256": "b091651dff0f3b5097306820b48c0f0dd685a96bba880732684a901d8dbd6d0c"
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/fresh_from_zero_reapply_20261118_222356/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-18_14-25-40_v11_platform_fresh_reapply_20261118_222356/params/agent.yaml",
+      "file": "agent.yaml",
+      "sha256": "55f1d497c3e11091fc6e64c5a274fdf3b0f498f069e60ce233aa86c0a9a23bed"
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/fresh_from_zero_reapply_20261118_222356/launch.py",
+      "file": "launch.py",
+      "sha256": "d9ae89bf803811740ca4ee35e6acceaea849e884eba272f79bef9ca9d93b576d"
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/stair_review_reapply_20261118_221326/source_manifest.json",
+      "file": "reapply_source_manifest.json",
+      "sha256": "b6edcf9ae3cd94d33852b7130fb155524105f7633b39c727d420c0ee8295cb7b"
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/stair_review_20261118_115124/source_manifest.json",
+      "file": "reference_source_manifest.json",
+      "sha256": "aab63f8b2271b6d6b5d401595e85d824109a17638659b5299a1a4daf4f34ec63"
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_8192_20261118_190410/launch.py",
+      "file": "old_190410_launch.py",
+      "sha256": "e909092975542fd0a08d61edd1108cf4df51b26205f00982465d1f55e0c60e93"
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921/source/rl_training/rl_training/v11_high_platform.py",
+      "file": "server_v11_high_platform.py",
+      "sha256": "b85cab41ee290ecd009e893c113978bcb5111fe571e61b75c0147a644c8eaeaa",
+      "local_sha256": "a50d90d6f421bfc864d68efd9bbc8b1dc485dd8efe808cf531e3d6a345de9a42",
+      "same": false
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921/source/rl_training/rl_training/v11_high_platform_core.py",
+      "file": "server_v11_high_platform_core.py",
+      "sha256": "09053f913baca84b52844ab2d17e97a1459a0a7d57fb51b80c05238ba49bcac3",
+      "local_sha256": "2b9d8538a6ea44540186b628bc4667e195493c8f7e3ab9c7a2735fe6ace852f2",
+      "same": false
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921/source/rl_training/rl_training/v11_high_platform_cfg.py",
+      "file": "server_v11_high_platform_cfg.py",
+      "sha256": "0f3d2d52f812802e125a9c97d39acdcccfcea9c5215ca39ceed2e4c28d5e4aee",
+      "local_sha256": "0303a1c6cbf6fc191ce4ed662da7481e47ce9c289348c8cba5fd0da2b61bc81c",
+      "same": false
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921/source/rl_training/rl_training/v11_platform_transition.py",
+      "file": "server_v11_platform_transition.py",
+      "sha256": "8a0111ffe03baed7a8c90cdc30f83d78f655112c4dcdd1756a59521845913884",
+      "local_sha256": "8a0111ffe03baed7a8c90cdc30f83d78f655112c4dcdd1756a59521845913884",
+      "same": true
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921/source/rl_training/rl_training/v11_platform_training_env.py",
+      "file": "server_v11_platform_training_env.py",
+      "sha256": "febd4144edb183ce09a5b1ec0da25a584757fcf099b3afc3279b628ae9641597",
+      "local_sha256": "febd4144edb183ce09a5b1ec0da25a584757fcf099b3afc3279b628ae9641597",
+      "same": true
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921/source/rl_training/rl_training/v11_stair_episode_metrics.py",
+      "file": "server_v11_stair_episode_metrics.py",
+      "sha256": "bbee796b3fc794e171a4cecfeff21f598a6887fd8c74b733a428e6c1db4bbb46",
+      "local_sha256": "bbee796b3fc794e171a4cecfeff21f598a6887fd8c74b733a428e6c1db4bbb46",
+      "same": true
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921/source/rl_training/rl_training/v11_continuous_runner.py",
+      "file": "server_v11_continuous_runner.py",
+      "sha256": "d426320ee57a344101d95672513b2c5d759c44633ccf92f654e0c6b1afa38945",
+      "local_sha256": "d426320ee57a344101d95672513b2c5d759c44633ccf92f654e0c6b1afa38945",
+      "same": true
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921/source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/mdp/v11_continuous.py",
+      "file": "server_v11_continuous.py",
+      "sha256": "c6c0062a34e4b9951548f5ff112b41059cd9955ca69ff1d68fe685efc243559c",
+      "local_sha256": "6f3493f85dc861319dfb73e440f97979481247e7dc0317ba5c71091c1dd1a8bc",
+      "same": false
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921/source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/mdp/rewards.py",
+      "file": "server_rewards.py",
+      "sha256": "9738d071b4f996928b6b75889ca1105e78c88344ce9e73a5b727b492ad009d63",
+      "local_sha256": "9738d071b4f996928b6b75889ca1105e78c88344ce9e73a5b727b492ad009d63",
+      "same": true
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921/source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/mdp/commands.py",
+      "file": "server_commands.py",
+      "sha256": "dbbad294f1f5faea9ee75ce0fe128eb8052642c7bb38a0f33ef2d3a9b0d45fec",
+      "local_sha256": "dbbad294f1f5faea9ee75ce0fe128eb8052642c7bb38a0f33ef2d3a9b0d45fec",
+      "same": true
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921/source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/mdp/curriculums.py",
+      "file": "server_curriculums.py",
+      "sha256": "ad40ae6e6ec86dfec28095569c5aa80f7e833d6cf2af3dd9b40798a069c8e066",
+      "local_sha256": "ad40ae6e6ec86dfec28095569c5aa80f7e833d6cf2af3dd9b40798a069c8e066",
+      "same": true
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921/source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/mdp/perceptive_spatial.py",
+      "file": "server_perceptive_spatial.py",
+      "sha256": "38ba267ec5d1f414d25ffea7df8c0b70cf53a70030cb17117574cfe1e5e32b50",
+      "local_sha256": "38ba267ec5d1f414d25ffea7df8c0b70cf53a70030cb17117574cfe1e5e32b50",
+      "same": true
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921/source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/config/wheeled/deeprobotics_m20/v11_platform_foundation_env_cfg.py",
+      "file": "server_v11_platform_foundation_env_cfg.py",
+      "sha256": "7b9be0e01d50193ce450da8d481f72806ad34c1e3bc8c14587a00c891f9812e6",
+      "local_sha256": "45f5c1e8894bae29f14245cc4d67857434133fa3878f334936be4dedc3a19a22",
+      "same": false
+    }
+  ]
+}

@@ -1,0 +1,422 @@
+{
+  "created_unix": 1794659295.3334422,
+  "scope": "Only enumerated old intermediate/smoke checkpoint files; preserve all logs/configs and live run",
+  "protected_current": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_12-19-28_onepolicy_8192_512_contact_fresh",
+  "preserved_models": [
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_0.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_1000.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_2000.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_3000.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_3900.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_3900.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_4000.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_5000.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_6000.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_6200.pt"
+  ],
+  "planned": [
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_100.pt",
+      "bytes": 24777562,
+      "mtime_ns": 1794633562825855281,
+      "sha256": "b5ae8b30f7d50e742648cbbd2d154495d6d395a59c655a49426ecd1355875b2b"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_1100.pt",
+      "bytes": 24777653,
+      "mtime_ns": 1794636750494801142,
+      "sha256": "dc1ac224d131cefd63dcc0fdfc8e769c4f797faa4241dac51a00c5391de16229"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_1200.pt",
+      "bytes": 24777653,
+      "mtime_ns": 1794637053719574161,
+      "sha256": "0fd135d607f660d05aadca6eed636e8f53eb6c227cc2a53e5d4c0c79a7dda8af"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_1300.pt",
+      "bytes": 24777653,
+      "mtime_ns": 1794637373192791828,
+      "sha256": "1a187127a75fbd7b25dbcb7586cdf8877696725d7aee30c76a52942393fab5e2"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_1400.pt",
+      "bytes": 24777653,
+      "mtime_ns": 1794637710477305422,
+      "sha256": "ff2605a0d6b23eeed13ab8f278bffba8a6e6eef2a32b648eb22d1abb86ef4ff9"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_1500.pt",
+      "bytes": 24777653,
+      "mtime_ns": 1794638046012605241,
+      "sha256": "f33a29130252ada041624995de80447a7a7a57e06105606b3e08dcc405543e4d"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_1600.pt",
+      "bytes": 24777653,
+      "mtime_ns": 1794638351917931646,
+      "sha256": "7ff644b088ee5ffda3f891a8bd4f483d62bc4251272a0073e1ab619150875268"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_1700.pt",
+      "bytes": 24777653,
+      "mtime_ns": 1794638656395103070,
+      "sha256": "ac7fd60ec6e9dc1270bf3dc4e0cc9669f968f94d2804986ad1c9b5e39efafa3c"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_1800.pt",
+      "bytes": 24777653,
+      "mtime_ns": 1794638968897552194,
+      "sha256": "ee3727e7c3fd88ba70970d339c756b62c278187e71840c307e31981a6623ee2d"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_1900.pt",
+      "bytes": 24777653,
+      "mtime_ns": 1794639300674397191,
+      "sha256": "187f418e741eea5025d8aabea350b9d5f4e0e6fe68cfe47aeeff6d0c41d8a700"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_200.pt",
+      "bytes": 24777562,
+      "mtime_ns": 1794633866832986924,
+      "sha256": "77c42ad9a99a7ac2cec16363c8d3a0a427c69eb1031186b88b392c009dc54605"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_2100.pt",
+      "bytes": 24777653,
+      "mtime_ns": 1794639909613391440,
+      "sha256": "e5250859d505a811f12694d43bba29b6b019d560b2c5f5b20b09257e5d107122"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_2200.pt",
+      "bytes": 24777653,
+      "mtime_ns": 1794640209668871961,
+      "sha256": "6754dee23333d3de92a3137c8675ad35b1b4ceafa0ec0c8b499a9a501aed797a"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_2300.pt",
+      "bytes": 24777653,
+      "mtime_ns": 1794640522246510776,
+      "sha256": "84977279cc9027e89088560f21b81fb6401876084b70907ed18cc06f263c7474"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_2400.pt",
+      "bytes": 24777653,
+      "mtime_ns": 1794640857722233448,
+      "sha256": "3776208c1e802f92da749be5a34b8538d082e52c7aa9065cc5a3062b18a88af4"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_2500.pt",
+      "bytes": 24777653,
+      "mtime_ns": 1794641189641155373,
+      "sha256": "d593857db4dad08f63ea4fb50b62fcf7cdb3d42314a991b9290a1695349e4039"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_2600.pt",
+      "bytes": 24777653,
+      "mtime_ns": 1794641500245197213,
+      "sha256": "4bd55918b7c3ee177f07da67df7c3247a34df1bb8c932fff3bccc5a7e6c48e16"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_2700.pt",
+      "bytes": 24777653,
+      "mtime_ns": 1794641802659212368,
+      "sha256": "c7ba4ed52cc270c83cd9af2c3100ea56d75435108044afc549991b9732328837"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_2800.pt",
+      "bytes": 24777653,
+      "mtime_ns": 1794642131106312485,
+      "sha256": "76991522407a51bed191a481a19ccbdce730bc0437e298a582d229b344473538"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_2900.pt",
+      "bytes": 24777653,
+      "mtime_ns": 1794642463922693944,
+      "sha256": "2abfa3e2d6c17398310d9fa76ad17ffeea4127f1c1198c448dde0bf72643faf1"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_300.pt",
+      "bytes": 24777562,
+      "mtime_ns": 1794634172645012163,
+      "sha256": "0aaa44bf09d0c2322c3274fe7fc9ee015e1492498653b784df2ad61785e4f61a"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_3100.pt",
+      "bytes": 24777653,
+      "mtime_ns": 1794643108330656379,
+      "sha256": "a03499950125ae58705b86e980fa62a7fd5b5382680010d92e9fcdecca0ecdf4"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_3200.pt",
+      "bytes": 24777653,
+      "mtime_ns": 1794643444707750339,
+      "sha256": "250a582f64d7069fca5a13ca4609d69e71d0ff55a1df6cc41f805c8b2e9fbac1"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_3300.pt",
+      "bytes": 24777653,
+      "mtime_ns": 1794643781653193028,
+      "sha256": "03e90262283e2057f13bc67a3839815e25e01235c114f5a1edf673a977e16e80"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_3400.pt",
+      "bytes": 24777653,
+      "mtime_ns": 1794644088423331485,
+      "sha256": "355899fc98e0270d58613532d2a2380e61933df644dd296aa4cab7c2cc39e0f4"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_3500.pt",
+      "bytes": 24777653,
+      "mtime_ns": 1794644389758680523,
+      "sha256": "9577a1e2151477dd6e40cd0698256bc5cbcc0289f7904faa57dc2cc143edabd3"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_3600.pt",
+      "bytes": 24777653,
+      "mtime_ns": 1794644692317365215,
+      "sha256": "c047a2dc92402a1393d3cc3ed0fae0d7a744582bf06725ce97f1547b4aa9f072"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_3700.pt",
+      "bytes": 24777653,
+      "mtime_ns": 1794644994948525072,
+      "sha256": "e0d80bfe55f69173240c9d96691d41d2ec9c743ef6cb7382a0e29c259fbb82d0"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_3800.pt",
+      "bytes": 24777653,
+      "mtime_ns": 1794645308479295897,
+      "sha256": "c99dbbef5b3c9ac2f8ba9ecbd5cc54710645f62b090510fd89baeb2174a20311"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_400.pt",
+      "bytes": 24777562,
+      "mtime_ns": 1794634475168734738,
+      "sha256": "e735433f4e7382d19940f0d7d984c2bfc895b46552fd42d90534c3dfc10c872a"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_500.pt",
+      "bytes": 24777562,
+      "mtime_ns": 1794634778145454905,
+      "sha256": "27cec9e90064ac007904da75caef43efead37de3b75407cc20cfe028f897f8f2"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_600.pt",
+      "bytes": 24777562,
+      "mtime_ns": 1794635104924974294,
+      "sha256": "faca8e4cf1ca1b52cf033a3a630e1742fce0924fc99f7aefb81884e5de12fc2d"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_700.pt",
+      "bytes": 24777562,
+      "mtime_ns": 1794635437151485692,
+      "sha256": "95d0ae5e442e21d0eddb608bd7792612d24d99d79a57bfd104da3a475ba0f5ab"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_800.pt",
+      "bytes": 24777562,
+      "mtime_ns": 1794635768798703757,
+      "sha256": "049906958ebed4681b5808fb72297ca5487363e3597be9f5e2f45071972f9750"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_900.pt",
+      "bytes": 24777562,
+      "mtime_ns": 1794636102294775671,
+      "sha256": "8e751dbfac3ac77ad3fc2d4e635c6d97e39c6675d694dd052b9344f24f9da6c7"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_4100.pt",
+      "bytes": 25058805,
+      "mtime_ns": 1794649823848014162,
+      "sha256": "ec9ddc01bade6efa3988b4df09e28bcd9692f8270c089f8b6bc398f4b834e069"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_4200.pt",
+      "bytes": 25058805,
+      "mtime_ns": 1794650229767362708,
+      "sha256": "acd6cbf1e216fb2253cf589de2f79499ef722f31742f2f483cc8dc28bdb5ae3d"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_4300.pt",
+      "bytes": 25058805,
+      "mtime_ns": 1794650635645803213,
+      "sha256": "26a692b2042ce13b9e9598053dc465e0f2ed025b72d48236bcca0b00416e3241"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_4400.pt",
+      "bytes": 25058805,
+      "mtime_ns": 1794651026218287091,
+      "sha256": "8767f917f658c69cd5d8470bbfd4110c8b905eb3027e35e38b0c832fbd8c0357"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_4500.pt",
+      "bytes": 25058805,
+      "mtime_ns": 1794651395447072275,
+      "sha256": "7c4f1e9048ef22345bb9d13221629fba8593de23a98abc66ca78b3e991d9cab3"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_4600.pt",
+      "bytes": 25058805,
+      "mtime_ns": 1794651777844416034,
+      "sha256": "8c32a7a8daf822e838fe8c47c2d8a8b354d3ea11135a4572c7d2bf0c87e6aa4f"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_4700.pt",
+      "bytes": 25058805,
+      "mtime_ns": 1794652175370397334,
+      "sha256": "097ca1fe4650233c88549d1f545bd21806493b7f308722a6d3e41ac1e9ce6f72"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_4800.pt",
+      "bytes": 25058805,
+      "mtime_ns": 1794652544040387822,
+      "sha256": "087fc123d7a8404e9b9ec3d1c8a2ed3fcf4aa19eb76a5c6bd360712b1da8bb19"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_4900.pt",
+      "bytes": 25058805,
+      "mtime_ns": 1794652915244696147,
+      "sha256": "da56699792dea66f64e0e7066919f4bd0d79ace2685fbab6ee9e1fc710b20290"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_5100.pt",
+      "bytes": 25058805,
+      "mtime_ns": 1794653652243210420,
+      "sha256": "b932f91ad7d906873e8848a95688a48071779a95e86ab83cdba4c844ad4754e7"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_5200.pt",
+      "bytes": 25058805,
+      "mtime_ns": 1794654020931583351,
+      "sha256": "db4dfc0329670d8469eeb700c92e631aba191adda8d8e0d880c15547b328f4d8"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_5300.pt",
+      "bytes": 25058805,
+      "mtime_ns": 1794654420819357181,
+      "sha256": "48ebf85c695c4bfc66ee1d8ca08dd0a3820b20f2e5a9ee0f9fba358ec10ce1fb"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_5400.pt",
+      "bytes": 25058805,
+      "mtime_ns": 1794654822194849394,
+      "sha256": "46fdc42e76f8109afc576d7d25118c43cb03a5fab1bb160317224b1b65aa6bc0"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_5500.pt",
+      "bytes": 25058805,
+      "mtime_ns": 1794655205784698369,
+      "sha256": "6c1fb87fc47c0c474120699eacb0ce5b9b8ee204cdd5777ae4da339e67f05fae"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_5600.pt",
+      "bytes": 25058805,
+      "mtime_ns": 1794655615678318684,
+      "sha256": "10e713c9f1309e4f343ae09e9c6464876a1c805d548a83ded3c8f04d3cc4c68c"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_5700.pt",
+      "bytes": 25058805,
+      "mtime_ns": 1794656020736269050,
+      "sha256": "89baffafdc5bdd68b47ea347ca44f04b1eb212495f9e1ae3bff4690f61f6c27d"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_5800.pt",
+      "bytes": 25058805,
+      "mtime_ns": 1794656427301671781,
+      "sha256": "4bcf66c4c455558e1cd6f9b81568ee663ccb6147fd0d61f0a8bd5450c789c7d4"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_5900.pt",
+      "bytes": 25058805,
+      "mtime_ns": 1794656826089090361,
+      "sha256": "a1edbf405ac1f240821f4e8749ac79a7ff7b6c4fa765afe96aee84361d70f7ae"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_6100.pt",
+      "bytes": 25058805,
+      "mtime_ns": 1794657625988315324,
+      "sha256": "8d20d972b4fc452af7dbedc0fbbf0f70c696b41f6c6dc1fc839801bb323249a3"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-36-31_rough5cm_resume_smoke/model_3900.pt",
+      "bytes": 24615093,
+      "mtime_ns": 1794649000175146616,
+      "sha256": "ca155cf024a3b4ec6e3b83e722b27dbeac8cdadc02b83c5aafae78ec13e3f281"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-36-31_rough5cm_resume_smoke/model_3901.pt",
+      "bytes": 24616885,
+      "mtime_ns": 1794649002736726691,
+      "sha256": "af4781ed7972817f589dd08d6389931062c347a477a210ed395979619624cb38"
+    },
+    {
+      "path": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_12-12-37_onepolicy_8192_512_contact_fresh/model_0.pt",
+      "bytes": 8366420,
+      "mtime_ns": 1794658402013003663,
+      "sha256": "ffddef824caf18e84b008f45e2ff1c7bf334aa46b8745a2deb53e231847134d5"
+    }
+  ],
+  "deleted": [
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_100.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_1100.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_1200.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_1300.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_1400.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_1500.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_1600.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_1700.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_1800.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_1900.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_200.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_2100.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_2200.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_2300.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_2400.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_2500.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_2600.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_2700.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_2800.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_2900.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_300.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_3100.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_3200.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_3300.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_3400.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_3500.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_3600.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_3700.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_3800.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_400.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_500.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_600.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_700.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_800.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_05-14-04_onepolicy_reviewed/model_900.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_4100.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_4200.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_4300.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_4400.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_4500.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_4600.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_4700.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_4800.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_4900.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_5100.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_5200.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_5300.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_5400.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_5500.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_5600.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_5700.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_5800.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_5900.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-37-07_onepolicy_rough5cm_resume/model_6100.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-36-31_rough5cm_resume_smoke/model_3900.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_09-36-31_rough5cm_resume_smoke/model_3901.pt",
+    "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_12-12-37_onepolicy_8192_512_contact_fresh/model_0.pt"
+  ],
+  "completed_unix": 1794659295.5885355,
+  "removed_bytes": 1400932729
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "path": "source/rl_training/rl_training/v11_platform_transition.py",
+    "before_sha256": "b3129f21dff001f95a9e900b60664e300e13a5fb4473845c2f9fc792c34ef0cc",
+    "after_sha256": "0baa5538745af9c9b7dd485bcd2c34559d8ea59cacd118343bec61e07bf76da6"
+  },
+  {
+    "path": "source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/config/wheeled/deeprobotics_m20/v11_platform_foundation_env_cfg.py",
+    "before_sha256": "180f77c8d9996014b9f2ab5b7512c69c9277feffed92a0c08489d095715f92a9",
+    "after_sha256": "aa37fafd95e0185ca08225da139d42cdea59924f40ce50fbbe7c89563b26e646"
+  }
+]

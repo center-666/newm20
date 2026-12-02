@@ -1,0 +1,25 @@
+{
+  "run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/fresh_from_zero_reapply_20261118_222356/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-18_14-25-40_v11_platform_fresh_reapply_20261118_222356",
+  "iteration": 12200,
+  "files": [
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/fresh_from_zero_reapply_20261118_222356/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-18_14-25-40_v11_platform_fresh_reapply_20261118_222356/model_12200.pt",
+      "local": "checkpoint.pt",
+      "sha256": "8ff231cbbf86cee8862cdda8a6b9d039ea92130d8b1cfb9f7111b063b55e1e1c",
+      "bytes": 7946434
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/fresh_from_zero_reapply_20261118_222356/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-18_14-25-40_v11_platform_fresh_reapply_20261118_222356/params/env.yaml",
+      "local": "env.yaml",
+      "sha256": "b091651dff0f3b5097306820b48c0f0dd685a96bba880732684a901d8dbd6d0c",
+      "bytes": 90916
+    },
+    {
+      "remote": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/fresh_from_zero_reapply_20261118_222356/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-18_14-25-40_v11_platform_fresh_reapply_20261118_222356/params/agent.yaml",
+      "local": "agent.yaml",
+      "sha256": "55f1d497c3e11091fc6e64c5a274fdf3b0f498f069e60ce233aa86c0a9a23bed",
+      "bytes": 1128
+    }
+  ],
+  "downloaded_at": "2026-11-19T14:46:03.053138+08:00"
+}

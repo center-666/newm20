@@ -1,0 +1,8 @@
+{
+  "run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_4096_20261114_rectfix_v3/training/logs/rsl_rl/m20_one_policy_terrain_history/2026-11-14_12-19-28_onepolicy_8192_512_contact_fresh",
+  "checkpoint": "model_200.pt",
+  "sha256": "749e0af2f8dad9417dde81dbedc683f472137b10f3860ee72caa9791311eaf8e",
+  "iteration": 271,
+  "stage": 2.0,
+  "note": "Training checkpoint, not a certified locomotion policy"
+}

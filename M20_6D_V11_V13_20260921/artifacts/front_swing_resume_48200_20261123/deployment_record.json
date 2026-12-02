@@ -1,0 +1,38 @@
+{
+  "run_name": "stair_B1_alternating_swing_resume48200_to60000_20261123_114915",
+  "state": "RUNNING",
+  "job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_B1_alternating_swing_resume48200_to60000_20261123_114915",
+  "release": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921",
+  "task": "M20-HighPlatform-V11-Foundation-v0",
+  "source_checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/b1_entry_50_40_30_resume33200_20261122_105119/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-22_02-58-44_b1_entry_50_40_30_resume33200_20261122_105119/model_48200.pt",
+  "independent_resume_checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_B1_alternating_swing_resume48200_to60000_20261123_114915/logs/rsl_rl/M20-V11-Platform-Foundation/resume_source/model_48200.pt",
+  "checkpoint_sha256": "7ebc0ad773f7e275c61233dc52b2f5a476de50c608b30906799c13b48d8e1599",
+  "resume_iteration": 48200,
+  "target_iteration": 60000,
+  "planned_updates": 11800,
+  "num_envs": 8192,
+  "seed": 42,
+  "actor_dim": 63,
+  "critic_dim": 568,
+  "container": "zxmulu-m20-python-20261123-115000-swing48200",
+  "run_dir": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_B1_alternating_swing_resume48200_to60000_20261123_114915/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-23_03-56-00_stair_B1_alternating_swing_resume48200_to60000_20261123_114915",
+  "tensorboard": {
+    "server_logdir": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/tensorboard_view",
+    "alias": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/tensorboard_view/stair_B1_alternating_swing_resume48200_to60000_20261123_114915",
+    "url": "http://127.0.0.1:16006/#scalars",
+    "run_list_verified": true,
+    "swing_order_tag_verified": "Episode_Reward/transition_front_swing_order"
+  },
+  "validation": {
+    "front_swing_order_unit_tests": "4 passed",
+    "foundation_isaac_smoke": "PASS",
+    "foundation_smoke_steps": 32,
+    "resume_config_loaded": true,
+    "last_observed_iteration": 48224
+  },
+  "source_sha256": {
+    "source/rl_training/rl_training/v11_platform_transition.py": "a6360c04c86377f3736f1e65899604608755baf2062fed8dfcf8b419f40b1891",
+    "source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/mdp/v11_continuous.py": "4fcb2fb4d97064e3444054d5ed9a4676dd1b9fe04095c0394e858c669c96ad99",
+    "source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/config/wheeled/deeprobotics_m20/v11_platform_foundation_env_cfg.py": "b1542b5e911999bdecd54a430c5d328a2d31c26f9d00788f875c90306d8bc1ee"
+  }
+}

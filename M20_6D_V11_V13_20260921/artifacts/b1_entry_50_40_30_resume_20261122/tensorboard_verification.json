@@ -1,0 +1,31 @@
+{
+  "run": "b1_entry_50_40_30_resume33200_20261122_105119",
+  "tag_count": 554,
+  "values": {
+    "B1Course/active_envs": [
+      1795316491.7215037,
+      33219,
+      492.0
+    ],
+    "B1Course/stage_50cm/env_fraction": [
+      1795316491.7224588,
+      33219,
+      1.0
+    ],
+    "B1Course/stage_40cm/env_fraction": [
+      1795316491.723014,
+      33219,
+      0.0
+    ],
+    "B1Course/stage_30cm/env_fraction": [
+      1795316491.7234442,
+      33219,
+      0.0
+    ],
+    "Train/mean_reward": [
+      1795316491.7267723,
+      33219,
+      59.07668685913086
+    ]
+  }
+}

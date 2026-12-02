@@ -1,0 +1,6 @@
+{
+  "remote_sha256": "131f7c43e15601c0180ddf1cd7961f429063ed763c4ce71f09b7d4d7457945ed",
+  "bypass_clears_pending": true,
+  "iteration": "21444/30000",
+  "local_before_sha256": "131f7c43e15601c0180ddf1cd7961f429063ed763c4ce71f09b7d4d7457945ed"
+}

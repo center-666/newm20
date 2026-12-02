@@ -1,0 +1,1037 @@
+{
+  "scope": "Recorded paired traces; conditional bypass probe is not an Isaac reward replay",
+  "results": [
+    {
+      "iteration": 8600,
+      "case": "stairs-up_16cm_v0.6",
+      "first_actor_valid_time_s": 0.3200000000000002,
+      "first_actor_physical_id": 1,
+      "actor_slot1_id_at_first_fl_landing": 1,
+      "pre_fl_non_b1_samples": 0,
+      "first_fl_landing_time_s": 1.9799999999999798,
+      "first_fr_landing_time_s": 2.5199999999999685,
+      "first_front_landings": {
+        "fl": {
+          "time_s": 1.9799999999999798,
+          "wheel": "fl",
+          "previous": 0,
+          "tread": 2
+        },
+        "fr": {
+          "time_s": 2.5199999999999685,
+          "wheel": "fr",
+          "previous": 0,
+          "tread": 3
+        }
+      },
+      "front_B1_loaded_samples": 0,
+      "first_fl_pass_B1_window_bottom_above_B1_m": [
+        0.1880814719175621,
+        0.20873086437205104
+      ],
+      "conditional_bypass_event_times_s": [
+        1.9799999999999798
+      ],
+      "actor_slot1_switches": [
+        {
+          "time_s": 0.02,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 0.3200000000000002,
+          "slot1_physical_id": 1
+        },
+        {
+          "time_s": 2.599999999999967,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 2.7599999999999634,
+          "slot1_physical_id": 2
+        },
+        {
+          "time_s": 3.159999999999955,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 3.3199999999999514,
+          "slot1_physical_id": 3
+        },
+        {
+          "time_s": 3.759999999999942,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 3.939999999999938,
+          "slot1_physical_id": 4
+        },
+        {
+          "time_s": 4.379999999999929,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 4.539999999999925,
+          "slot1_physical_id": 5
+        },
+        {
+          "time_s": 4.859999999999919,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 4.999999999999916,
+          "slot1_physical_id": 6
+        },
+        {
+          "time_s": 5.339999999999908,
+          "slot1_physical_id": 0
+        }
+      ]
+    },
+    {
+      "iteration": 8600,
+      "case": "stairs-up_16cm_v0.9",
+      "first_actor_valid_time_s": 0.2600000000000001,
+      "first_actor_physical_id": 1,
+      "actor_slot1_id_at_first_fl_landing": 1,
+      "pre_fl_non_b1_samples": 0,
+      "first_fl_landing_time_s": 1.219999999999996,
+      "first_fr_landing_time_s": 1.6799999999999862,
+      "first_front_landings": {
+        "fl": {
+          "time_s": 1.219999999999996,
+          "wheel": "fl",
+          "previous": 0,
+          "tread": 2
+        },
+        "fr": {
+          "time_s": 1.6799999999999862,
+          "wheel": "fr",
+          "previous": 0,
+          "tread": 3
+        }
+      },
+      "front_B1_loaded_samples": 0,
+      "first_fl_pass_B1_window_bottom_above_B1_m": [
+        0.15339938825825997,
+        0.1842139711116292
+      ],
+      "conditional_bypass_event_times_s": [
+        1.219999999999996
+      ],
+      "actor_slot1_switches": [
+        {
+          "time_s": 0.02,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 0.2600000000000001,
+          "slot1_physical_id": 1
+        },
+        {
+          "time_s": 1.7599999999999845,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 1.8399999999999828,
+          "slot1_physical_id": 2
+        },
+        {
+          "time_s": 2.1399999999999766,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 2.2399999999999745,
+          "slot1_physical_id": 3
+        },
+        {
+          "time_s": 2.5599999999999676,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 2.6599999999999655,
+          "slot1_physical_id": 4
+        },
+        {
+          "time_s": 2.959999999999959,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 3.059999999999957,
+          "slot1_physical_id": 5
+        },
+        {
+          "time_s": 3.299999999999952,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 3.37999999999995,
+          "slot1_physical_id": 6
+        },
+        {
+          "time_s": 3.6399999999999446,
+          "slot1_physical_id": 0
+        }
+      ]
+    },
+    {
+      "iteration": 8600,
+      "case": "stairs-up_18cm_v0.6",
+      "first_actor_valid_time_s": 0.3200000000000002,
+      "first_actor_physical_id": 1,
+      "actor_slot1_id_at_first_fl_landing": 1,
+      "pre_fl_non_b1_samples": 0,
+      "first_fl_landing_time_s": 1.879999999999982,
+      "first_fr_landing_time_s": 2.43999999999997,
+      "first_front_landings": {
+        "fl": {
+          "time_s": 1.879999999999982,
+          "wheel": "fl",
+          "previous": 0,
+          "tread": 2
+        },
+        "fr": {
+          "time_s": 2.43999999999997,
+          "wheel": "fr",
+          "previous": 0,
+          "tread": 3
+        }
+      },
+      "front_B1_loaded_samples": 0,
+      "first_fl_pass_B1_window_bottom_above_B1_m": [
+        0.16307785065771313,
+        0.18566368829756602
+      ],
+      "conditional_bypass_event_times_s": [
+        1.879999999999982
+      ],
+      "actor_slot1_switches": [
+        {
+          "time_s": 0.02,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 0.3200000000000002,
+          "slot1_physical_id": 1
+        },
+        {
+          "time_s": 2.579999999999967,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 2.7199999999999642,
+          "slot1_physical_id": 2
+        },
+        {
+          "time_s": 3.099999999999956,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 3.299999999999952,
+          "slot1_physical_id": 3
+        },
+        {
+          "time_s": 3.6999999999999433,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 3.899999999999939,
+          "slot1_physical_id": 4
+        },
+        {
+          "time_s": 4.31999999999993,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 4.499999999999926,
+          "slot1_physical_id": 5
+        },
+        {
+          "time_s": 4.8199999999999195,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 4.979999999999916,
+          "slot1_physical_id": 6
+        },
+        {
+          "time_s": 5.299999999999909,
+          "slot1_physical_id": 0
+        }
+      ]
+    },
+    {
+      "iteration": 8600,
+      "case": "stairs-up_18cm_v0.9",
+      "first_actor_valid_time_s": 0.2600000000000001,
+      "first_actor_physical_id": 1,
+      "actor_slot1_id_at_first_fl_landing": 1,
+      "pre_fl_non_b1_samples": 0,
+      "first_fl_landing_time_s": 0.9800000000000008,
+      "first_fr_landing_time_s": 1.4399999999999913,
+      "first_front_landings": {
+        "fl": {
+          "time_s": 0.9800000000000008,
+          "wheel": "fl",
+          "previous": 0,
+          "tread": 2
+        },
+        "fr": {
+          "time_s": 1.4399999999999913,
+          "wheel": "fr",
+          "previous": 0,
+          "tread": 3
+        }
+      },
+      "front_B1_loaded_samples": 0,
+      "first_fl_pass_B1_window_bottom_above_B1_m": [
+        0.23374400500970222,
+        0.24450948215504437
+      ],
+      "conditional_bypass_event_times_s": [
+        0.9800000000000008
+      ],
+      "actor_slot1_switches": [
+        {
+          "time_s": 0.02,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 0.2600000000000001,
+          "slot1_physical_id": 1
+        },
+        {
+          "time_s": 1.5799999999999883,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 1.7199999999999853,
+          "slot1_physical_id": 2
+        },
+        {
+          "time_s": 2.019999999999979,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 2.1399999999999766,
+          "slot1_physical_id": 3
+        },
+        {
+          "time_s": 2.4599999999999698,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 2.579999999999967,
+          "slot1_physical_id": 4
+        },
+        {
+          "time_s": 2.8999999999999604,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 2.9999999999999583,
+          "slot1_physical_id": 5
+        },
+        {
+          "time_s": 3.239999999999953,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 3.339999999999951,
+          "slot1_physical_id": 6
+        },
+        {
+          "time_s": 3.5999999999999455,
+          "slot1_physical_id": 0
+        }
+      ]
+    },
+    {
+      "iteration": 8600,
+      "case": "stairs-up_20cm_v0.6",
+      "first_actor_valid_time_s": 0.3200000000000002,
+      "first_actor_physical_id": 1,
+      "actor_slot1_id_at_first_fl_landing": 1,
+      "pre_fl_non_b1_samples": 0,
+      "first_fl_landing_time_s": 1.5199999999999896,
+      "first_fr_landing_time_s": 2.019999999999979,
+      "first_front_landings": {
+        "fl": {
+          "time_s": 1.5199999999999896,
+          "wheel": "fl",
+          "previous": 0,
+          "tread": 2
+        },
+        "fr": {
+          "time_s": 2.019999999999979,
+          "wheel": "fr",
+          "previous": 0,
+          "tread": 3
+        }
+      },
+      "front_B1_loaded_samples": 0,
+      "first_fl_pass_B1_window_bottom_above_B1_m": [
+        0.1868828808217538,
+        0.19380403089560666
+      ],
+      "conditional_bypass_event_times_s": [
+        1.5199999999999896
+      ],
+      "actor_slot1_switches": [
+        {
+          "time_s": 0.02,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 0.3200000000000002,
+          "slot1_physical_id": 1
+        },
+        {
+          "time_s": 2.259999999999974,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 2.4199999999999706,
+          "slot1_physical_id": 2
+        },
+        {
+          "time_s": 2.819999999999962,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 2.9999999999999583,
+          "slot1_physical_id": 3
+        },
+        {
+          "time_s": 3.439999999999949,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 3.6399999999999446,
+          "slot1_physical_id": 4
+        },
+        {
+          "time_s": 4.059999999999936,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 4.239999999999932,
+          "slot1_physical_id": 5
+        },
+        {
+          "time_s": 4.559999999999925,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 4.719999999999922,
+          "slot1_physical_id": 6
+        },
+        {
+          "time_s": 5.059999999999914,
+          "slot1_physical_id": 0
+        }
+      ]
+    },
+    {
+      "iteration": 8600,
+      "case": "stairs-up_20cm_v0.9",
+      "first_actor_valid_time_s": 0.2600000000000001,
+      "first_actor_physical_id": 1,
+      "actor_slot1_id_at_first_fl_landing": 1,
+      "pre_fl_non_b1_samples": 0,
+      "first_fl_landing_time_s": 0.8800000000000007,
+      "first_fr_landing_time_s": 1.2599999999999951,
+      "first_front_landings": {
+        "fl": {
+          "time_s": 0.8800000000000007,
+          "wheel": "fl",
+          "previous": 0,
+          "tread": 2
+        },
+        "fr": {
+          "time_s": 1.2599999999999951,
+          "wheel": "fr",
+          "previous": 0,
+          "tread": 3
+        }
+      },
+      "front_B1_loaded_samples": 0,
+      "first_fl_pass_B1_window_bottom_above_B1_m": [
+        0.2397652611874837,
+        0.2641872978917395
+      ],
+      "conditional_bypass_event_times_s": [
+        0.8800000000000007
+      ],
+      "actor_slot1_switches": [
+        {
+          "time_s": 0.02,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 0.2600000000000001,
+          "slot1_physical_id": 1
+        },
+        {
+          "time_s": 1.4799999999999904,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 1.5999999999999879,
+          "slot1_physical_id": 2
+        },
+        {
+          "time_s": 1.8599999999999823,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 2.019999999999979,
+          "slot1_physical_id": 3
+        },
+        {
+          "time_s": 2.3199999999999728,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 2.43999999999997,
+          "slot1_physical_id": 4
+        },
+        {
+          "time_s": 2.7599999999999634,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 2.8599999999999612,
+          "slot1_physical_id": 5
+        },
+        {
+          "time_s": 3.1199999999999557,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 3.2199999999999536,
+          "slot1_physical_id": 6
+        },
+        {
+          "time_s": 3.479999999999948,
+          "slot1_physical_id": 0
+        }
+      ]
+    },
+    {
+      "iteration": 10200,
+      "case": "stairs-up_16cm_v0.6",
+      "first_actor_valid_time_s": 0.3400000000000002,
+      "first_actor_physical_id": 1,
+      "actor_slot1_id_at_first_fl_landing": 1,
+      "pre_fl_non_b1_samples": 0,
+      "first_fl_landing_time_s": 2.0599999999999783,
+      "first_fr_landing_time_s": 2.539999999999968,
+      "first_front_landings": {
+        "fl": {
+          "time_s": 2.0599999999999783,
+          "wheel": "fl",
+          "previous": 0,
+          "tread": 2
+        },
+        "fr": {
+          "time_s": 2.539999999999968,
+          "wheel": "fr",
+          "previous": 0,
+          "tread": 3
+        }
+      },
+      "front_B1_loaded_samples": 0,
+      "first_fl_pass_B1_window_bottom_above_B1_m": [
+        0.0973285221041347,
+        0.1279115976728337
+      ],
+      "conditional_bypass_event_times_s": [
+        2.0599999999999783
+      ],
+      "actor_slot1_switches": [
+        {
+          "time_s": 0.02,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 0.3400000000000002,
+          "slot1_physical_id": 1
+        },
+        {
+          "time_s": 2.779999999999963,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 2.9799999999999587,
+          "slot1_physical_id": 2
+        },
+        {
+          "time_s": 3.339999999999951,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 3.4999999999999476,
+          "slot1_physical_id": 3
+        },
+        {
+          "time_s": 3.899999999999939,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 4.059999999999936,
+          "slot1_physical_id": 4
+        },
+        {
+          "time_s": 4.459999999999927,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 4.619999999999924,
+          "slot1_physical_id": 5
+        },
+        {
+          "time_s": 4.9599999999999165,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 5.0999999999999135,
+          "slot1_physical_id": 6
+        },
+        {
+          "time_s": 5.439999999999906,
+          "slot1_physical_id": 0
+        }
+      ]
+    },
+    {
+      "iteration": 10200,
+      "case": "stairs-up_16cm_v0.9",
+      "first_actor_valid_time_s": 0.28000000000000014,
+      "first_actor_physical_id": 1,
+      "actor_slot1_id_at_first_fl_landing": 1,
+      "pre_fl_non_b1_samples": 0,
+      "first_fl_landing_time_s": 1.3199999999999938,
+      "first_fr_landing_time_s": 1.6999999999999857,
+      "first_front_landings": {
+        "fl": {
+          "time_s": 1.3199999999999938,
+          "wheel": "fl",
+          "previous": 0,
+          "tread": 2
+        },
+        "fr": {
+          "time_s": 1.6999999999999857,
+          "wheel": "fr",
+          "previous": 0,
+          "tread": 3
+        }
+      },
+      "front_B1_loaded_samples": 0,
+      "first_fl_pass_B1_window_bottom_above_B1_m": [
+        0.16175106694585842,
+        0.19616339221986337
+      ],
+      "conditional_bypass_event_times_s": [
+        1.3199999999999938
+      ],
+      "actor_slot1_switches": [
+        {
+          "time_s": 0.02,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 0.28000000000000014,
+          "slot1_physical_id": 1
+        },
+        {
+          "time_s": 1.8199999999999832,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 1.919999999999981,
+          "slot1_physical_id": 2
+        },
+        {
+          "time_s": 2.1799999999999757,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 2.2799999999999736,
+          "slot1_physical_id": 3
+        },
+        {
+          "time_s": 2.5599999999999676,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 2.6599999999999655,
+          "slot1_physical_id": 4
+        },
+        {
+          "time_s": 2.9399999999999595,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 3.0399999999999574,
+          "slot1_physical_id": 5
+        },
+        {
+          "time_s": 3.2799999999999523,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 3.37999999999995,
+          "slot1_physical_id": 6
+        },
+        {
+          "time_s": 3.659999999999944,
+          "slot1_physical_id": 0
+        }
+      ]
+    },
+    {
+      "iteration": 10200,
+      "case": "stairs-up_18cm_v0.6",
+      "first_actor_valid_time_s": 0.3400000000000002,
+      "first_actor_physical_id": 1,
+      "actor_slot1_id_at_first_fl_landing": 1,
+      "pre_fl_non_b1_samples": 0,
+      "first_fl_landing_time_s": 2.119999999999977,
+      "first_fr_landing_time_s": 2.5599999999999676,
+      "first_front_landings": {
+        "fl": {
+          "time_s": 2.119999999999977,
+          "wheel": "fl",
+          "previous": 0,
+          "tread": 2
+        },
+        "fr": {
+          "time_s": 2.5599999999999676,
+          "wheel": "fr",
+          "previous": 0,
+          "tread": 3
+        }
+      },
+      "front_B1_loaded_samples": 0,
+      "first_fl_pass_B1_window_bottom_above_B1_m": [
+        0.11484639847447758,
+        0.1442400300933951
+      ],
+      "conditional_bypass_event_times_s": [
+        2.119999999999977
+      ],
+      "actor_slot1_switches": [
+        {
+          "time_s": 0.02,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 0.3400000000000002,
+          "slot1_physical_id": 1
+        },
+        {
+          "time_s": 2.8399999999999617,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 2.9999999999999583,
+          "slot1_physical_id": 2
+        },
+        {
+          "time_s": 3.339999999999951,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 3.4999999999999476,
+          "slot1_physical_id": 3
+        },
+        {
+          "time_s": 3.899999999999939,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 4.059999999999936,
+          "slot1_physical_id": 4
+        },
+        {
+          "time_s": 4.459999999999927,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 4.619999999999924,
+          "slot1_physical_id": 5
+        },
+        {
+          "time_s": 4.979999999999916,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 5.0999999999999135,
+          "slot1_physical_id": 6
+        },
+        {
+          "time_s": 5.439999999999906,
+          "slot1_physical_id": 0
+        }
+      ]
+    },
+    {
+      "iteration": 10200,
+      "case": "stairs-up_18cm_v0.9",
+      "first_actor_valid_time_s": 0.28000000000000014,
+      "first_actor_physical_id": 1,
+      "actor_slot1_id_at_first_fl_landing": 1,
+      "pre_fl_non_b1_samples": 0,
+      "first_fl_landing_time_s": 1.3199999999999938,
+      "first_fr_landing_time_s": 1.6999999999999857,
+      "first_front_landings": {
+        "fl": {
+          "time_s": 1.3199999999999938,
+          "wheel": "fl",
+          "previous": 0,
+          "tread": 2
+        },
+        "fr": {
+          "time_s": 1.6999999999999857,
+          "wheel": "fr",
+          "previous": 0,
+          "tread": 3
+        }
+      },
+      "front_B1_loaded_samples": 0,
+      "first_fl_pass_B1_window_bottom_above_B1_m": [
+        0.15799274026264148,
+        0.1968487256379931
+      ],
+      "conditional_bypass_event_times_s": [
+        1.3199999999999938
+      ],
+      "actor_slot1_switches": [
+        {
+          "time_s": 0.02,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 0.28000000000000014,
+          "slot1_physical_id": 1
+        },
+        {
+          "time_s": 1.8399999999999828,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 1.9399999999999806,
+          "slot1_physical_id": 2
+        },
+        {
+          "time_s": 2.1999999999999753,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 2.299999999999973,
+          "slot1_physical_id": 3
+        },
+        {
+          "time_s": 2.5599999999999676,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 2.6599999999999655,
+          "slot1_physical_id": 4
+        },
+        {
+          "time_s": 2.959999999999959,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 3.0399999999999574,
+          "slot1_physical_id": 5
+        },
+        {
+          "time_s": 3.3199999999999514,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 3.3999999999999497,
+          "slot1_physical_id": 6
+        },
+        {
+          "time_s": 3.6799999999999438,
+          "slot1_physical_id": 0
+        }
+      ]
+    },
+    {
+      "iteration": 10200,
+      "case": "stairs-up_20cm_v0.6",
+      "first_actor_valid_time_s": 0.3400000000000002,
+      "first_actor_physical_id": 1,
+      "actor_slot1_id_at_first_fl_landing": 1,
+      "pre_fl_non_b1_samples": 0,
+      "first_fl_landing_time_s": 2.0999999999999774,
+      "first_fr_landing_time_s": 2.5599999999999676,
+      "first_front_landings": {
+        "fl": {
+          "time_s": 2.0999999999999774,
+          "wheel": "fl",
+          "previous": 0,
+          "tread": 2
+        },
+        "fr": {
+          "time_s": 2.5599999999999676,
+          "wheel": "fr",
+          "previous": 0,
+          "tread": 3
+        }
+      },
+      "front_B1_loaded_samples": 0,
+      "first_fl_pass_B1_window_bottom_above_B1_m": [
+        0.14638170388318178,
+        0.1771191608500921
+      ],
+      "conditional_bypass_event_times_s": [
+        2.0999999999999774
+      ],
+      "actor_slot1_switches": [
+        {
+          "time_s": 0.02,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 0.3400000000000002,
+          "slot1_physical_id": 1
+        },
+        {
+          "time_s": 2.879999999999961,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 3.019999999999958,
+          "slot1_physical_id": 2
+        },
+        {
+          "time_s": 3.37999999999995,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 3.5399999999999467,
+          "slot1_physical_id": 3
+        },
+        {
+          "time_s": 3.939999999999938,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 4.099999999999935,
+          "slot1_physical_id": 4
+        },
+        {
+          "time_s": 4.499999999999926,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 4.659999999999923,
+          "slot1_physical_id": 5
+        },
+        {
+          "time_s": 5.019999999999915,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 5.139999999999913,
+          "slot1_physical_id": 6
+        },
+        {
+          "time_s": 5.479999999999905,
+          "slot1_physical_id": 0
+        }
+      ]
+    },
+    {
+      "iteration": 10200,
+      "case": "stairs-up_20cm_v0.9",
+      "first_actor_valid_time_s": 0.28000000000000014,
+      "first_actor_physical_id": 1,
+      "actor_slot1_id_at_first_fl_landing": 1,
+      "pre_fl_non_b1_samples": 0,
+      "first_fl_landing_time_s": 1.2999999999999943,
+      "first_fr_landing_time_s": 1.6799999999999862,
+      "first_front_landings": {
+        "fl": {
+          "time_s": 1.2999999999999943,
+          "wheel": "fl",
+          "previous": 0,
+          "tread": 2
+        },
+        "fr": {
+          "time_s": 1.6799999999999862,
+          "wheel": "fr",
+          "previous": 0,
+          "tread": 3
+        }
+      },
+      "front_B1_loaded_samples": 0,
+      "first_fl_pass_B1_window_bottom_above_B1_m": [
+        0.19669882840562752,
+        0.22690379195205096
+      ],
+      "conditional_bypass_event_times_s": [
+        1.2999999999999943
+      ],
+      "actor_slot1_switches": [
+        {
+          "time_s": 0.02,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 0.28000000000000014,
+          "slot1_physical_id": 1
+        },
+        {
+          "time_s": 1.8399999999999828,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 1.9399999999999806,
+          "slot1_physical_id": 2
+        },
+        {
+          "time_s": 2.1999999999999753,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 2.299999999999973,
+          "slot1_physical_id": 3
+        },
+        {
+          "time_s": 2.599999999999967,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 2.6999999999999647,
+          "slot1_physical_id": 4
+        },
+        {
+          "time_s": 2.959999999999959,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 3.0799999999999566,
+          "slot1_physical_id": 5
+        },
+        {
+          "time_s": 3.339999999999951,
+          "slot1_physical_id": 0
+        },
+        {
+          "time_s": 3.439999999999949,
+          "slot1_physical_id": 6
+        },
+        {
+          "time_s": 3.719999999999943,
+          "slot1_physical_id": 0
+        }
+      ]
+    }
+  ]
+}

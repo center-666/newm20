@@ -1,0 +1,21 @@
+{
+  "state": "PAUSED",
+  "station": 3,
+  "policy": true,
+  "time_s": 13.62000000000073,
+  "command": [
+    1.0,
+    0.0,
+    0.0
+  ],
+  "perception_6d": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "control_steps": 681,
+  "updated_unix": 1795686262.560987
+}

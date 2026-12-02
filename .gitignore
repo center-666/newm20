@@ -1,0 +1,44 @@
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Local Python environments and caches
+**/.venv/
+**/venv/
+**/.verify-venv/
+**/__pycache__/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.tox/
+
+# Generated training and simulation output
+**/runs/
+**/logs/
+**/events.out.tfevents.*
+**/events.out.tfevents.*
+**/recordings/
+**/outputs/
+**/eval_outputs/
+**/wandb/
+**/videos/
+
+# Compressed project snapshots may bundle checkpoints
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.partial*
+
+# Captured sensor datasets
+*.bag
+*.db3
+*.mcap
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+**/.idea/
+**/.vscode/

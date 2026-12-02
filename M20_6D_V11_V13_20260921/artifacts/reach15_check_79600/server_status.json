@@ -1,0 +1,31 @@
+{
+  "iterations": [
+    [
+      "79675",
+      "85999"
+    ]
+  ],
+  "containers": [
+    {
+      "name": "/zxmulu-m20-python-20261126-074443-492165",
+      "state": "running",
+      "exit_code": 0
+    }
+  ],
+  "latest": [
+    79200,
+    79400,
+    79600
+  ],
+  "metrics": {
+    "Mean reward:": "Mean reward: 97.85",
+    "Mean episode length:": "Mean episode length: 720.15",
+    "Mean value_function loss:": "",
+    "ETA:": "ETA: 09:49:37",
+    "B1Course/attribution_30cm/owner_B1_rate:": "B1Course/attribution_30cm/owner_B1_rate: 0.9998",
+    "B1Course/attribution_30cm/speed_qualified_chain_rate:": "B1Course/attribution_30cm/speed_qualified_chain_rate: 0.5745",
+    "Transition/ascent/b1_settlement_events:": "Transition/ascent/b1_settlement_events: 1.9583",
+    "Transition/ascent/b1_settlement_withheld:": "Transition/ascent/b1_settlement_withheld: 0.4767"
+  },
+  "traceback": false
+}

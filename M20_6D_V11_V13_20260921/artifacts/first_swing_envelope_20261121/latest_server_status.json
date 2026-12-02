@@ -1,0 +1,9 @@
+{
+  "iteration": "24514/40000",
+  "running": true,
+  "traceback": false,
+  "latest_checkpoint": "model_24400.pt",
+  "tensorboard_ok": true,
+  "time": "2026-11-21T21:43:20.049941+08:00",
+  "tail": "_platform_bounds: 0.1394\n Transition/descent/edge_armed_fraction: 0.6007\nHighPlatform/gate/non_platform_env_count: 7046.0000\nHighPlatform/gate/non_platform_mean_level: 4.3489\n  HighPlatform/gate/required_mean_level: 4.0000\n             HighPlatform/gate/unlocked: 1.0000\n--------------------------------------------------------------------------------\n                         Iteration time: 4.84s\n                           Time elapsed: 03:51:30\n                                    ETA: 22:00:26\n\n"
+}

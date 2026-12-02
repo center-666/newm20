@@ -1,0 +1,20 @@
+{
+  "job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411",
+  "old_job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_8192_20261116_171835",
+  "source_checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_8192_20261116_171835/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-16_12-17-00_v11_platform_level4_resume/model_2700.pt",
+  "checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/logs/rsl_rl/M20-V11-Platform-Foundation/resume_seed/model_2700.pt",
+  "iteration": 2700,
+  "remaining": 27300,
+  "pid": 113808,
+  "state": "TRAINING_VERIFIED",
+  "gate": "non_platform_mean_level >= 4",
+  "resume": true,
+  "num_envs": 8192,
+  "iterations": 30000,
+  "actor_dim": 63,
+  "critic_dim": 568,
+  "run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-16_12-36-33_global4_resume",
+  "old_job_deleted": true,
+  "deleted_old_pt_files": 30,
+  "tensorboard": "http://127.0.0.1:16006/#custom_scalars"
+}

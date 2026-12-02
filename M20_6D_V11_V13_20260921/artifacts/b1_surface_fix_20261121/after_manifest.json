@@ -1,0 +1,22 @@
+[
+  {
+    "path": "source/rl_training/rl_training/v11_first_swing.py",
+    "sha256": "314a5d90ee3c45b25e1b1193408419819adda1a153b83fabc46c12a6bf0e0b15"
+  },
+  {
+    "path": "source/rl_training/rl_training/v11_platform_transition.py",
+    "sha256": "5943a6719a908d6f0d18fa56ed9b376173c7bd7c195db55876fba325dbf85979"
+  },
+  {
+    "path": "source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/mdp/v11_continuous.py",
+    "sha256": "e5b1f8105e8a9c13043400e9db5c42a0bcba182af764ea8464195339b2a57970"
+  },
+  {
+    "path": "source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/config/wheeled/deeprobotics_m20/v11_platform_foundation_env_cfg.py",
+    "sha256": "ab17993f27adb237f815f8df82ec179a0525b41f225b4e2c5d6c0d669f426fe5"
+  },
+  {
+    "path": "scripts/tools/test_v11_first_swing.py",
+    "sha256": "54153d9c434d9667eefa6acb98657c8e917a2412902d198f6f6f7c8492c20e44"
+  }
+]

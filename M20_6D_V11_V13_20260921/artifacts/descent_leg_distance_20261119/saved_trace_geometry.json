@@ -1,0 +1,80 @@
+[
+  {
+    "case": "stairs-down_16cm_v0.6",
+    "min_proxy_clearance_m": [
+      0.07315903902053833,
+      0.09179127216339111
+    ],
+    "near_fraction": [
+      0.0,
+      0.0
+    ],
+    "mean_cost": 0.0,
+    "note": "Saved qpos geometry replay; traversal mask is evaluator phase, not full Isaac phase replay"
+  },
+  {
+    "case": "stairs-down_16cm_v0.9",
+    "min_proxy_clearance_m": [
+      0.06928391754627228,
+      0.09588363766670227
+    ],
+    "near_fraction": [
+      0.0,
+      0.0
+    ],
+    "mean_cost": 0.0,
+    "note": "Saved qpos geometry replay; traversal mask is evaluator phase, not full Isaac phase replay"
+  },
+  {
+    "case": "stairs-down_18cm_v0.6",
+    "min_proxy_clearance_m": [
+      0.05762177333235741,
+      0.08150030672550201
+    ],
+    "near_fraction": [
+      0.0,
+      0.0
+    ],
+    "mean_cost": 0.0,
+    "note": "Saved qpos geometry replay; traversal mask is evaluator phase, not full Isaac phase replay"
+  },
+  {
+    "case": "stairs-down_18cm_v0.9",
+    "min_proxy_clearance_m": [
+      0.06172800436615944,
+      0.08905050158500671
+    ],
+    "near_fraction": [
+      0.0,
+      0.0
+    ],
+    "mean_cost": 0.0,
+    "note": "Saved qpos geometry replay; traversal mask is evaluator phase, not full Isaac phase replay"
+  },
+  {
+    "case": "stairs-down_20cm_v0.6",
+    "min_proxy_clearance_m": [
+      0.05146896466612816,
+      0.07086607813835144
+    ],
+    "near_fraction": [
+      0.0,
+      0.0
+    ],
+    "mean_cost": 0.0,
+    "note": "Saved qpos geometry replay; traversal mask is evaluator phase, not full Isaac phase replay"
+  },
+  {
+    "case": "stairs-down_20cm_v0.9",
+    "min_proxy_clearance_m": [
+      0.05692419037222862,
+      0.0818447470664978
+    ],
+    "near_fraction": [
+      0.0,
+      0.0
+    ],
+    "mean_cost": 0.0,
+    "note": "Saved qpos geometry replay; traversal mask is evaluator phase, not full Isaac phase replay"
+  }
+]

@@ -1,0 +1,59 @@
+﻿{
+    "name":  "platform_support_heading_resume10000_20261126",
+    "job":  "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/platform_support_heading_resume10000_20261126",
+    "release":  "/mnt/afs2/zxmulu/isaac/onepolicy_releases/stair_b1_stance_credit_resume73600_to74000_20261125",
+    "resume":  {
+                   "checkpoint":  "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_rear_reach15_resume_to85999_20261126/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-26_07-46-58_stair_rear_reach15_resume_to85999_20261126/model_81400.pt",
+                   "iteration":  81400,
+                   "sha256":  "8cb0a37d08544d2e2006166e32c918dfc4d807093df3632f7315c595b0e9f90d",
+                   "container":  "zxmulu-m20-python-20261126-074443-492165"
+               },
+    "target":  91400,
+    "source_manifest":  [
+                            {
+                                "path":  "source/rl_training/rl_training/v11_high_platform.py",
+                                "before_sha256":  "86cfbede279cee2df316c7843c6229e2c2622e8aca78ab4452fb35fb6c020e8f",
+                                "after_sha256":  "cf83d2dd0d5118fd51513312408e6e0f64c7c53762911931605165214e2a1376"
+                            },
+                            {
+                                "path":  "source/rl_training/rl_training/v11_high_platform_core.py",
+                                "before_sha256":  "4f9e714ccb393c3ab609c1ec424452a3f94d8ecb1bb4a629178df751fd48ca1c",
+                                "after_sha256":  "5b1437e16d9ea008ee95167501250853928a89223cb2fc69d36c1a2e4e57ff93"
+                            },
+                            {
+                                "path":  "source/rl_training/rl_training/v11_high_platform_cfg.py",
+                                "before_sha256":  "f3232a9b96eb084cea01c336d0f472b538fea1fe714dac6c27d4ea340a243e58",
+                                "after_sha256":  "04593eb7e0e1b5c3a4babe13427515e758f884d5e080f23c922686320dd3a81c"
+                            },
+                            {
+                                "path":  "source/rl_training/rl_training/v11_platform_training_env.py",
+                                "before_sha256":  "2377a60c8174e3d5f6c2b4c782fbccdf66b69bb488d10f11322824c070c60927",
+                                "after_sha256":  "86ea68035e1bbaf39b34b3498d3ca52cd476d2a1ac9db0cd5e37459e0e9b0706"
+                            }
+                        ],
+    "launch":  {
+                   "status":  "TRAINING_RUNNING",
+                   "pid":  497367,
+                   "iteration":  81401,
+                   "target":  91400,
+                   "run_dir":  "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/platform_support_heading_resume10000_20261126/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-26_12-24-12_platform_support_heading_resume10000_20261126",
+                   "alias":  "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/tensorboard_view/platform_support_heading_resume10000_20261126"
+               },
+    "tensorboard":  "http://127.0.0.1:16006/#scalars",
+    "verified_iteration":  89663,
+    "verified_at":  "2026-11-27 Asia/Shanghai",
+    "tensorboard_verified":  true,
+    "metrics_latest":  {
+                           "HighPlatform/control/speed_pressure":  0.897675395,
+                           "HighPlatform/control/support_posture_cost":  0.098574959,
+                           "HighPlatform/control/loaded_leg_cost":  0.102149301,
+                           "HighPlatform/control/transfer_height_cost":  0.002740586,
+                           "HighPlatform/control/deck_direction_cost":  0.131124467,
+                           "HighPlatform/control/transfer_support_valid_fraction":  0.418894619,
+                           "HighPlatform/control/approach_support_valid_fraction":  0.0155868
+                       },
+    "state":  "STOPPED_FOR_SIM2SIM_AND_RESUME",
+    "stopped_checkpoint_iteration":  89800,
+    "stopped_checkpoint_sha256":  "7e4cfa933b89e0c4bb5cb0b83180ddd328a5637e0ef7cb3fd72abd235f0d581e",
+    "local_bundle":  "C:\\Users\\zhongxin\\shixidoc\\DeepRobotics_M20\\M20_V11_HighPlatform_50_80cm_rough5cm_resume\\sim2sim_artifacts\\model_platform_support_89800_20261127"
+}

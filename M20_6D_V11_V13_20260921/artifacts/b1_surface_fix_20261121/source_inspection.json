@@ -1,0 +1,12 @@
+{
+  "source_job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_first_swing_envelope_resume21800_20261121_173017",
+  "source_run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_first_swing_envelope_resume21800_20261121_173017/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-21_09-37-06_stair_first_swing_envelope_resume21800_20261121_173017",
+  "checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_first_swing_envelope_resume21800_20261121_173017/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-21_09-37-06_stair_first_swing_envelope_resume21800_20261121_173017/model_25000.pt",
+  "iteration": 25000,
+  "bytes": 7946498,
+  "sha256": "b5e1702c0bae06b0ff9fe7c5cda4e068f12869d6ca6cec34591a878f35411f3a",
+  "stopped_containers": [
+    "zxmulu-m20-python-20261121-093639-426697"
+  ],
+  "source_preserved": true
+}

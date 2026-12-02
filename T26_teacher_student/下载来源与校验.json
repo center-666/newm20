@@ -1,0 +1,52 @@
+{
+  "download_date": "2026-11-13",
+  "repository": "https://github.com/center-666/arcus-shixi-project",
+  "branch": "main",
+  "commit": "52e31e26302bdf24cce884c0f4f7e75b7c6aa82f",
+  "git_history_commits": 4,
+  "download_method": "Partial clone (blob:none), cone sparse checkout: m20, rsl_rl. All current files in those directories downloaded; historical blobs and unrelated projects remain on demand.",
+  "stats": {
+    "m20": {
+      "files": 5075,
+      "bytes_github": 104307131
+    },
+    "rsl_rl": {
+      "files": 105,
+      "bytes_github": 590834
+    }
+  },
+  "integrity": {
+    "checked_files": 5180,
+    "git_blob_hash_verified": true,
+    "crlf_normalized_files": 763,
+    "lfs_pointer_files": 0,
+    "repository_clean": true
+  },
+  "training_executed": false,
+  "missing_runtime_inputs": [
+    {
+      "name": "T26 学生 checkpoint",
+      "expected_path": "repository/m20/m20_rl_training2/logs/rsl_rl/deeprobotics_m20_perceptive_student_hybrid_corridor_nonstep_teacher17200_t26/2026-08-23_11-25-31_corridor_nonstep_gate_t26_from12000_seed45/model_9800.pt",
+      "source_reference": "scripts/run_m20_stair_v23.sh:268-280",
+      "status": "NOT_IN_GITHUB_TREE"
+    },
+    {
+      "name": "Teacher17200 checkpoint",
+      "expected_path": "repository/m20/m20_rl_training2/logs/rsl_rl/teacher24/model_17200.pt",
+      "source_reference": "scripts/run_m20_stair_v23.sh:271; 实际通过 TEACHER_CHECKPOINT_PATH 指定",
+      "status": "NOT_IN_GITHUB_TREE"
+    },
+    {
+      "name": "真实雷达回放",
+      "expected_path": "repository/m20/m20_sdk_deploy/lidar_captures/m20_real_clutter_flat_20260820.npz",
+      "source_reference": "scripts/run_m20_stair_v23.sh:276",
+      "status": "NOT_IN_GITHUB_TREE"
+    },
+    {
+      "name": "仿真雷达回放",
+      "expected_path": "repository/m20/m20_sdk_deploy/lidar_captures/m20_sim_flat_noisy_20260820.npz",
+      "source_reference": "scripts/run_m20_stair_v23.sh:277",
+      "status": "NOT_IN_GITHUB_TREE"
+    }
+  ]
+}

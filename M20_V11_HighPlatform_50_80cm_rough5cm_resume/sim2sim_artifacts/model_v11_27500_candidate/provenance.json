@@ -1,0 +1,9 @@
+{
+  "task": "M20-Stair-Continuous-Landing-V11-v0",
+  "iteration": 27500,
+  "seed": 42,
+  "num_envs": 8192,
+  "source": "onepolicy_releases/m20_v11_6d_20260921",
+  "server_run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/m20_v11_6d_20260921/training/logs/rsl_rl/M20-V11-Continuous-Landing/2026-11-15_04-25-20_v11_6d_env8192_fresh_30000",
+  "checkpoint_filename": "model_27500.pt"
+}

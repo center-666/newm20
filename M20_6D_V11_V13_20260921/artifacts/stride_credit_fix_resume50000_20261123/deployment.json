@@ -1,0 +1,30 @@
+{
+  "run_name": "stair_owned_B1_stride2_creditfix_resume50000_to60000_20261123_194713",
+  "state": "running",
+  "job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_owned_B1_stride2_creditfix_resume50000_to60000_20261123_194713",
+  "release": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/stair_owned_B1_stride2_creditfix_resume50000_to60000_20261123_194713",
+  "source_run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_owned_B1_stride2_resume48200_20261123_165010/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-23_08-59-15_stair_owned_B1_stride2_resume48200_20261123_165010",
+  "checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_owned_B1_stride2_resume48200_20261123_165010/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-23_08-59-15_stair_owned_B1_stride2_resume48200_20261123_165010/model_50000.pt",
+  "resume_checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_owned_B1_stride2_creditfix_resume50000_to60000_20261123_194713/logs/rsl_rl/M20-V11-Platform-Foundation/resume_source/model_50000.pt",
+  "checkpoint_iteration": 50000,
+  "checkpoint_sha256": "e6082505f8777b113846b543ab86ff67e628cf669676d92ff7a2da52b891d2c6",
+  "target_iteration": 60000,
+  "planned_updates": 10000,
+  "container": "zxmulu-stride-creditfix-20261123-194713",
+  "num_envs": 8192,
+  "seed": 42,
+  "source_sha256": {
+    "source\\rl_training\\rl_training\\v11_stair_stride.py": "0998be7eb11f560d90f5bdc458b639d3f65d3f0b8013daa319ae57e61a762e74",
+    "source\\rl_training\\rl_training\\v11_stair_episode_metrics.py": "6371724e160f36ee7376271a3bf6a06adbf1b5b6a39d80e2d6664680afd361b9",
+    "scripts\\tools\\test_v11_stair_stride.py": "853741dd701b51ae1437cbd3b9cd71498d5d1c48c9a8608ec039618b67b39465"
+  },
+  "local_tests": "148 V11 regression tests passed",
+  "server_stride_tests": "7 passed, 1 skipped because the optional local MuJoCo trajectory artifact is not in the server release",
+  "tensorboard_alias": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/tensorboard_view/stair_owned_B1_stride2_creditfix_resume50000_to60000_20261123_194713",
+  "run_dir": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_owned_B1_stride2_creditfix_resume50000_to60000_20261123_194713/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-23_12-09-25_stair_owned_B1_stride2_creditfix_resume50000_to60000_20261123_194713",
+  "first_verified_iteration": 50001,
+  "resume_state": "RUNNING",
+  "verified_iteration": 50047,
+  "isaac_startup": "PASS, task config loaded and optimizer resumed",
+  "tensorboard_run_listed": true
+}

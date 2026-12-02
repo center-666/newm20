@@ -1,0 +1,1 @@
+{"torch": "2.7.0+cu128", "rsl-rl-lib": "5.0.1", "isaaclab": "0.54.2", "tensorboard": "2.21.0", "gymnasium": "1.2.1"}

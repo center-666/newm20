@@ -1,0 +1,40 @@
+{
+  "active_iteration": 10000,
+  "bundle": "DeepRobotics_M20\\M20_V11_HighPlatform_50_80cm_rough5cm_resume\\sim2sim_artifacts\\model_v11_10000_candidate",
+  "workbench": "20261116_152432_227645_workbench",
+  "initial_station": "flat",
+  "actor_observation": "63D; MuJoCo HUD shows indices 57:63 [B1,H1,D1,B2,H2,D2]",
+  "stairs_height_cm": [
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22
+  ],
+  "tread_depth_cm": [
+    25,
+    30,
+    35,
+    40
+  ],
+  "stair_combinations": 32,
+  "slope_degrees": [
+    10,
+    15,
+    20,
+    25,
+    30
+  ],
+  "velocity_limits": {
+    "vx_mps": 1.5,
+    "vy_mps": 0.5,
+    "yaw_rate_rad_s": 1.0
+  },
+  "renderer_pixels": [
+    1600,
+    900
+  ]
+}

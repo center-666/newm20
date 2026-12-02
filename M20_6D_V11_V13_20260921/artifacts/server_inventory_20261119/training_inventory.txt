@@ -1,0 +1,18 @@
+{"job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/m20_v11_6d_20260921", "models": 276, "model_bytes": 2174340940, "training_logs": [], "documents": []}
+RUNS ['/mnt/afs2/zxmulu/isaac/onepolicy_jobs/m20_v11_6d_20260921/training/logs/rsl_rl/M20-V11-Continuous-Landing/2026-11-15_04-25-20_v11_6d_env8192_fresh_30000/params']
+{"job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_stairfix_8192_20261116_105629", "models": 0, "model_bytes": 0, "training_logs": [], "documents": []}
+RUNS []
+{"job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_stairfix_8192_20261116_110019", "models": 0, "model_bytes": 0, "training_logs": ["training.log"], "documents": ["gamma099_20261116_141137/README.before.md"]}
+RUNS []
+{"job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_platform_resume8000_20261119_153921", "models": 3, "model_bytes": 23772152, "training_logs": ["training.log"], "documents": []}
+RUNS ['/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_platform_resume8000_20261119_153921/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-19_07-44-22_stair_platform_resume8000_20261119_153921/params']
+{"job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_8192_20261118_183507", "models": 0, "model_bytes": 0, "training_logs": ["training.log"], "documents": []}
+RUNS []
+{"job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_8192_20261118_185134", "models": 0, "model_bytes": 0, "training_logs": ["training.log"], "documents": []}
+RUNS []
+{"job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_8192_20261118_185539", "models": 0, "model_bytes": 0, "training_logs": ["training.log"], "documents": []}
+RUNS []
+{"job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_8192_20261118_190410", "models": 0, "model_bytes": 0, "training_logs": [], "documents": []}
+RUNS ['/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_8192_20261118_190410/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-18_11-05-34_v11_platform_fresh/params']
+{"job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411", "models": 70, "model_bytes": 554797425, "training_logs": ["training.log", "fresh_from_zero_reapply_20261118_222356/training.log", "credit_assignment_20261117_140240/training.log", "stair_review_20261118_115124/training.log", "platform_fresh_20261117_190701/training.log", "platform_resume_20261117_185909/training.log", "platform_fresh_20261117_194852/training.log", "credit_assignment_20261117_134929/training.log"], "documents": []}
+RUNS ['/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-17_11-08-52_v11_platform_fresh_20261117_190701/params', '/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-17_11-51-15_v11_platform_fresh_20261117_194852/params', '/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-18_04-04-09_v11_stair_review_resume4000_20261118_115124/params', '/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-17_06-05-31_v11_platform_credit_resume_20261117_140240/params', '/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-16_12-36-33_global4_resume/params', '/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/fresh_from_zero_reapply_20261118_222356/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-18_14-25-40_v11_platform_fresh_reapply_20261118_222356/params']

@@ -1,0 +1,144 @@
+{
+  "source": "C:\\Users\\zhongxin\\shixidoc\\DeepRobotics_M20\\M20_6D_V11_V13_20260921\\artifacts\\motion_quality_20261121_114105",
+  "scope": "6 fixed-seed MuJoCo rollouts; geometry audit, not live Isaac reward replay",
+  "cases": [
+    {
+      "case": "stairs-up_16cm_v0.6",
+      "safe_tread_width_m": 0.09999999999999998,
+      "in_B1_xy_wheel_samples": 3,
+      "lowest_bottom_gap_in_B1_cm": 11.885652577727281,
+      "near_B1_surface_wheel_samples": 0,
+      "descending_near_B1_wheel_samples": 0,
+      "B1_loaded_wheel_samples": 0,
+      "first_stable_landings": {
+        "fl": {
+          "time_s": 2.259999999999974,
+          "wheel": "fl",
+          "previous": 0,
+          "tread": 2
+        },
+        "fr": {
+          "time_s": 2.499999999999969,
+          "wheel": "fr",
+          "previous": 0,
+          "tread": 3
+        }
+      }
+    },
+    {
+      "case": "stairs-up_16cm_v0.9",
+      "safe_tread_width_m": 0.09999999999999998,
+      "in_B1_xy_wheel_samples": 2,
+      "lowest_bottom_gap_in_B1_cm": 8.108822018053042,
+      "near_B1_surface_wheel_samples": 0,
+      "descending_near_B1_wheel_samples": 0,
+      "B1_loaded_wheel_samples": 0,
+      "first_stable_landings": {
+        "fl": {
+          "time_s": 1.4199999999999917,
+          "wheel": "fl",
+          "previous": 0,
+          "tread": 2
+        },
+        "fr": {
+          "time_s": 1.6599999999999866,
+          "wheel": "fr",
+          "previous": 0,
+          "tread": 3
+        }
+      }
+    },
+    {
+      "case": "stairs-up_18cm_v0.6",
+      "safe_tread_width_m": 0.09999999999999998,
+      "in_B1_xy_wheel_samples": 3,
+      "lowest_bottom_gap_in_B1_cm": 10.448010590242568,
+      "near_B1_surface_wheel_samples": 0,
+      "descending_near_B1_wheel_samples": 0,
+      "B1_loaded_wheel_samples": 0,
+      "first_stable_landings": {
+        "fl": {
+          "time_s": 2.159999999999976,
+          "wheel": "fl",
+          "previous": 0,
+          "tread": 2
+        },
+        "fr": {
+          "time_s": 2.43999999999997,
+          "wheel": "fr",
+          "previous": 0,
+          "tread": 3
+        }
+      }
+    },
+    {
+      "case": "stairs-up_18cm_v0.9",
+      "safe_tread_width_m": 0.09999999999999998,
+      "in_B1_xy_wheel_samples": 3,
+      "lowest_bottom_gap_in_B1_cm": 12.95341095977675,
+      "near_B1_surface_wheel_samples": 0,
+      "descending_near_B1_wheel_samples": 0,
+      "B1_loaded_wheel_samples": 0,
+      "first_stable_landings": {
+        "fl": {
+          "time_s": 0.9800000000000008,
+          "wheel": "fl",
+          "previous": 0,
+          "tread": 2
+        },
+        "fr": {
+          "time_s": 1.2999999999999943,
+          "wheel": "fr",
+          "previous": 0,
+          "tread": 3
+        }
+      }
+    },
+    {
+      "case": "stairs-up_20cm_v0.6",
+      "safe_tread_width_m": 0.09999999999999998,
+      "in_B1_xy_wheel_samples": 3,
+      "lowest_bottom_gap_in_B1_cm": 12.399287273439812,
+      "near_B1_surface_wheel_samples": 0,
+      "descending_near_B1_wheel_samples": 0,
+      "B1_loaded_wheel_samples": 0,
+      "first_stable_landings": {
+        "fl": {
+          "time_s": 2.0599999999999783,
+          "wheel": "fl",
+          "previous": 0,
+          "tread": 2
+        },
+        "fr": {
+          "time_s": 2.3199999999999728,
+          "wheel": "fr",
+          "previous": 0,
+          "tread": 3
+        }
+      }
+    },
+    {
+      "case": "stairs-up_20cm_v0.9",
+      "safe_tread_width_m": 0.09999999999999998,
+      "in_B1_xy_wheel_samples": 3,
+      "lowest_bottom_gap_in_B1_cm": 19.73819547310062,
+      "near_B1_surface_wheel_samples": 0,
+      "descending_near_B1_wheel_samples": 0,
+      "B1_loaded_wheel_samples": 0,
+      "first_stable_landings": {
+        "fl": {
+          "time_s": 0.8600000000000007,
+          "wheel": "fl",
+          "previous": 0,
+          "tread": 2
+        },
+        "fr": {
+          "time_s": 1.1599999999999973,
+          "wheel": "fr",
+          "previous": 0,
+          "tread": 2
+        }
+      }
+    }
+  ]
+}

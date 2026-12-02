@@ -1,0 +1,15 @@
+{
+  "duration_s": 29.99999999999425,
+  "mass_kg": 34.49143983390633,
+  "solver_status": "solved",
+  "solver_failures": 0,
+  "mpc_solves": 1500,
+  "mean_solve_ms": 3.462798000001991,
+  "max_solve_ms": 23.00310000009631,
+  "max_abs_roll_pitch_deg": 0.0055346662720210755,
+  "min_base_height_m": 0.5674798851376002,
+  "max_com_height_error_m": 0.00018774137536631264,
+  "max_xy_displacement_m": 0.0015540086182200172,
+  "push_N": 0.0,
+  "sim_only": true
+}

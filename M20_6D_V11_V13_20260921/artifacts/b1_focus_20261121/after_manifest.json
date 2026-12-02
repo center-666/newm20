@@ -1,0 +1,14 @@
+[
+  {
+    "path": "source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/mdp/v11_continuous.py",
+    "sha256": "f5609da82a4477c77e01028e2c98252333175d99c6cb3b1eafbafcba71016b55"
+  },
+  {
+    "path": "source/rl_training/rl_training/v11_platform_transition.py",
+    "sha256": "3c2fc58e881bd1b2384fbf92253b87a05a5d615df6d6eb1885655f0fe36fb080"
+  },
+  {
+    "path": "scripts/tools/test_v11_stair_credit_transfer.py",
+    "sha256": "9acafac1bf849f8c051018243c784731c97cb461699ff492a2b440ecafb49be6"
+  }
+]

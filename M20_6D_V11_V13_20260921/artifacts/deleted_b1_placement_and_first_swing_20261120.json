@@ -1,0 +1,20 @@
+{
+  "stopped": [],
+  "removed": [
+    {
+      "directory": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_B1_placement_load_trial500_resume11400_20261120_172159",
+      "models": 6,
+      "events": 2,
+      "tensorboard_aliases": [
+        "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/tensorboard_view/stair_B1_placement_load_trial500_resume11400_20261120_172159"
+      ]
+    },
+    {
+      "directory": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_first_swing_B2_penalty500_resume11899_20261120_191323",
+      "models": 4,
+      "events": 2,
+      "tensorboard_aliases": []
+    }
+  ],
+  "checked_beijing": "2026-11-20T20:18:31.583542+08:00"
+}

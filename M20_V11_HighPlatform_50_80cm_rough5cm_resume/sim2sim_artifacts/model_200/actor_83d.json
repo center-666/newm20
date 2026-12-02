@@ -1,0 +1,7 @@
+{
+  "input_dim": 83,
+  "output_dim": 16,
+  "iteration": 200,
+  "sha256": "a2316522a464437b9b34b8b104f14eabed12ef3fef7de0f1b79672d7ab0b04d8",
+  "note": "Deterministic actor only; observation/action bridge still required."
+}

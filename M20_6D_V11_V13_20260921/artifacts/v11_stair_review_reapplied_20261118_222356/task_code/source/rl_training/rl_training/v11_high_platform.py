@@ -1,0 +1,540 @@
+"""Task-local high-platform branches for the V11 mixed-terrain policy."""
+from __future__ import annotations
+import inspect
+import torch
+from . import v11_high_platform_core as core
+from .v11_edge_geometry import abrupt_edge_mask
+from .tasks.manager_based.locomotion.velocity.mdp.commands import UniformThresholdVelocityCommand
+
+
+def mask(env):
+    types=env.scene.terrain.terrain_types
+    return types>=env.cfg.single_platform.first_column
+
+
+def state(env):
+    step=int(env.common_step_counter);s=getattr(env,'_single_platform',None)
+    if s is not None and (s['step']==step).all():return s
+    cfg=env.cfg.single_platform
+    robot=env.scene['robot'];sensor=env.scene.sensors['contact_forces'];n=env.num_envs;device=env.device
+    if s is None:
+        ids=[];contacts=[]
+        for name in ('fl_wheel','fr_wheel','hl_wheel','hr_wheel'):
+            i,names=robot.find_bodies(name);j,cn=sensor.find_bodies(name)
+            assert names==cn==[name],name
+            ids.append(i[0]);contacts.append(j[0])
+        leg_names=[f'{side}_{joint}_joint' for side in ('fl','fr','hl','hr') for joint in ('hipy','knee')]
+        legs,names=robot.find_joints(leg_names,preserve_order=True);assert names==leg_names
+        s=dict(ids=ids,contacts=contacts,legs=legs,step=torch.full((n,),-1,dtype=torch.long,device=device),
+            paid=torch.zeros(n,6,dtype=torch.bool,device=device),events=torch.zeros(n,6,dtype=torch.bool,device=device),
+            front_frames=torch.zeros(n,device=device),top_frames=torch.zeros(n,device=device),
+            restore_progress_frames=torch.zeros(n,dtype=torch.long,device=device),restore_frames=torch.zeros(n,device=device),
+            front=torch.zeros(n,dtype=torch.bool,device=device),top=torch.zeros(n,dtype=torch.bool,device=device),
+            recovered=torch.zeros(n,dtype=torch.bool,device=device),success=torch.zeros(n,dtype=torch.bool,device=device),
+            route_reward_paid=torch.zeros(n,dtype=torch.bool,device=device),quality_success=torch.zeros(n,dtype=torch.bool,device=device),
+            success_event=torch.zeros(n,dtype=torch.bool,device=device),recover_x=torch.zeros(n,device=device),
+            previous=torch.zeros(n,4,3,device=device),previous_valid=torch.zeros(n,dtype=torch.bool,device=device),
+            active=torch.zeros(n,4,dtype=torch.bool,device=device),minimum=torch.zeros(n,4,device=device),
+            crossed=torch.zeros(n,4,dtype=torch.bool,device=device),
+            front_clear_paid=torch.zeros(n,2,dtype=torch.bool,device=device),
+            front_support_frames=torch.zeros(n,2,device=device),front_support_paid=torch.zeros(n,2,dtype=torch.bool,device=device),
+            front_clear_event=torch.zeros(n,2,dtype=torch.bool,device=device),front_support_event=torch.zeros(n,2,dtype=torch.bool,device=device),
+            rear_support_frames=torch.zeros(n,2,device=device),rear_support_paid=torch.zeros(n,2,dtype=torch.bool,device=device),
+            rear_support_event=torch.zeros(n,2,dtype=torch.bool,device=device),
+            best_front_progress=torch.zeros(n,2,2,device=device),
+            best_rear_progress=torch.zeros(n,2,2,device=device),rear_progress_valid=torch.zeros(n,dtype=torch.bool,device=device),
+            rear_lift_progress=torch.zeros(n,device=device),rear_reach_progress=torch.zeros(n,device=device),
+            potential_valid=torch.zeros(n,dtype=torch.bool,device=device),lift_potential_delta=torch.zeros(n,device=device),
+            reach_potential_delta=torch.zeros(n,device=device),
+            _height_values=torch.tensor(cfg.height_levels,device=device),
+            _stage_reward_weights=torch.tensor(cfg.stage_reward_weights,device=device),
+            episode_count=torch.zeros(len(cfg.height_levels),device=device),success_count=torch.zeros(len(cfg.height_levels),device=device),
+            windows=[[] for _ in cfg.height_levels],frontier=0)
+        env._single_platform=s
+    elif '_height_values' not in s:
+        s['_height_values']=torch.tensor(cfg.height_levels,device=device)
+        s['_stage_reward_weights']=torch.tensor(cfg.stage_reward_weights,device=device)
+    cfg=env.cfg.single_platform;m=mask(env);dirty=s['step']!=step
+    route=route_state(env)
+    observed=dirty&m&(env.episode_length_buf>0)&(route['counted_step']!=step)
+    route['episode_steps'][observed]+=1
+    route['counted_step'][observed]=step
+    terrain=env.scene.terrain
+    levels=tuple(cfg.height_levels);level_count=len(levels)
+    level=core.terrain_height_index(terrain.terrain_levels,terrain.cfg.terrain_generator.num_rows,level_count)
+    height=s['_height_values'][level]
+    relative=robot.data.body_pos_w[:,s['ids']]-env.scene.env_origins[:,None,:]
+    bottom=relative.clone();bottom[...,2]-=.09
+    forces=sensor.data.net_forces_w[:,s['contacts']]
+    face=cfg.approach_distance;end=cfg.tile_length-cfg.face_x+face
+    progress_best,progress=core.bounded_front_progress(
+        relative[:,:2],height,face,s['best_front_progress'],s['potential_valid'],
+        m[:,None]&~s['front_support_paid'],margin=cfg.lift_clearance_m)
+    s['best_front_progress'][dirty]=progress_best[dirty]
+    s['potential_valid'][dirty]=True
+    s['lift_potential_delta'][dirty]=progress[dirty,0]
+    s['reach_potential_delta'][dirty]=progress[dirty,1]
+    supported=core.support_on_top(bottom,forces,height,face,end,cfg.support_force_n,cfg.support_height_tolerance_m)
+    active,minimum,crossed=core.swept_cross(s['previous'],bottom,height,face,.09,s['previous_valid'],
+                                         s['active'].clone(),s['minimum'].clone(),s['crossed'].clone())
+    for key,value in (('active',active),('minimum',minimum),('crossed',crossed)):
+        s[key][dirty]=value[dirty]
+    clear_paid,front_clear=core.one_shot_events(s['front_clear_paid'],s['crossed'][:,:2]&m[:,None])
+    s['front_clear_event'][dirty]=front_clear[dirty]
+    s['front_clear_paid'][dirty]=clear_paid[dirty]
+    support_frames,support_paid,front_support,front_confirmed=core.confirmed_support_credit(
+        supported[:,:2],s['front_support_frames'],s['front_support_paid'],m,env.step_dt,cfg.front_support_confirmation_s)
+    s['front_support_frames'][dirty]=support_frames[dirty]
+    s['front_support_event'][dirty]=front_support[dirty]
+    s['front_support_paid'][dirty]=support_paid[dirty]
+    rear_frames,rear_paid,rear_support,rear_confirmed=core.confirmed_support_credit(
+        supported[:,2:],s['rear_support_frames'],s['rear_support_paid'],m,env.step_dt,cfg.front_support_confirmation_s)
+    s['rear_support_frames'][dirty]=rear_frames[dirty]
+    s['rear_support_paid'][dirty]=rear_paid[dirty]
+    s['rear_support_event'][dirty]=rear_support[dirty]
+    wheel_support_confirmed=torch.cat((front_confirmed,rear_confirmed),1)
+    front_ok=supported[:,:2].all(1)&m
+    s['front_frames'][dirty]=torch.where(front_ok,s['front_frames']+1,0.)[dirty]
+    s['front'] |= (s['front_frames']*env.step_dt>=.06)&m
+    rear_active=core.rear_follow_enabled(supported[:,:2],s['front_support_paid'],s['top'],m)
+    rear_best,rear_progress=core.bounded_rear_progress(relative[:,2:],height,face,
+        s['best_rear_progress'],s['rear_progress_valid'],rear_active[:,None]&~supported[:,2:],
+        margin=cfg.lift_clearance_m)
+    s['best_rear_progress'][dirty]=rear_best[dirty]
+    s['rear_progress_valid'][dirty] |= rear_active[dirty]
+    s['rear_lift_progress'][dirty]=rear_progress[dirty,0]
+    s['rear_reach_progress'][dirty]=rear_progress[dirty,1]
+    top_ok=supported.all(1)&m
+    s['top_frames'][dirty]=torch.where(top_ok,s['top_frames']+1,0.)[dirty]
+    newly_top=(s['top_frames']*env.step_dt>=.20)&m&~s['top']
+    s['top'] |= (s['top_frames']*env.step_dt>=.20)&m
+    recovery_frames=core.advance_top_recovery_frames(s['top'],newly_top,s['restore_progress_frames'])
+    s['restore_progress_frames'][dirty]=recovery_frames[dirty]
+    root=robot.data.root_pos_w-env.scene.env_origins
+    gravity=robot.data.projected_gravity_b
+    pose=(robot.data.joint_pos[:,s['legs']]-robot.data.default_joint_pos[:,s['legs']]).abs()
+    joint_excess=(pose-.35).clamp_min(0).square().mean(1)
+    clearance=root[:,2]-height
+    # Restore, then verify command tracking and forward travel ON the deck.
+    recovery_support=supported.sum(1)>=2
+    good_pose=s['top']&recovery_support&(clearance>=.45)&(gravity[:,2]<-.97)&(joint_excess<.03)
+    s['restore_frames'][dirty]=torch.where(good_pose,s['restore_frames']+1,0.)[dirty]
+    recovered=(s['restore_frames']*env.step_dt>=.40)&m
+    new_recovered=recovered&~s['recovered']
+    s['recover_x'][new_recovered]=root[new_recovered,0]
+    s['recovered'] |= recovered
+    speed=robot.data.root_lin_vel_b[:,0]
+    command_speed=env.command_manager.get_command('base_velocity')[:,0]
+    quality_success=m&s['recovered']&good_pose&(root[:,0]-s['recover_x']>=.50)&((speed-command_speed).abs()<.20)
+    s['quality_success'][dirty] |= quality_success[dirty]
+    distance=robot.data.root_pos_w[:,0]-route['start_xy'][:,0]
+    success=core.route_passed(distance,cfg.tile_length*cfg.distance_up_tile_fraction,m&torch.isfinite(command_speed))
+    # Pay reaching the route goal once. Terminal outcome uses current net
+    # displacement, so crossing then retreating cannot exempt a failed route.
+    event=success&~s['route_reward_paid']
+    s['success'][dirty]=success[dirty]
+    s['success_event'][dirty]=event[dirty]
+    s['route_reward_paid'][dirty]|=event[dirty]
+    near=(face-root[:,0]<.9)&(root[:,0]<face+.5)
+    # Retain six-slot bookkeeping for metrics compatibility; only the final
+    # physical four-wheel support bonus remains. No mandatory lift trajectory.
+    qualify=torch.zeros_like(s['paid'])
+    qualify[:,5]=s['top']&top_ok
+    paid,events=core.pair_stage_events(s['paid'],qualify)
+    s['paid'][dirty]=paid[dirty];s['events'][dirty]=events[dirty]
+    phase=core.platform_phase(s['front'],s['top'],s['recovered'],near,m)
+    restore_scale=core.top_recovery_scale(s['restore_progress_frames'],env.step_dt)
+    pose_cost=((.45-clearance).clamp_min(0)/.15).square()+joint_excess/.25+gravity[:,:2].square().sum(1)
+    values=dict(mask=m,height=height,level=level,phase=phase,supported=supported,root=root,
+                pose_cost=pose_cost.clamp_max(4)*s['top'].float(),restore_scale=restore_scale,
+                front_lost=s['front']&~supported[:,:2].any(1)&~s['top'],good_pose=good_pose,
+                physical_support_confirmed=wheel_support_confirmed,
+                support_rejected_by_legacy_sweep=wheel_support_confirmed&~s['crossed'],
+                lift_potential_delta=s['lift_potential_delta'],reach_potential_delta=s['reach_potential_delta'])
+    for key,value in values.items():s[key]=value
+    s['previous'][dirty]=bottom[dirty];s['previous_valid'][dirty]=True;s['step'][dirty]=step
+    metrics={}
+    perception=getattr(env,'_single_platform_features',None)
+    if perception is None:
+        raw=torch.zeros_like(m);perception_confirmed=raw;matched=raw
+        height_match=raw.float();height_error=raw.float()
+    else:
+        raw=perception['raw'][:,0]>.5
+        perception_confirmed=perception['last'][:,0]>.5
+        height_error=(perception['last'][:,1]-height).abs()
+        matched=perception_confirmed
+        height_match=(height_error<=.015)&matched
+    front_physical=wheel_support_confirmed[:,:2]
+    rear_physical=wheel_support_confirmed[:,2:]
+    metric_names=(
+        'active','front','four','restored','success','quality_success','world_forward_speed',
+        'command_forward_speed','front_bottom_height','front_edge_distance','front_clear_events',
+        'front_support_events','rear_support_events','front_physical','front_legacy_rejected',
+        'rear_physical','rear_legacy_rejected','four_physical','four_legacy_accepted',
+        'lift_progress','reach_progress','rear_lift_progress','rear_reach_progress','rear_follow_active',
+        'rear_supported_wheels','raw_candidate','perception_confirmed','height_matched','height_match','height_error')
+    metric_values=torch.stack((
+        m.float(),s['front'].float(),s['top'].float(),s['recovered'].float(),s['success'].float(),
+        s['quality_success'].float(),robot.data.root_lin_vel_w[:,0],command_speed,
+        bottom[:,:2,2].mean(1),face-relative[:,:2,0].mean(1),
+        s['front_clear_event'].float().sum(1),s['front_support_event'].float().sum(1),
+        s['rear_support_event'].float().sum(1),front_physical.float().sum(1),
+        (front_physical&~s['crossed'][:,:2]).float().sum(1),rear_physical.float().sum(1),
+        (rear_physical&~s['crossed'][:,2:]).float().sum(1),top_ok.float(),
+        (top_ok&s['crossed'].all(1)).float(),s['lift_potential_delta'],s['reach_potential_delta'],
+        s['rear_lift_progress'],s['rear_reach_progress'],rear_active.float(),
+        supported[:,2:].float().sum(1),raw.float(),perception_confirmed.float(),matched.float(),
+        height_match.float(),torch.where(matched,height_error,0.),
+    ),1)
+    metric_values=torch.where(m[:,None],metric_values,0.)
+    grouped=core.grouped_sums(level,metric_values,level_count)
+    metric_index={name:i for i,name in enumerate(metric_names)}
+    for index,h in enumerate(levels):
+        row=grouped[index];denom=row[metric_index['active']].clamp_min(1);prefix=f'HighPlatform/{round(h*100)}cm'
+        for name,key in [('active_envs','active'),('front_support','front'),('four_support','four'),
+                         ('restored','restored'),('success','success')]:
+            value=row[metric_index[key]]
+            metrics[prefix+'/'+name+'_envs_or_fraction']=value if name=='active_envs' else value/denom
+        metrics[prefix+'/completed_episodes_total']=s['episode_count'][index].clone()
+        metrics[prefix+'/successful_episodes_total']=s['success_count'][index].clone()
+        for metric,name in (('outcome/route_pass_now_fraction','success'),
+                            ('outcome/quality_success_seen_fraction','quality_success')):
+            metrics[prefix+'/'+metric]=row[metric_index[name]]/denom
+        for name,key in (('motion/world_forward_speed_mps','world_forward_speed'),
+                         ('motion/command_forward_speed_mps','command_forward_speed'),
+                         ('motion/front_bottom_height_m','front_bottom_height'),
+                         ('motion/front_edge_distance_m','front_edge_distance')):
+            metrics[prefix+'/'+name]=row[metric_index[key]]/denom
+        for name,key in (('front_edge_clear_events','front_clear_events'),
+                         ('front_top_support_events','front_support_events'),
+                         ('rear_top_support_events','rear_support_events')):
+            metrics[prefix+'/'+name]=row[metric_index[key]]
+        for pair in ('front','rear'):
+            for suffix in ('physical','legacy_rejected'):
+                metrics[prefix+'/support_audit/'+pair+'_'+suffix+'_wheels']=row[
+                    metric_index[pair+'_'+suffix]]
+        metrics[prefix+'/support_audit/four_physical_support_envs']=row[metric_index['four_physical']]
+        metrics[prefix+'/support_audit/four_legacy_accepted_envs']=row[metric_index['four_legacy_accepted']]
+        for name,key in (('lift_new_progress','lift_progress'),('reach_new_progress','reach_progress'),
+                         ('rear_lift_new_progress','rear_lift_progress'),('rear_reach_new_progress','rear_reach_progress')):
+            metrics[prefix+'/credit/'+name]=row[metric_index[key]]/denom
+        metrics[prefix+'/rear_follow_active_envs']=row[metric_index['rear_follow_active']]
+        metrics[prefix+'/rear_supported_wheels']=row[metric_index['rear_supported_wheels']]
+        if perception is not None:
+            metrics[prefix+'/6d/raw_candidate_fraction']=row[metric_index['raw_candidate']]/denom
+            metrics[prefix+'/6d/confirmed_fraction']=row[metric_index['perception_confirmed']]/denom
+            matched_count=row[metric_index['height_matched']].clamp_min(1)
+            metrics[prefix+'/6d/height_match_fraction']=row[metric_index['height_match']]/matched_count
+            metrics[prefix+'/6d/height_error_mean_m']=row[metric_index['height_error']]/matched_count
+    for i in range(5):metrics[f'HighPlatform/phase_{i}_fraction']=((phase==i)&m).sum()/m.sum().clamp_min(1)
+    route=route_state(env)
+    level_denominator=m.sum().clamp_min(1)
+    active_levels=torch.where(m,route['levels'],torch.full_like(route['levels'],-1))
+    max_level=active_levels.max().clamp_min(0)
+    metrics['HighPlatform/curriculum/max_level_height_m']=s['_height_values'][max_level]
+    metrics['HighPlatform/curriculum/level_index_mean']=torch.where(m,route['levels'],0).sum()/level_denominator
+    progress=robot.data.root_pos_w[:,0]-route['start_xy'][:,0]
+    metrics['HighPlatform/curriculum/forward_net_distance_m']=torch.where(m,progress,0.).sum()/level_denominator
+    metrics['HighPlatform/curriculum/promotion_distance_m']=height.new_tensor(cfg.tile_length*cfg.distance_up_tile_fraction)
+    for name,value in route.get('distance_metrics',{}).items():
+        metrics['HighPlatform/distance_curriculum/'+name]=value
+    metrics['HighPlatform/gate/non_platform_env_count']=height.new_tensor(route.get('non_platform_env_count',0))
+    if route.get('non_platform_mean_level') is not None:
+        metrics['HighPlatform/gate/non_platform_mean_level']=height.new_tensor(route['non_platform_mean_level'])
+    metrics['HighPlatform/gate/required_mean_level']=height.new_tensor(cfg.platform_gate_mean_level)
+    metrics['HighPlatform/gate/unlocked']=height.new_tensor(float(route['unlocked']))
+    metrics['HighPlatform/events/front_clear']=s['front_clear_event'].sum().float()
+    metrics['HighPlatform/events/front_support']=s['front_support_event'].sum().float()
+    metrics['HighPlatform/events/rear_support']=s['rear_support_event'].sum().float()
+    metrics['HighPlatform/events/four_support']=(events[:,5]&m).float().sum()
+    s['metrics']=metrics
+    return s
+
+
+def reset(env,env_ids,**kwargs):
+    from .tasks.manager_based.locomotion.velocity.mdp.events import v10_reset_root_state_stair_conditioned
+    ids=torch.as_tensor(env_ids,device=env.device,dtype=torch.long)
+    route=route_state(env)
+    reserved=ids[route['reserved'][ids]]
+    terrain=env.scene.terrain
+    if not route['unlocked']:
+        stair_ids=route['stair_type_ids']
+        terrain.terrain_types[reserved]=stair_ids[reserved%len(stair_ids)]
+        terrain.env_origins[reserved]=terrain.terrain_origins[terrain.terrain_levels[reserved],terrain.terrain_types[reserved]]
+    else:
+        terrain.terrain_types[reserved]=route['original_types'][reserved]
+    m=mask(env);other=ids[~m[ids]]
+    if other.numel():v10_reset_root_state_stair_conditioned(env,other,**kwargs)
+    high=ids[m[ids]]
+    if not high.numel():return
+    s=getattr(env,'_single_platform',None)
+    terrain=env.scene.terrain
+    selected=route['levels'][high]
+    rows=terrain.cfg.terrain_generator.num_rows
+    terrain.terrain_levels[high]=core.terrain_row_for_height_index(selected,rows,len(env.cfg.single_platform.height_levels))
+    terrain.env_origins[high]=terrain.terrain_origins[terrain.terrain_levels[high],terrain.terrain_types[high]]
+    env.scene.env_origins[high]=terrain.env_origins[high]
+    robot=env.scene['robot'];root=robot.data.default_root_state[high].clone()
+    root[:,:3]+=env.scene.env_origins[high]
+    root[:,1]+=(torch.rand(len(high),device=env.device)-.5)*.20
+    root[:,3:7]=root.new_tensor([1.,0.,0.,0.]);root[:,7:]=0.
+    route['start_xy'][high]=root[:,:2]
+    # The first randomly shortened RSL rollout is excluded from curriculum.
+    route['episode_steps'][high]=0
+    route['counted_step'][high]=-1
+    robot.write_root_pose_to_sim(root[:,:7],high);robot.write_root_velocity_to_sim(root[:,7:],high)
+    if s:
+        for key in ('paid','events','front_frames','top_frames','restore_progress_frames','restore_frames','front','top',
+                    'recovered','success','success_event','recover_x','previous','previous_valid','active','minimum','crossed',
+                    'route_reward_paid','quality_success',
+                    'front_clear_paid','front_support_frames','front_support_paid','front_clear_event','front_support_event',
+                    'rear_support_frames','rear_support_paid','rear_support_event',
+                    'best_front_progress','lift_potential_delta','reach_potential_delta'):
+            s[key][high]=0
+        for key in ('best_rear_progress','rear_progress_valid','rear_lift_progress','rear_reach_progress'):
+            s[key][high]=0
+        s['potential_valid'][high]=False
+        s['step'][high]=-1
+    feature=getattr(env,'_single_platform_features',None)
+    if feature:
+        for key in ('count','raw','last'):
+            feature[key][high]=0
+        feature['step'][high]=-1
+
+
+def route_state(env):
+    s=getattr(env,'_platform_route',None)
+    if s is None:
+        types=env.scene.terrain.terrain_types
+        s=dict(original_types=types.clone(),reserved=(types>=env.cfg.single_platform.first_column),
+            stair_type_ids=torch.tensor(env.cfg.v11_perception.ascending_stair_terrain_type_ids,device=env.device),
+            unlocked=env.cfg.single_platform.start_immediately,stair_window=[],
+            levels=torch.zeros_like(types),
+            start_xy=env.scene.env_origins[:,:2].clone(),
+            episode_steps=torch.zeros_like(types),counted_step=torch.full_like(types,-1))
+        high=s['reserved'].nonzero(as_tuple=False).flatten()
+        cfg=env.cfg.single_platform
+        s['levels'][high]=core.initial_platform_levels(torch.rand(len(high),device=env.device),
+            len(cfg.height_levels),cfg.max_init_platform_level)
+        env._platform_route=s
+    if env.cfg.single_platform.start_immediately:s['unlocked']=True
+    elif 'stair_type_ids' not in s:
+        s['stair_type_ids']=torch.tensor(env.cfg.v11_perception.ascending_stair_terrain_type_ids,device=env.device)
+    return s
+
+
+def curriculum(env,env_ids,**kwargs):
+    from .tasks.manager_based.locomotion.velocity.mdp.curriculums import v11_teacher_gated_terrain_levels
+    from .tasks.manager_based.locomotion.velocity.mdp.rewards import update_gait_level_from_terrain_mean
+    ids=torch.as_tensor(env_ids,device=env.device,dtype=torch.long);m=mask(env)
+    route=route_state(env);cfg=env.cfg.single_platform
+    other=ids[~m[ids]]
+    if other.numel():v11_teacher_gated_terrain_levels(env,other,**kwargs)
+    terrain=env.scene.terrain
+    non_platform=~mask(env)
+    route['non_platform_env_count']=int(non_platform.sum())
+    route['non_platform_mean_level']=float(terrain.terrain_levels[non_platform].float().mean()) if non_platform.any() else None
+    if env.common_step_counter>0 and route['non_platform_mean_level'] is not None:
+        route['unlocked'] |= route['non_platform_mean_level']>=cfg.platform_gate_mean_level
+    s=getattr(env,'_single_platform',None)
+    high=ids[m[ids]]
+    if s and high.numel() and env.common_step_counter>0:
+        high=high[(env.termination_manager.terminated|env.termination_manager.time_outs)[high]
+                  &(env.episode_length_buf[high]>0)]
+    if s and high.numel() and env.common_step_counter>0:
+        level_count=len(cfg.height_levels)
+        ended=torch.stack((s['level'][high].float(),s['success'][high].float()),1).detach().cpu().tolist()
+        per_level=[[] for _ in range(level_count)]
+        for row,success in ended:
+            per_level[int(row)].append(bool(success))
+        for index,results in enumerate(per_level):
+            if results:
+                s['episode_count'][index]+=len(results)
+                s['success_count'][index]+=sum(results)
+                s['windows'][index]=(s['windows'][index]+results)[-64:]
+        # Use actual physical displacement before resetting the robot/origin.
+        distance=env.scene['robot'].data.root_pos_w[high,0]-route['start_xy'][high,0]
+        command=env.command_manager.get_command('base_velocity')[high,0]
+        eligible=route['episode_steps'][high]==env.episode_length_buf[high]
+        random_level=torch.randint(level_count,(len(high),),device=env.device)
+        updated,up,down,recycle,down_limit=core.distance_curriculum(
+            s['level'][high],distance,command,env.max_episode_length_s,eligible,
+            level_count,cfg.tile_length*cfg.distance_up_tile_fraction,random_level)
+        route['levels'][high]=updated
+        route['distance_metrics']={
+            'ended_samples':distance.new_tensor(len(high)),
+            'eligible_samples':eligible.sum().float(),
+            'excluded_partial_samples':(~eligible).sum().float(),
+            'move_up_fraction':up.sum()/eligible.sum().clamp_min(1),
+            'move_down_fraction':down.sum()/eligible.sum().clamp_min(1),
+            'max_level_recycle_fraction':recycle.sum()/eligible.sum().clamp_min(1),
+            'last_reset_forward_distance_m':distance.mean(),
+            'last_reset_demotion_distance_m':down_limit.mean()}
+        s['frontier']=int(route['levels'][route['reserved']].max()) if route['reserved'].any() else 0
+    mean=env.scene.terrain.terrain_levels[~m].float().mean() if (~m).any() else env.scene.terrain.terrain_levels.float().sum()*0
+    update_gait_level_from_terrain_mean(mean)
+    return mean
+
+
+class PlatformVelocityCommand(UniformThresholdVelocityCommand):
+    def _resample_command(self,env_ids):
+        super()._resample_command(env_ids)
+        ids=torch.as_tensor(env_ids,device=self.device,dtype=torch.long)
+        high=ids[mask(self._v6_env)[ids]]
+        if not hasattr(self,'_platform_speed'):
+            self._platform_speed=torch.zeros(self.num_envs,device=self.device)
+        cfg=self._v6_env.cfg.single_platform
+        self._platform_speed[high]=torch.empty(len(high),device=self.device).uniform_(*cfg.forward_command_range_mps)
+        self.vel_command_b[high,0]=self._platform_speed[high]
+        self.vel_command_b[high,1:]=0.
+        self.is_standing_env[high]=False
+        self.is_heading_env[high]=False
+
+    def _update_command(self):
+        super()._update_command()
+        m=mask(self._v6_env)
+        if hasattr(self,'_platform_speed'):
+            self.vel_command_b[m,0]=self._platform_speed[m]
+            self.vel_command_b[m,1:]=0.
+
+
+def perception(env):
+    from isaaclab.managers import SceneEntityCfg
+    from .tasks.manager_based.locomotion.velocity.mdp.v11_continuous import v11_actor_perception
+    from .tasks.manager_based.locomotion.velocity.mdp.perceptive_spatial import _elevation_points_yaw,extract_three_risers_points
+    ordinary=v11_actor_perception(env)
+    step=int(env.common_step_counter);s=getattr(env,'_single_platform_features',None)
+    if s is None:
+        n=env.num_envs;device=env.device
+        s=dict(count=torch.zeros(n,device=device),raw=torch.zeros(n,6,device=device),last=torch.zeros(n,6,device=device),
+               step=torch.full((n,),-1,device=device,dtype=torch.long))
+        env._single_platform_features=s
+    if (s['step']==step).all():
+        return torch.where(s['last'][:,0:1]>.5,s['last'],ordinary)
+    points=_elevation_points_yaw(env,SceneEntityCfg('v10_pgtt_scanner'),env.scene['robot'])
+    cfg=env.cfg.single_platform
+    feature=core.high_ledge_features(points,extract_three_risers_points,
+        abrupt_mask=abrupt_edge_mask(points,.03,min_height=cfg.perception_min_height_m,max_height=cfg.perception_max_height_m),
+        min_height=cfg.perception_min_height_m,max_height=cfg.perception_max_height_m,
+        max_distance=cfg.perception_max_distance_m)
+    dirty=s['step']!=step
+    count,confirmed=core.confirm_ledge_feature(s['count'],feature)
+    s['count'][dirty]=count[dirty]
+    s['raw'][dirty]=feature[dirty]
+    feature=confirmed
+    s['last'][dirty]=feature[dirty];s['step'][dirty]=step
+    # No privileged terrain identity in Actor. Geometry picks the single high face.
+    return torch.where(s['last'][:,0:1]>.5,s['last'],ordinary)
+
+
+def stage_reward(env):
+    s=state(env)
+    return (s['events'].float()*s['_stage_reward_weights']).sum(1)/env.step_dt
+
+
+def route_progress_reward(env):
+    s=state(env);robot=env.scene['robot'];cfg=env.cfg.single_platform
+    command=env.command_manager.get_command('base_velocity')[:,0]
+    reward=core.platform_route_progress(robot.data.root_lin_vel_w[:,0],robot.data.root_lin_vel_w[:,1],
+        command,(s['phase']==1)|(s['phase']==2),s['pose_cost'])
+    # A continuous reward: RewardManager applies dt, unlike one-shot events.
+    return reward*s['mask'].float()
+
+
+def _front_potential_reward(env,key):
+    s=state(env)
+    return s[key]*s['mask'].float()/env.step_dt
+
+
+
+def front_lift_potential_reward(env):return _front_potential_reward(env,'lift_potential_delta')
+
+
+def front_reach_potential_reward(env):
+    return _front_potential_reward(env,'reach_potential_delta')
+
+
+def front_clear_reward(env):
+    s=state(env)
+    return s['front_clear_event'].float().sum(1)/env.step_dt
+
+
+def front_top_support_reward(env):
+    s=state(env)
+    return s['front_support_event'].float().sum(1)/env.step_dt
+
+
+def rear_top_support_reward(env):
+    s=state(env)
+    return s['rear_support_event'].float().sum(1)/env.step_dt
+
+
+def rear_lift_progress_reward(env):
+    s=state(env);return s['rear_lift_progress']*s['mask'].float()/env.step_dt
+
+
+def rear_reach_progress_reward(env):
+    s=state(env);return s['rear_reach_progress']*s['mask'].float()/env.step_dt
+
+
+def success_reward(env):return state(env)['success_event'].float()/env.step_dt
+def success_done(env):return state(env)['success']
+
+
+def failure_settlement(env):
+    s=state(env);failed=s['mask']&(env.termination_manager.terminated|env.termination_manager.time_outs)&~s['success']
+    return core.failure_cost(failed,env.cfg.single_platform.failure_penalty)/env.step_dt
+
+
+def recovery_cost(env):return state(env)['pose_cost']*state(env)['mask'].float()
+def front_loss_cost(env):return state(env)['front_lost'].float()
+
+
+def bounds(env):
+    s=state(env);root=s['root'];cfg=env.cfg.single_platform
+    return s['mask']&((root[:,1].abs()>1.2)|(root[:,0]<-.7)|(root[:,0]>cfg.tile_length-cfg.face_x+cfg.approach_distance-.3))
+
+
+def reward_dispatch(original,name):
+    """Named importable wrapper, signature preserved for Isaac manager validation."""
+    def wrapped(env,**kwargs):
+        value=original(env,**kwargs);s=state(env);m=s['mask'];phase=s['phase']
+        factor=core.reward_scale(name,phase,s['pose_cost'],s['restore_scale'])
+        if name in ('track_lin_vel_xy_exp','track_ang_vel_z_exp'):
+            robot=env.scene['robot'];command=env.command_manager.get_command('base_velocity')[:,0]
+            linear,yaw=core.platform_velocity_reward(robot.data.root_lin_vel_b[:,0],
+                robot.data.root_lin_vel_b[:,1],robot.data.root_ang_vel_b[:,2],command,
+                (phase==1)|(phase==2),torch.zeros_like(s['pose_cost']),env.cfg.single_platform.tracking_sigma)
+            value=torch.where(m,linear if name=='track_lin_vel_xy_exp' else yaw,value)
+
+        if name in ('hipy_joint_pos_penalty','knee_joint_pos_penalty'):
+            from .tasks.manager_based.locomotion.velocity.mdp.v11_continuous import v11_phase_relaxed_front_joint_pos_penalty
+            restored=v11_phase_relaxed_front_joint_pos_penalty(env,**dict(kwargs,sensor_cfg=None,active_scale=1.,descent_rear_active_scale=1.))
+            value=torch.where(m,restored,value)
+        if name in ('track_lin_vel_xy_exp','track_ang_vel_z_exp','action_rate_l2','action_smooth_l2',
+                    'joint_torques_l2','joint_acc_l2','joint_acc_wheel_l2','lin_vel_z_l2','ang_vel_xy_l2',
+                    'flat_orientation_l2','hipy_joint_pos_penalty','knee_joint_pos_penalty','joint_pos_limits'):
+            s.setdefault('metrics',{})['HighPlatform/scales/'+name]=factor[m].mean() if m.any() else factor.sum()*0
+        scaled=value*torch.where(m,factor,1.)
+        return scaled
+    wrapped.__signature__=inspect.signature(original)
+    wrapped.__name__=wrapped.__qualname__='platform_reward_'+name
+    globals()[wrapped.__name__]=wrapped
+    return wrapped
+
+
+def termination_dispatch(original,name):
+    def wrapped(env,**kwargs):
+        value=original(env,**kwargs);m=mask(env)
+        if name=='bad_orientation_2':
+            g=env.scene['robot'].data.projected_gravity_b
+            pitch=torch.asin(g[:,0].clamp(-1,1));roll=torch.atan2(-g[:,1],-g[:,2])
+            bad=(g[:,2]>=0)|(pitch.abs()>1.25)|(roll.abs()>.75)
+            return torch.where(m,bad,value)
+        return value&~m
+    wrapped.__signature__=inspect.signature(original)
+    wrapped.__name__=wrapped.__qualname__='platform_done_'+name
+    globals()[wrapped.__name__]=wrapped
+    return wrapped
+
+

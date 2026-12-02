@@ -1,0 +1,147 @@
+--- before/source/rl_training/rl_training/v11_platform_transition.py
++++ after/source/rl_training/rl_training/v11_platform_transition.py
+@@ -220,6 +220,56 @@
+     excess=(min_deg-angle).clamp_min(0)+(angle-max_deg).clamp_min(0)
+     cost=((excess/scale_deg).square()).clamp_max(4)
+     return torch.where(valid,cost,0.),angle,valid
++
++
++def segment_distance(a, b, c, d):
++    """Batched 3D finite-segment distance, including parallel/point segments."""
++    u, v, w = b-a, d-c, a-c
++    aa, bb, cc = (u*u).sum(-1), (u*v).sum(-1), (v*v).sum(-1)
++    dd, ee = (u*w).sum(-1), (v*w).sum(-1)
++    det = aa*cc-bb.square()
++    s = (bb*ee-cc*dd)/det.clamp_min(1e-12)
++    t = (aa*ee-bb*dd)/det.clamp_min(1e-12)
++    interior = (det > 1e-10*aa*cc) & (aa > 1e-12) & (cc > 1e-12) & (s >= 0) & (s <= 1) & (t >= 0) & (t <= 1)
++    candidate = (w+s[...,None]*u-t[...,None]*v).square().sum(-1)
++    candidate = torch.where(interior, candidate, torch.full_like(candidate, torch.inf))
++    def point_segment(p, x, y):
++        delta = y-x
++        fraction = ((p-x)*delta).sum(-1)/delta.square().sum(-1).clamp_min(1e-12)
++        return (p-x-fraction.clamp(0,1)[...,None]*delta).square().sum(-1)
++    choices = torch.stack((candidate, point_segment(a,c,d), point_segment(b,c,d),
++                           point_segment(c,a,b), point_segment(d,a,b)), -1)
++    return choices.amin(-1).clamp_min(0).sqrt()
++
++
++def same_side_leg_clearance(hips, knees, wheels, radius=.025):
++    """FL/FR/HL/HR joint-origin capsules, NOT exact collision-mesh distance.
++
++    Check all four thigh/shank combinations for each ipsilateral front/rear
++    pair. 3D separation preserves valid lateral staggering and swing freedom.
++    """
++    if radius <= 0:
++        raise ValueError('Proxy capsule radius must be positive')
++    if hips.shape != knees.shape or hips.shape != wheels.shape or hips.shape[-2:] != (4,3):
++        raise ValueError('Expected aligned [N,4,3] hip/knee/wheel positions')
++    valid = torch.isfinite(torch.stack((hips,knees,wheels),-2)).all((-1,-2))
++    pair_valid = valid[:,:2] & valid[:,2:]
++    # Do not let an invalid FK sample contaminate rewards; report validity.
++    hips,knees,wheels = (torch.nan_to_num(x,nan=0.,posinf=0.,neginf=0.) for x in (hips,knees,wheels))
++    values = []
++    for a,b in ((hips,knees),(knees,wheels)):
++        for c,d in ((hips,knees),(knees,wheels)):
++            values.append(segment_distance(a[:,:2],b[:,:2],c[:,2:],d[:,2:]))
++    clearance = torch.stack(values,-1).amin(-1)-2*radius
++    return torch.where(pair_valid,clearance,torch.zeros_like(clearance)),pair_valid
++
++
++def leg_distance_cost(clearance, valid, active, margin=.04, scale=.04):
++    """Bounded [0,1] cost; a dangerous pair cannot be averaged away."""
++    if margin < 0 or scale <= 0:
++        raise ValueError('Invalid leg-distance envelope')
++    deficit = ((margin-clearance).clamp_min(0)/scale).square().clamp_max(1)
++    return torch.where(valid,deficit,0.).amax(1)*active.float()
+ 
+ 
+ def upper_leg_body_angle_cost(hip, knee, root_quat, min_deg=20., scale_deg=12.):
+@@ -286,12 +336,19 @@
+         knees, names = robot.find_bodies(['hl_knee','hr_knee'], preserve_order=True)
+         if names != ['hl_knee','hr_knee']:
+             raise RuntimeError('Unresolved rear knee bodies')
++        all_hips, names = robot.find_bodies([s+'_hipy' for s in ('fl','fr','hl','hr')], preserve_order=True)
++        if names != [s+'_hipy' for s in ('fl','fr','hl','hr')]:
++            raise RuntimeError('Unresolved leg-clearance hip bodies')
++        all_knees, names = robot.find_bodies([s+'_knee' for s in ('fl','fr','hl','hr')], preserve_order=True)
++        if names != [s+'_knee' for s in ('fl','fr','hl','hr')]:
++            raise RuntimeError('Unresolved leg-clearance knee bodies')
+         leg_names = [f'{side}_{joint}_joint' for side in ('fl','fr','hl','hr') for joint in ('hipy','knee')]
+         legs, names = robot.find_joints(leg_names, preserve_order=True)
+         if names != leg_names:
+             raise RuntimeError('Unresolved posture joints')
+         n, device = env.num_envs, env.device
+         state = dict(wheel_ids=wheel_ids, force_ids=force_ids, hips=hips, knees=knees, legs=legs,
++                     all_hips=all_hips, all_knees=all_knees,
+                      seen=torch.zeros(n, device=device, dtype=torch.bool),
+                      descent_seen=torch.zeros(n, device=device, dtype=torch.bool),
+                      frames=torch.zeros(n, device=device, dtype=torch.long),
+@@ -378,12 +435,21 @@
+         root[:,2],support_plane,torch.where(plane_valid,count,0),following,
+         cfg.descent_min_body_clearance_m,cfg.descent_clearance_scale_m)
+     compact_cost=leg_compaction_cost(joint_deviation,.65,.35)*loaded_descent.float()
++    leg_clearance, leg_valid = same_side_leg_clearance(
++        robot.data.body_pos_w[:,state['all_hips']], robot.data.body_pos_w[:,state['all_knees']], wheels,
++        getattr(cfg,'leg_proxy_radius_m',.025))
++    # Collision avoidance applies to swing as well as stance; no joint-angle
++    # or support requirement. Terrain phase alone scopes it away from ascent.
++    distance_cost = leg_distance_cost(leg_clearance,leg_valid,following,
++        getattr(cfg,'leg_clearance_margin_m',.04),getattr(cfg,'leg_clearance_scale_m',.04))
+     values = dict(recovery=recovery, level_recovery=level_recovery, ascent=ascent, descent=descent,
+                   slope_active=slope_active,
+                   clearance=root[:, 2]-support_z, supported_count=count,
+                   support_spread=spread, rear_reach=rear_reach,
+                   descent_body_clearance=body_clearance,descent_body_valid=body_valid,
+                   descent_body_cost=body_cost,descent_compaction_cost=compact_cost,
++                  leg_clearance=leg_clearance,leg_clearance_valid=leg_valid,
++                  descent_leg_distance_cost=distance_cost,
+                   descent_joint_deviation=joint_deviation.abs().mean(1),
+                   rear_active=following, edge_visible=edge,
+                   pitch_cost=pitch_cost, pitch=pitch, support_pitch=support_pitch,
+@@ -414,6 +480,13 @@
+         log[prefix+'/restore_blend'] = (state['blend']*active).sum()/denom
+         log[prefix+'/joint_pose_cost'] = (state['exit_pose_cost']*active).sum()/denom
+     log['Transition/descent/rear_pending_fraction'] = state['pending_rear'].sum()/descent.sum().clamp_min(1)
++    for i,side in enumerate(('left','right')):
++        valid = following & leg_valid[:,i]
++        denom = valid.sum().clamp_min(1)
++        log[f'Transition/descent/leg_{side}_proxy_clearance_m'] = torch.where(valid,leg_clearance[:,i],0.).sum()/denom
++        log[f'Transition/descent/leg_{side}_near_fraction'] = ((leg_clearance[:,i]<getattr(cfg,'leg_clearance_margin_m',.04)) & valid).sum()/denom
++        log[f'Transition/descent/leg_{side}_valid_fraction'] = valid.sum()/following.sum().clamp_min(1)
++    log['Transition/descent/leg_distance_cost'] = distance_cost.sum()/following.sum().clamp_min(1)
+     for name, code in (('traverse', 1), ('handoff', 2), ('flat_recovery', 3)):
+         log[f'Transition/descent/phase_{name}_fraction'] = (phase == code).sum()/descent.sum().clamp_min(1)
+     slope_mask=slope_active|state['latched']&incline_terrain
+@@ -480,6 +553,10 @@
+     return transition_state(env)['descent_compaction_cost']
+ 
+ 
++def descent_leg_distance_cost(env):
++    return transition_state(env)['descent_leg_distance_cost']
++
++
+ def rear_knee_cost(env):
+     state=transition_state(env)
+     return state['knee_cost']*state['knee_active'].float()
+--- before/source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/config/wheeled/deeprobotics_m20/v11_platform_foundation_env_cfg.py
++++ after/source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/config/wheeled/deeprobotics_m20/v11_platform_foundation_env_cfg.py
+@@ -50,6 +50,10 @@
+     descent_level_confirmation_s: float = .12
+     ascent_skip_tracking_scale: float = .70
+     ascent_skip_progress_scale: float = .25
++    # Joint-origin capsule proxy, subject to collision-mesh calibration.
++    leg_proxy_radius_m: float = .025
++    leg_clearance_margin_m: float = .04
++    leg_clearance_scale_m: float = .04
+ 
+ 
+ @configclass
+@@ -95,6 +99,7 @@
+         )
+         self.rewards.transition_descent_body = RewTerm(func=transition.descent_body_collapse_cost, weight=-2.0)
+         self.rewards.transition_descent_leg_compaction = RewTerm(func=transition.descent_all_leg_compaction_cost, weight=-.5)
++        self.rewards.transition_descent_leg_distance = RewTerm(func=transition.descent_leg_distance_cost, weight=-.5)
+         self.rewards.transition_stair_skip = RewTerm(func=transition.stair_skip_cost, weight=-1.0)
+         self.rewards.transition_first_tread_bypass = RewTerm(func=transition.first_tread_bypass_cost, weight=-.75)
+         self.rewards.transition_front_pair_liftoff = RewTerm(

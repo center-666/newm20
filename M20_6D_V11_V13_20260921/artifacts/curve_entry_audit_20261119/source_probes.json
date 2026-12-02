@@ -1,0 +1,25 @@
+{
+  "scope": "Pure source-function counterexamples, not observed policy trajectories",
+  "initial_L1_invalid_L2_valid_selected_slot": 1,
+  "L2_acquired_as_first_target_skip_detected": false,
+  "first_partial_lift_and_reach_credit": [
+    [
+      0.517241358757019,
+      0.16163790225982666
+    ]
+  ],
+  "same_height_retry_credit": [
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "actor_switch_example": {
+    "distance": [
+      0.01,
+      0.31
+    ],
+    "min_distance": 0.02,
+    "promote_next": true
+  }
+}

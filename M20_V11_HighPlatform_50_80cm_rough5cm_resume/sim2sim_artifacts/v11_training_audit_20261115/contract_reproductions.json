@@ -1,0 +1,31 @@
+{
+  "first_completion_main_reward": false,
+  "post_first_main_reward": true,
+  "missing_edge_after_front_support_active_without_hold": false,
+  "missing_edge_after_front_support_active_with_hold": true,
+  "style_violation_terminates_without_physical_contact": true,
+  "configured_top_reward": 5.0,
+  "actual_top_event_payout": 0.1,
+  "actual_ascending_columns": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "aligned_reset_columns": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "incorrectly_reset_as_ascent": [
+    4,
+    5
+  ],
+  "missing_aligned_ascent_reset": [
+    8,
+    9
+  ],
+  "reward_geometry_gate_is_command_only": true,
+  "events_py_digest_verified_via_ssh": "7346aca0364cabcdffb6bf4545f53e90c50dd048aa944723d6582eab3b944e99"
+}

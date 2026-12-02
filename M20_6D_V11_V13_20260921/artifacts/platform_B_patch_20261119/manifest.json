@@ -1,0 +1,17 @@
+[
+  {
+    "name": "v11_high_platform.py",
+    "before_sha256": "bd50c72147d90f0958e54952211c8870e7acf707e39b983695fbc3808dc12582",
+    "after_sha256": "3afa5d37727823d474cca736cf8a3b80780e809a3e7cb178548e0f640fec4baa"
+  },
+  {
+    "name": "v11_high_platform_core.py",
+    "before_sha256": "0955f908f0abe13a744423e1bdd153d7b84624f80fca26e8e2ce2962ae11c94b",
+    "after_sha256": "823e2911392504c0d84656a4452e8d9fb264d4772ac0f998ce3f5185e0ef9e24"
+  },
+  {
+    "name": "v11_high_platform_cfg.py",
+    "before_sha256": "3c954d53bf5d047690bf28f569763518cd7780f41fdd7994a588f9de7d930127",
+    "after_sha256": "7c2904f05be61b2fb1cc0d71186dc33d16ba371b2dd5f6be0873bf82add7c1c4"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_B1_alternating_swing_resume48200_to60000_20261123_114915/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-23_03-56-00_stair_B1_alternating_swing_resume48200_to60000_20261123_114915",
+  "checkpoint_source": "model_50800.pt",
+  "iteration": 50800,
+  "files": {
+    "checkpoint.pt": {
+      "sha256": "356db6ec05d1d172a64201b8006ad5e47df818b3a06b82f2ca36bd4b8aaa27ca",
+      "bytes": 7946498
+    },
+    "env.yaml": {
+      "sha256": "01e358d80646cfc18e50bfbd2113214f7d3ca2bffacd3364972cc8892006ce49",
+      "bytes": 96811
+    },
+    "agent.yaml": {
+      "sha256": "e2caec58515e840427244e3da9c95f3d8cd62aae7d5b34bc939738d429cdc0fc",
+      "bytes": 1166
+    }
+  },
+  "note": "Saved server model; does not include unsynchronized local reward changes."
+}

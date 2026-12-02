@@ -1,0 +1,35 @@
+{
+  "iteration": [
+    [
+      "80934",
+      "85999"
+    ]
+  ],
+  "containers": [
+    {
+      "name": "/zxmulu-m20-python-20261126-074443-492165",
+      "state": "running",
+      "exit": 0
+    }
+  ],
+  "models": [
+    80200,
+    80400,
+    80600,
+    80800
+  ],
+  "general": [
+    "Mean reward: 100.87",
+    "Mean episode length: 773.97",
+    "ETA: 07:56:33",
+    "HighPlatform/gate/non_platform_mean_level: 5.5457",
+    "HighPlatform/gate/unlocked: 1.0000"
+  ],
+  "metrics": {
+    "HighPlatform/gate/unlocked": 1.0,
+    "HighPlatform/gate/required_mean_level": 4.0,
+    "HighPlatform/gate/non_platform_mean_level": 5.5457,
+    "HighPlatform/gate/non_platform_env_count": 7046.0
+  },
+  "tail": "ttlement_events: 2.0000\nTransition/ascent/b1_settlement_withheld: 0.6795\nHighPlatform/gate/non_platform_env_count: 7046.0000\nHighPlatform/gate/non_platform_mean_level: 5.5457\n  HighPlatform/gate/required_mean_level: 4.0000\n             HighPlatform/gate/unlocked: 1.0000\n--------------------------------------------------------------------------------\n                         Iteration time: 5.77s\n                           Time elapsed: 03:20:55\n                                    ETA: 07:56:33\n\n"
+}

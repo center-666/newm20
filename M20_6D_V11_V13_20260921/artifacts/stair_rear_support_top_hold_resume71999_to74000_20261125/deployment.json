@@ -1,0 +1,16 @@
+{
+  "run_name": "stair_rear_support_top_hold_resume71999_to74000_20261125",
+  "job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_rear_support_top_hold_resume71999_to74000_20261125",
+  "release": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/stair_rear_support_top_hold_resume71999_to74000_20261125",
+  "source_run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_ascent_transfer_resume69999_to72000_20261125/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-25_02-58-09_stair_ascent_transfer_resume69999_to72000_20261125",
+  "resume_iteration": 71999,
+  "target_iteration": 74000,
+  "num_envs": 8192,
+  "verified_iteration": 72000,
+  "source_sha256": "459be0989a84f7d1c6c0569423b66f949e8b020b0e88e98972975f2e554d6db1",
+  "pid": 471194,
+  "checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_ascent_transfer_resume69999_to72000_20261125/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-25_02-58-09_stair_ascent_transfer_resume69999_to72000_20261125/model_71999.pt",
+  "sha256": "fd116e7c10d6ee7581811da3eabf620fd52ce9d58a414f95d5df6ba0c6c197a9",
+  "run_dir": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_rear_support_top_hold_resume71999_to74000_20261125/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-25_08-27-43_stair_rear_support_top_hold_resume71999_to74000_20261125",
+  "tensorboard_alias": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/tensorboard_view/stair_rear_support_top_hold_resume71999_to74000_20261125"
+}

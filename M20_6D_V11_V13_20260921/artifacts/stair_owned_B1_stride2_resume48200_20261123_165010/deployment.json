@@ -1,0 +1,26 @@
+{
+  "run_name": "stair_owned_B1_stride2_resume48200_20261123_165010",
+  "job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_owned_B1_stride2_resume48200_20261123_165010",
+  "release": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/stair_owned_B1_stride2_resume48200_20261123_165010",
+  "control": "stair_B1_alternating_swing_resume48200_to60000_20261123_114915",
+  "container": "zxmulu-b1-stride-20261123_165010",
+  "source_checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_B1_alternating_swing_resume48200_to60000_20261123_114915/logs/rsl_rl/M20-V11-Platform-Foundation/resume_source/model_48200.pt",
+  "sha256": "7ebc0ad773f7e275c61233dc52b2f5a476de50c608b30906799c13b48d8e1599",
+  "resume_iteration": 48200,
+  "target_iteration": 60000,
+  "source_sha256": {
+    "source/rl_training/rl_training/v11_stair_stride.py": "ad3d3c81ce046c713b686a649a216b7313e8c079c50c9e1afa65df6555956c0f",
+    "source/rl_training/rl_training/v11_first_swing.py": "331062e53226d254a375dd42e9d2e95ee964414aeed16667ca49dc8bf5ca3dee",
+    "source/rl_training/rl_training/v11_b1_course.py": "099e18088702eaa28c015180e4bb7da40bc7e4bf3cd94265a874db8a7758f40f",
+    "source/rl_training/rl_training/v11_platform_transition.py": "41f64c56c798a11fe81bd927fabaeef91df863101964ae96902884b43fde2ba3",
+    "source/rl_training/rl_training/v11_stair_episode_metrics.py": "0fe90222654f5e695ced078ecf0ab4f0dbe732ed0fc871846610d8ca281b2c81",
+    "source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/mdp/v11_continuous.py": "b9837c5063c1d30c34faa5bb1fc24fa470f853f01570a590d43bbc23933d5d9f",
+    "source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/config/wheeled/deeprobotics_m20/v11_platform_foundation_env_cfg.py": "f0cf2cb48ae378e4e1b146e3661fe9c36b7b2684ccaaf7300f1c3071151290aa",
+    "scripts/tools/smoke_v11_platform_foundation.py": "b9d9698c9e00819990f05e7069140530b7e29b03b8ab89874f70511a3477b45b",
+    "scripts/tools/test_v11_stair_stride.py": "afb4303da45f92b11afd50c6e867643b1b96417642ec3c00b3d7986226445308"
+  },
+  "run_dir": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_owned_B1_stride2_resume48200_20261123_165010/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-23_08-59-15_stair_owned_B1_stride2_resume48200_20261123_165010",
+  "tensorboard_alias": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/tensorboard_view/stair_owned_B1_stride2_resume48200_20261123_165010",
+  "state": "running",
+  "iteration": "\u001b[1m                         Learning iteration 48200/60000                         \u001b[0m"
+}

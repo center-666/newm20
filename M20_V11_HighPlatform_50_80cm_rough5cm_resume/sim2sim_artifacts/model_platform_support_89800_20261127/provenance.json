@@ -1,0 +1,9 @@
+{
+  "iteration": 89800,
+  "source_run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/platform_support_heading_resume10000_20261126/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-26_12-24-12_platform_support_heading_resume10000_20261126",
+  "checkpoint_sha256": "7e4cfa933b89e0c4bb5cb0b83180ddd328a5637e0ef7cb3fd72abd235f0d581e",
+  "env_sha256": "7dea50050e389ca48ede1665f481d6734dcd688efd629561c7b438e6c270032c",
+  "agent_sha256": "f3fe2ea38282ed316161badafa72f59b248f6d63bd2bbcad6b6f28b2ad496bab",
+  "resume_source_training": "platform_support_heading_resume10000_20261126",
+  "stopped_container": "zxmulu-m20-python-20261126-122245-497367"
+}

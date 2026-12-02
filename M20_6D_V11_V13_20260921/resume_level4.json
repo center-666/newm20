@@ -1,0 +1,23 @@
+{
+  "job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_8192_20261116_171835",
+  "release": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921",
+  "patch": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_8192_20261116_171835/resume_level4_20261116_201535",
+  "files": [
+    {
+      "path": "source/rl_training/rl_training/v11_high_platform.py",
+      "sha256": "9dab6ec3908b542f01c8917c96c85a3495139613ff2266b21fe1246cfac8affe"
+    },
+    {
+      "path": "source/rl_training/rl_training/v11_high_platform_cfg.py",
+      "sha256": "e7bee5a51da57d2e350f68664dc58480a114b0c5d0ba48d656d48d627e0d8471"
+    },
+    {
+      "path": "source/rl_training/rl_training/v11_platform_training_env.py",
+      "sha256": "febd4144edb183ce09a5b1ec0da25a584757fcf099b3afc3279b628ae9641597"
+    },
+    {
+      "path": "source/rl_training/rl_training/v11_stair_episode_metrics.py",
+      "sha256": "80aed5cd5cf4637cdb2d9d10427d906085379e10a036d6d4a0ea22c19a018ac6"
+    }
+  ]
+}

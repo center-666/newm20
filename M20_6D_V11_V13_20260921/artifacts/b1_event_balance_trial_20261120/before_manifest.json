@@ -1,0 +1,18 @@
+[
+  {
+    "path": "source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/config/wheeled/deeprobotics_m20/v11_platform_foundation_env_cfg.py",
+    "sha256": "dcb7d7aeb44ab4ef9dc874aa5d208364d48874d74678e8f290bef3ec367a9d19"
+  },
+  {
+    "path": "scripts/tools/test_v11_stair_credit_transfer.py",
+    "sha256": "b1be6e6affc2ec46b6e14274930dd90df2a254bd2821e2537adc87dfa7491f01"
+  },
+  {
+    "path": "scripts/tools/smoke_v11_platform_foundation.py",
+    "sha256": "3bcef4fcca6ad01d4b79a81a6b58d975e531b58f8cf5a0ab37aac8fcd6f199b5"
+  },
+  {
+    "path": "scripts/tools/deploy_stair_repaired_resume.py",
+    "sha256": "b87f9276151de6c0ecb7fe63cdcf20679cd2ea621987b9e643b2db33c1896120"
+  }
+]

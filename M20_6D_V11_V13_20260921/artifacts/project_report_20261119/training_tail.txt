@@ -1,0 +1,85 @@
+HighPlatform/70cm/credit/lift_new_progress: 0.0027
+HighPlatform/70cm/credit/reach_new_progress: 0.0024
+HighPlatform/70cm/credit/rear_lift_new_progress: 0.0027
+HighPlatform/70cm/credit/rear_reach_new_progress: 0.0025
+HighPlatform/70cm/rear_follow_active_envs: 44.8750
+HighPlatform/70cm/rear_supported_wheels: 277.7500
+HighPlatform/70cm/6d/raw_candidate_fraction: 0.1997
+HighPlatform/70cm/6d/confirmed_fraction: 0.1924
+HighPlatform/70cm/6d/height_match_fraction: 1.0000
+HighPlatform/70cm/6d/height_error_mean_m: 0.0000
+HighPlatform/75cm/active_envs_envs_or_fraction: 174.2917
+HighPlatform/75cm/front_support_envs_or_fraction: 0.8218
+HighPlatform/75cm/four_support_envs_or_fraction: 0.6728
+HighPlatform/75cm/restored_envs_or_fraction: 0.5950
+HighPlatform/75cm/success_envs_or_fraction: 0.2319
+HighPlatform/75cm/completed_episodes_total: 83310.3359
+HighPlatform/75cm/successful_episodes_total: 72008.9609
+HighPlatform/75cm/outcome/route_pass_now_fraction: 0.2319
+HighPlatform/75cm/outcome/quality_success_seen_fraction: 0.5221
+HighPlatform/75cm/motion/world_forward_speed_mps: 0.7443
+HighPlatform/75cm/motion/command_forward_speed_mps: 0.7363
+HighPlatform/75cm/motion/front_bottom_height_m: 0.7136
+HighPlatform/75cm/motion/front_edge_distance_m: -2.2730
+HighPlatform/75cm/front_edge_clear_events: 0.7917
+HighPlatform/75cm/front_top_support_events: 1.0000
+HighPlatform/75cm/rear_top_support_events: 0.7917
+HighPlatform/75cm/support_audit/front_physical_wheels: 181.2500
+HighPlatform/75cm/support_audit/front_legacy_rejected_wheels: 42.6667
+HighPlatform/75cm/support_audit/rear_physical_wheels: 181.9583
+HighPlatform/75cm/support_audit/rear_legacy_rejected_wheels: 176.5833
+HighPlatform/75cm/support_audit/four_physical_support_envs: 62.5833
+HighPlatform/75cm/support_audit/four_legacy_accepted_envs: 0.0000
+HighPlatform/75cm/credit/lift_new_progress: 0.0034
+HighPlatform/75cm/credit/reach_new_progress: 0.0031
+HighPlatform/75cm/credit/rear_lift_new_progress: 0.0022
+HighPlatform/75cm/credit/rear_reach_new_progress: 0.0021
+HighPlatform/75cm/rear_follow_active_envs: 36.7083
+HighPlatform/75cm/rear_supported_wheels: 234.5833
+HighPlatform/75cm/6d/raw_candidate_fraction: 0.2023
+HighPlatform/75cm/6d/confirmed_fraction: 0.1971
+HighPlatform/75cm/6d/height_match_fraction: 1.0000
+HighPlatform/75cm/6d/height_error_mean_m: 0.0000
+          HighPlatform/phase_0_fraction: 0.0285
+          HighPlatform/phase_1_fraction: 0.1191
+          HighPlatform/phase_2_fraction: 0.1463
+          HighPlatform/phase_3_fraction: 0.0834
+          HighPlatform/phase_4_fraction: 0.6227
+HighPlatform/curriculum/max_level_height_m: 0.7500
+HighPlatform/curriculum/level_index_mean: 6.7421
+HighPlatform/curriculum/forward_net_distance_m: 2.8985
+HighPlatform/curriculum/promotion_distance_m: 4.0000
+HighPlatform/distance_curriculum/ended_samples: 3.8750
+HighPlatform/distance_curriculum/eligible_samples: 3.8750
+HighPlatform/distance_curriculum/excluded_partial_samples: 0.0000
+HighPlatform/distance_curriculum/move_up_fraction: 0.9434
+HighPlatform/distance_curriculum/move_down_fraction: 0.0566
+HighPlatform/distance_curriculum/max_level_recycle_fraction: 0.0747
+HighPlatform/distance_curriculum/last_reset_forward_distance_m: 5.3333
+HighPlatform/distance_curriculum/last_reset_demotion_distance_m: 7.6536
+HighPlatform/gate/non_platform_env_count: 7046.0000
+HighPlatform/gate/non_platform_mean_level: 6.6028
+  HighPlatform/gate/required_mean_level: 4.0000
+             HighPlatform/gate/unlocked: 1.0000
+        HighPlatform/events/front_clear: 5.0833
+      HighPlatform/events/front_support: 5.9583
+       HighPlatform/events/rear_support: 5.9583
+       HighPlatform/events/four_support: 3.1250
+       HighPlatform/scales/lin_vel_z_l2: 0.7293
+      HighPlatform/scales/ang_vel_xy_l2: 0.7293
+HighPlatform/scales/flat_orientation_l2: 0.6708
+   HighPlatform/scales/joint_torques_l2: 0.7745
+       HighPlatform/scales/joint_acc_l2: 0.7745
+   HighPlatform/scales/joint_pos_limits: 1.0000
+HighPlatform/scales/hipy_joint_pos_penalty: 0.6708
+HighPlatform/scales/knee_joint_pos_penalty: 0.6708
+     HighPlatform/scales/action_rate_l2: 0.7293
+   HighPlatform/scales/action_smooth_l2: 0.7293
+HighPlatform/scales/track_lin_vel_xy_exp: 1.0000
+HighPlatform/scales/track_ang_vel_z_exp: 0.7912
+ HighPlatform/scales/joint_acc_wheel_l2: 0.7745
+--------------------------------------------------------------------------------
+                         Iteration time: 4.16s
+                           Time elapsed: 13:29:40
+                                    ETA: 21:33:44
+

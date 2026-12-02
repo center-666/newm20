@@ -1,0 +1,259 @@
+--- before/source/rl_training/rl_training/v11_platform_transition.py
++++ after/source/rl_training/rl_training/v11_platform_transition.py
+@@ -139,6 +139,41 @@
+     return descending & (previous | ahead.any(1))
+ 
+ 
++def descent_phase(previous, level_frames, descending, down_edge, target_active,
++                  pending_rear, level_supported, clear_view, incompatible, dt,
++                  confirmation_s=.12):
++    """0 outside, 1 traversal, 2 rear handoff, 3 confirmed flat recovery.
++
++    Locked rear handoff wins over forward-map disappearance or a future face.
++    Flat exit needs continuous four-wheel level evidence, not missing B bits.
++    """
++    pending = descending & pending_rear
++    encountered = descending & (down_edge | target_active) & ~incompatible
++    retain = descending & ((previous == 1) | (previous == 2)) & ~incompatible
++    active = pending | encountered | retain
++    candidate = active & ~pending & level_supported & clear_view & ~incompatible
++    frames = torch.where(candidate, level_frames + 1, torch.zeros_like(level_frames))
++    confirmed = candidate & (frames * dt >= confirmation_s)
++    phase = torch.zeros_like(previous)
++    phase = torch.where(active, 1, phase)
++    phase = torch.where(pending, 2, phase)
++    phase = torch.where(confirmed | ((previous == 3) & descending & ~encountered & ~pending & ~incompatible), 3, phase)
++    return phase, frames
++
++
++def ascent_credit_scale(ascent, bypassed, first_completed, level_recovery, scale):
++    """Deny full motion credit after a confirmed bypass, never on approach.
++
++    Restore smoothly on confirmed level recovery. A physical target resync
++    cannot erase the entry violation or manufacture first-tread completion.
++    """
++    if not 0.0 < scale <= 1.0:
++        raise ValueError('Ascent motion-credit scale must be in (0, 1]')
++    violated = ascent & bypassed & ~first_completed
++    value = scale + (1-scale)*level_recovery.clamp(0, 1)
++    return torch.where(violated, value, torch.ones_like(value))
++
++
+ def descent_pitch_cost(gravity, wheel_x, bottom, supported, free_angle):
+     """Bound excessive nose-down relative to front/rear *supported* wheel plane.
+ 
+@@ -217,6 +252,9 @@
+         env_ids = slice(None)
+     for key in ('seen', 'descent_seen', 'frames', 'latched', 'blend'):
+         state[key][env_ids] = 0
++    for key in ('descent_phase', 'descent_level_frames'):
++        if key in state:
++            state[key][env_ids] = 0
+     if 'top_front_confirmed' in state:
+         state['top_front_confirmed'][env_ids]=False
+         state['top_front_frames'][env_ids]=0
+@@ -305,12 +343,28 @@
+     wheel_x = torch.cos(yaw)[:, None]*wheel_delta[..., 0]+torch.sin(yaw)[:, None]*wheel_delta[..., 1]
+     pitch_cost, pitch, support_pitch, pitch_valid = descent_pitch_cost(
+         robot.data.projected_gravity_b, wheel_x, bottom, supported, cfg.descent_pitch_free_rad)
+-    # Early anti-drag: arm before front wheels descend, retain through occlusion.
+-    armed = descent & (state['descent_seen'] | edges['down'])
+-    # A future high-platform face is neither a new stair nor a flat-ground exit.
+-    armed &= ~edges['blocked'] & ~edges['up']
+-    state['descent_seen'][dirty] = armed[dirty]
+-    following = descent & state['descent_seen']
++    ledger = base['descent']
++    pending_rear = descent & ledger['target_active'] & ledger['front_complete'] & ~ledger['rear_complete']
++    if 'descent_phase' not in state:
++        state['descent_phase'] = torch.zeros_like(types)
++        state['descent_level_frames'] = torch.zeros_like(types)
++    phase, level_frames = descent_phase(
++        state['descent_phase'], state['descent_level_frames'], descent, edges['down'],
++        ledger['target_active'], pending_rear,
++        (count == 4) & (spread <= cfg.level_tolerance_m) & ledger['sequence_started'],
++        level, edges['blocked'] | edges['up'], env.step_dt,
++        getattr(cfg, 'descent_level_confirmation_s', .12))
++    state['descent_phase'][dirty] = phase[dirty]
++    state['descent_level_frames'][dirty] = level_frames[dirty]
++    following = (phase == 1) | (phase == 2)
++    state['descent_seen'][dirty] = (phase > 0)[dirty]
++    # Missing forward geometry must not restore flat constraints mid-handoff.
++    # Start the existing blend ramp only AFTER confirmed exit; do not let it
++    # pre-accumulate behind the gate and jump straight to full restoration.
++    waiting = descent & (phase != 3)
++    state['blend'][dirty] = torch.where(waiting, 0., state['blend'])[dirty]
++    level_recovery = state['blend'] * level_support.float()
++    recovery = state['blend'] * (count >= 2).float() * torch.where(level_support, 1., cfg.straddling_restore_scale)
+     knee_cost, knee_angle, knee_valid = knee_geometry_cost(
+         robot.data.body_pos_w[:,state['hips']],robot.data.body_pos_w[:,state['knees']],wheels[:,2:],
+         cfg.rear_knee_min_deg,cfg.rear_knee_max_deg,cfg.rear_knee_scale_deg)
+@@ -331,15 +385,13 @@
+                   descent_body_clearance=body_clearance,descent_body_valid=body_valid,
+                   descent_body_cost=body_cost,descent_compaction_cost=compact_cost,
+                   descent_joint_deviation=joint_deviation.abs().mean(1),
+-                  rear_active=following & (level_recovery < 1), edge_visible=edge,
++                  rear_active=following, edge_visible=edge,
+                   pitch_cost=pitch_cost, pitch=pitch, support_pitch=support_pitch,
+                   pitch_valid=pitch_valid,
+                   knee_cost=(knee_cost*supported[:,2:]).sum(1)/supported[:,2:].sum(1).clamp_min(1),
+                   knee_angle=knee_angle,knee_valid=knee_valid & supported[:,2:],
+                   thigh_cost=thigh_cost,thigh_angle=thigh_angle,thigh_valid=thigh_valid & supported[:,2:],
+-                  knee_active=following & (level_recovery<1),
+-                  pending_rear=descent & base['descent']['target_active']
+-                      & base['descent']['front_complete'] & ~base['descent']['rear_complete'])
++                  knee_active=following, pending_rear=pending_rear)
+     deviation = (robot.data.joint_pos[:, state['legs']]-robot.data.default_joint_pos[:, state['legs']]).abs()
+     values['exit_pose_cost'] = ((deviation-cfg.exit_joint_slack_rad).clamp_min(0)/.5).square().mean(1).clamp_max(4)*recovery
+     for key, value in values.items():
+@@ -362,6 +414,8 @@
+         log[prefix+'/restore_blend'] = (state['blend']*active).sum()/denom
+         log[prefix+'/joint_pose_cost'] = (state['exit_pose_cost']*active).sum()/denom
+     log['Transition/descent/rear_pending_fraction'] = state['pending_rear'].sum()/descent.sum().clamp_min(1)
++    for name, code in (('traverse', 1), ('handoff', 2), ('flat_recovery', 3)):
++        log[f'Transition/descent/phase_{name}_fraction'] = (phase == code).sum()/descent.sum().clamp_min(1)
+     slope_mask=slope_active|state['latched']&incline_terrain
+     log['Transition/slope/recovery_active_fraction']=(state['latched']&incline_terrain).float().sum()/incline_terrain.sum().clamp_min(1)
+     log['Transition/slope/restore_blend']=torch.where(slope_mask,state['blend'],0.).sum()/slope_mask.sum().clamp_min(1)
+@@ -452,6 +506,8 @@
+     """Loaded landing above the locked next tread; not a swing-height penalty."""
+     from .tasks.manager_based.locomotion.velocity.mdp.v11_continuous import v11_state
+     landing=v11_state(env)['landing'];state=transition_state(env)
++    if getattr(env.cfg.v11_perception, 'enable_stair_skip_event_credit', False):
++        return landing['target_skip_event'].float()*state['ascent'].float()/env.step_dt
+     value=landing.get('skipped_tread_loaded',torch.zeros(env.num_envs,device=env.device))
+     return value*state['ascent'].float()
+ 
+@@ -520,16 +576,37 @@
+ def tracking_quality(env):
+     state = transition_state(env)
+     descent=state['descent_body_cost']+state['descent_compaction_cost']
+-    value = posture_quality(rear_drag_cost(env)+rear_knee_cost(env)+stair_skip_cost(env), excessive_descent_pitch_cost(env)+descent,
++    # Event impulses are reward settlements, not a continuous posture severity.
++    from .tasks.manager_based.locomotion.velocity.mdp.v11_continuous import v11_state
++    skipped = v11_state(env)['landing'].get('skipped_tread_loaded', torch.zeros_like(state['blend']))
++    value = posture_quality(rear_drag_cost(env)+rear_knee_cost(env)+skipped*state['ascent'], excessive_descent_pitch_cost(env)+descent,
+                             recovery_clearance_cost(env)+state['exit_pose_cost'],
+                             env.cfg.v11_platform_transition.tracking_floor)
+     state.setdefault('metrics', {})['Transition/tracking_quality_mean'] = value.mean()
+     return value
+ 
+ 
++def ascent_motion_credit(env, progress=False):
++    from .tasks.manager_based.locomotion.velocity.mdp.v11_continuous import v11_state
++    state = transition_state(env)
++    if not getattr(env.cfg.v11_perception, 'enable_stair_skip_event_credit', False):
++        return torch.ones_like(state['blend'])
++    landing = v11_state(env)['landing']
++    cfg = env.cfg.v11_platform_transition
++    scale = cfg.ascent_skip_progress_scale if progress else cfg.ascent_skip_tracking_scale
++    value = ascent_credit_scale(state['ascent'], landing.get('entry_bypass_paid', torch.zeros_like(state['ascent'])),
++                                landing['first_tread_completed'], state['level_recovery'], scale)
++    name = 'progress' if progress else 'linear'
++    mask = state['ascent']
++    state['metrics'][f'Transition/ascent/{name}_credit_scale'] = torch.where(mask, value, 0.).sum()/mask.sum().clamp_min(1)
++    state['metrics']['Transition/ascent/first_tread_completed_fraction'] = (landing['first_tread_completed'] & mask).sum()/mask.sum().clamp_min(1)
++    state['metrics']['Transition/ascent/target_skip_events'] = (landing['target_skip_event'] & mask).sum().float()
++    return value
++
++
+ def posture_track_linear(env, **kwargs):
+     from .tasks.manager_based.locomotion.velocity.mdp.rewards import track_lin_vel_xy_exp
+-    return track_lin_vel_xy_exp(env, **kwargs)*descent_stance_quality(env)
++    return track_lin_vel_xy_exp(env, **kwargs)*descent_stance_quality(env)*ascent_motion_credit(env)
+ 
+ 
+ def posture_track_yaw(env, **kwargs):
+@@ -539,7 +616,7 @@
+ 
+ def posture_forward_progress(env, **kwargs):
+     from .tasks.manager_based.locomotion.velocity.mdp.v11_continuous import v11_world_forward_progress_reward
+-    return v11_world_forward_progress_reward(env, **kwargs)*descent_stance_quality(env)
++    return v11_world_forward_progress_reward(env, **kwargs)*descent_stance_quality(env)*ascent_motion_credit(env, progress=True)
+ 
+ 
+ def recovery_joint_cost(env, **kwargs):
+--- before/source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/mdp/v11_continuous.py
++++ after/source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/mdp/v11_continuous.py
+@@ -285,6 +285,9 @@
+         zero(name)
+     for name in ("crossing_gap_steps", "support_gap_steps", "target_lost_steps"):
+         zero(name)
++    for name in ('target_skip_count', 'target_skip_paid', 'target_skip_event'):
++        if name in state:
++            zero(name)
+     for name in ("reference_valid","target_match_valid","alternation_violation_latched",
+                  "alternation_violation_confirmed","missed_tread_steps"):
+         zero(name)
+@@ -325,6 +328,11 @@
+     _v11_initialize_landing(env, asset)
+     state, cfg = env._v11_landing, env.cfg.v11_perception
+     strict_steps = bool(getattr(cfg, 'strict_stair_step_order', False))
++    skip_events = strict_steps and bool(getattr(cfg, 'enable_stair_skip_event_credit', False))
++    if skip_events and 'first_tread_completed' not in state:
++        for key in ('first_tread_completed', 'target_skip_paid', 'target_skip_event'):
++            state[key] = torch.zeros(env.num_envs, device=env.device, dtype=torch.bool)
++        state['target_skip_count'] = torch.zeros(env.num_envs, 2, device=env.device, dtype=torch.long)
+     if strict_steps and 'locked_lower_z' not in state:
+         for key in ('locked_lower_z','locked_upper_z','skipped_tread_loaded'):
+             state[key] = torch.zeros(env.num_envs,device=env.device)
+@@ -558,6 +566,19 @@
+         )
+     state["crossing"] |= crossing_now
+     force_norm = forces.norm(dim=-1)
++    if skip_events:
++        from rl_training.v11_stair_entry import first_tread_bypass
++        # One confirmed violation per locked face; either front can expose it.
++        # Different front support heights do not hide a skipped target.
++        loaded = (forces[..., 2] > float(cfg.contact_force_threshold)) & crossing_now
++        count, paid, skip_event = first_tread_bypass(
++            wheel_bottom, loaded, target_upper_z, state['reference_valid'] & active,
++            torch.zeros_like(active), state['target_skip_count'], state['target_skip_paid'],
++            int(cfg.front_support_confirmation_frames), float(cfg.upper_support_tolerance))
++        state['target_skip_count'] = count
++        state['target_skip_paid'] = paid
++        # Entry already pays first_tread_bypass: do not charge it twice.
++        state['target_skip_event'] = skip_event & state['sequence_started']
+     if strict_steps and getattr(cfg,'stair_entry_geometry_guard',False):
+         from rl_training.v11_stair_entry import first_tread_bypass
+         if 'entry_bypass_count' not in state:
+@@ -729,6 +750,9 @@
+     )
+     state["landing_event"] = event
+     state["first_completion_event"] = first_event
++    if skip_events:
++        # Unlike sequence_started, this ledger is never set by physical resync.
++        state['first_tread_completed'] |= first_event
+     state["alternating_completion_event"] = alternating_event
+     state["same_side_repeat_event"] = repeat_event
+     state["simultaneous_completion_event"] = simultaneous_event
+--- before/source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/config/wheeled/deeprobotics_m20/v11_continuous_env_cfg.py
++++ after/source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/config/wheeled/deeprobotics_m20/v11_continuous_env_cfg.py
+@@ -114,6 +114,8 @@
+     # Off by default so legacy V11 variants retain their existing descent
+     # lifecycle.  V11-FD opts in to the persistent front-to-rear closure.
+     enable_persistent_descent_rear_phase: bool = False
++    # Foundation task opt-in; preserve other original V11 variants.
++    enable_stair_skip_event_credit: bool = False
+     # Once both front wheels are confirmed on the lower tread, the locked edge
+     # may leave the forward scan while the rear wheels follow.  This bounds
+     # that retained phase so a failed descent cannot hold stale geometry.
+--- before/source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/config/wheeled/deeprobotics_m20/v11_platform_foundation_env_cfg.py
++++ after/source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/config/wheeled/deeprobotics_m20/v11_platform_foundation_env_cfg.py
+@@ -47,6 +47,9 @@
+     exit_joint_slack_rad: float = .15
+     descent_min_body_clearance_m: float = .43
+     descent_clearance_scale_m: float = .12
++    descent_level_confirmation_s: float = .12
++    ascent_skip_tracking_scale: float = .70
++    ascent_skip_progress_scale: float = .25
+ 
+ 
+ @configclass
+@@ -62,6 +65,7 @@
+         self.v11_perception.min_step_height = .08
+         self.v11_perception.max_step_height = .22
+         self.v11_perception.enable_persistent_descent_rear_phase = True
++        self.v11_perception.enable_stair_skip_event_credit = True
+         self.v11_perception.require_first_l1_before_next_edge = True
+         # Task-local opt-in: every credited face is adjacent; alternating or
+         # bilateral completions are accepted. The original V11 is unchanged.

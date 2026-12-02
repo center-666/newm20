@@ -1,0 +1,37 @@
+{
+  "repository": "https://github.com/DeepRoboticsLab/sdk_deploy",
+  "commit": "20279073bc43522aa06b0abf611bb2daaa53d87d",
+  "scope": "Selected original source reference files; not full ROS2 workspace",
+  "files": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/DeepRoboticsLab/sdk_deploy/20279073bc43522aa06b0abf611bb2daaa53d87d/README.md",
+      "sha256": "204fc0b72ca5fd00f66ddbece5eaba0e9f1e0867ec6233a5393f6ea1b7d8170d"
+    },
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/DeepRoboticsLab/sdk_deploy/20279073bc43522aa06b0abf611bb2daaa53d87d/LICENSE",
+      "sha256": "a5faaa5866c9b0414a6f5fe02724e2178b4f0b07426c77b7f3beb3e05f112c94"
+    },
+    {
+      "path": "src/M20_sdk_deploy/README.md",
+      "url": "https://raw.githubusercontent.com/DeepRoboticsLab/sdk_deploy/20279073bc43522aa06b0abf611bb2daaa53d87d/src/M20_sdk_deploy/README.md",
+      "sha256": "dc7fbfa057aeef4f702628b86beb50bcbddd180e411e41fd6f3e968181d1e6af"
+    },
+    {
+      "path": "src/M20_sdk_deploy/interface/robot/simulation/mujoco_simulation_ros2.py",
+      "url": "https://raw.githubusercontent.com/DeepRoboticsLab/sdk_deploy/20279073bc43522aa06b0abf611bb2daaa53d87d/src/M20_sdk_deploy/interface/robot/simulation/mujoco_simulation_ros2.py",
+      "sha256": "2a05e3f064437e2e2898cdee4e5554abacde4c5ffee5267179e2378281dc0d75"
+    },
+    {
+      "path": "src/M20_sdk_deploy/run_policy/m20_policy_runner.hpp",
+      "url": "https://raw.githubusercontent.com/DeepRoboticsLab/sdk_deploy/20279073bc43522aa06b0abf611bb2daaa53d87d/src/M20_sdk_deploy/run_policy/m20_policy_runner.hpp",
+      "sha256": "fb58c72289ccdc2a683422b13717a417d0737ea2b7abcc71b36e3374ced8956a"
+    },
+    {
+      "path": "src/M20_sdk_deploy/run_policy/policy_runner_base.hpp",
+      "url": "https://raw.githubusercontent.com/DeepRoboticsLab/sdk_deploy/20279073bc43522aa06b0abf611bb2daaa53d87d/src/M20_sdk_deploy/run_policy/policy_runner_base.hpp",
+      "sha256": "e07fa87129d2aa86dc2c66fcc0216ed6570c398b93893c100b54c2a5f6ac458f"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "path": "source/rl_training/rl_training/v11_b1_course_cfg.py",
+    "sha256": "1490cf4903ee91324f4a5d0bb1fd558dd7043203ebb538feff023565b616edbf",
+    "before_sha256": "f6d059fb9eb290a78994dca3b5b5f388ca45e34352221b0527bd42c54d5b3f21"
+  },
+  {
+    "path": "scripts/tools/test_v11_b1_course.py",
+    "sha256": "66af590d243d50e9ae4b6612a6d492daec9751a370e4dfb890a4778a8c8ec49e",
+    "before_sha256": "15ab43d4e95976aba778b0e4858649de920e473cad7bf8c0b9527977df2423fd"
+  },
+  {
+    "path": "scripts/tools/smoke_v11_platform_foundation.py",
+    "sha256": "fc76c45455e10d6f811cc70c1a2265e70e2c865f4acb3aaf768d85e423ced8fd",
+    "before_sha256": "76d62afd8e33c1fdef998e3d6780a99565be2bdacbdad4da5b9819ee3f623a1b"
+  }
+]

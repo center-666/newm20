@@ -1,0 +1,21 @@
+{
+  "bundle": "C:\\Users\\zhongxin\\shixidoc\\DeepRobotics_M20\\M20_V11_HighPlatform_50_80cm_rough5cm_resume\\sim2sim_artifacts\\model_v11_fresh_10600_0e476945",
+  "run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-17_11-51-15_v11_platform_fresh_20261117_194852",
+  "checkpoint_source": "model_10600.pt",
+  "iteration": 10600,
+  "files": {
+    "checkpoint.pt": {
+      "sha256": "3ee39b5772b8b8a6e36e4fb161e34f0327da9b954209d2cbbdb0fdb25f7f8f4e",
+      "bytes": 8010819
+    },
+    "env.yaml": {
+      "sha256": "435e631788d549f2135919852bf573bc08e190fb361a52ba73e2a4fbcf154b7e",
+      "bytes": 90205
+    },
+    "agent.yaml": {
+      "sha256": "4cab99dcee37c14744d9080572a787c7b1d7dfb224f23d5f2cf27c09e42af716",
+      "bytes": 1088
+    }
+  },
+  "note": "Saved server model; does not include unsynchronized local reward changes."
+}

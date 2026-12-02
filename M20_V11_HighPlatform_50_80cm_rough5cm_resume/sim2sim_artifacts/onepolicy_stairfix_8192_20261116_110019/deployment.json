@@ -1,0 +1,9 @@
+{
+  "name": "onepolicy_stairfix_8192_20261116_110019",
+  "job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/onepolicy_stairfix_8192_20261116_110019",
+  "release": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/onepolicy_stairfix_8192_20261116_110019",
+  "archive_sha256": "6d0483cb7f8741fffaaaf86d7ee13535afa3f2c3e9457d43295cf41eab38a540",
+  "task": "M20-OnePolicy-V11-History-v0",
+  "num_envs": 8192,
+  "iterations": 30000
+}

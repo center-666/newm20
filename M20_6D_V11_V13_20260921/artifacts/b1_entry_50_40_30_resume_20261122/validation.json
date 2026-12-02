@@ -1,0 +1,21 @@
+{
+  "v11_tests": 137,
+  "metrics_tests": 3,
+  "passed": true,
+  "isaac_smoke": "PASS",
+  "stages": [
+    0.5,
+    0.4,
+    0.3
+  ],
+  "course_columns": 6,
+  "ordinary_ascent_columns": 23,
+  "target_iteration": 50000,
+  "resume_iteration": 33200,
+  "remaining_iterations": 16800,
+  "runtime_verified": true,
+  "tensorboard_verified": true,
+  "active_course_envs": 492,
+  "all_start_at_50cm": true,
+  "predecessor_deleted_after_new_checkpoint": true
+}

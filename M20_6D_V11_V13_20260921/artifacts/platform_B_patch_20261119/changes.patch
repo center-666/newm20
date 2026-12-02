@@ -1,0 +1,193 @@
+--- before/v11_high_platform.py
++++ after/v11_high_platform.py
+@@ -25,7 +25,10 @@
+             ids.append(i[0]);contacts.append(j[0])
+         leg_names=[f'{side}_{joint}_joint' for side in ('fl','fr','hl','hr') for joint in ('hipy','knee')]
+         legs,names=robot.find_joints(leg_names,preserve_order=True);assert names==leg_names
++        rear_hips,names=robot.find_bodies(['hl_hipy','hr_hipy'],preserve_order=True)
++        assert names==['hl_hipy','hr_hipy']
+         s=dict(ids=ids,contacts=contacts,legs=legs,step=torch.full((n,),-1,dtype=torch.long,device=device),
++            rear_hips=rear_hips,transfer_age=torch.zeros(n,device=device),
+             ledge_index=torch.zeros(n,dtype=torch.long,device=device),
+             first_ledge_top=torch.zeros(n,dtype=torch.bool,device=device),first_ledge_recovered=torch.zeros(n,dtype=torch.bool,device=device),
+             paid=torch.zeros(n,6,dtype=torch.bool,device=device),events=torch.zeros(n,6,dtype=torch.bool,device=device),
+@@ -144,6 +147,20 @@
+     recovery_frames=core.advance_top_recovery_frames(s['top'],newly_top,s['restore_progress_frames'])
+     s['restore_progress_frames'][dirty]=recovery_frames[dirty]
+     root=raw_root-offset
++    # Separate first-front support memory (paid) from current physical support.
++    # Wheel sidewall contact is not a lower-floor support measurement.
++    loaded=(forces[...,2]>cfg.support_force_n)&(forces[...,2]>forces[...,:2].norm(dim=-1))
++    ground=(bottom[...,2].abs()<cfg.support_height_tolerance_m)&(bottom[...,0]<face-.09)
++    loaded &= ground | supported
++    transfer,transfer_phase=core.transfer_phase(s['front_support_paid'],rear_confirmed,loaded[:,2:],s['top'],m)
++    completed_transfer_duration=torch.where(newly_top,s['transfer_age'],0.)
++    s['transfer_age'][dirty]=torch.where(transfer,s['transfer_age']+env.step_dt,0.)[dirty]
++    height_cost,support_clearance,support_valid,height_floor=core.transfer_support_height(
++        root,bottom,loaded,supported[:,:2],transfer,
++        getattr(cfg,'transfer_single_front_min_m',.35),getattr(cfg,'transfer_double_front_min_m',.38),
++        getattr(cfg,'transfer_height_scale_m',.10))
++    ramp=(s['transfer_age']/max(getattr(cfg,'transfer_height_ramp_s',.15),env.step_dt)).clamp(0,1)
++    s['transfer_height_cost']=height_cost*ramp*float(getattr(cfg,'transfer_height_enabled',False))
+     gravity=robot.data.projected_gravity_b
+     pose=(robot.data.joint_pos[:,s['legs']]-robot.data.default_joint_pos[:,s['legs']]).abs()
+     joint_excess=(pose-.35).clamp_min(0).square().mean(1)
+@@ -305,11 +322,58 @@
+     metrics['HighPlatform/double/active_envs']=double.sum().float()
+     metrics['HighPlatform/double/second_stage_fraction']=(second&double).sum()/double.sum().clamp_min(1)
+     metrics['HighPlatform/double/first_recovered_fraction']=(s['first_ledge_recovered']&double).sum()/double.sum().clamp_min(1)
++    # Phase-conditioned diagnostics; no pitch-rate cost or quality gate in B.
++    roll=torch.atan2(-gravity[:,1],-gravity[:,2])
++    omega=robot.data.root_ang_vel_b
++    pitch_rate=(torch.cos(roll)*omega[:,1]-torch.sin(roll)*omega[:,2]).abs()
++    rear_length=(robot.data.body_pos_w[:,s['ids'][2:]]-robot.data.body_pos_w[:,s['rear_hips']]).norm(dim=-1)
++    torque=getattr(robot.data,'applied_torque',None)
++    limits=getattr(robot.data,'joint_effort_limits',None)
++    torque_valid=torque is not None and limits is not None
++    if torque_valid:
++        selected=torque[:,s['legs'][4:]];limit=limits[:,s['legs'][4:]]
++        torque_rows=torch.isfinite(selected).all(1)&torch.isfinite(limit).all(1)&(limit>0).all(1)
++        near_limit=(selected.abs()>=.98*limit).float().mean(1)
++    else:
++        torque_rows=torch.zeros_like(m);near_limit=torch.zeros_like(height)
++    metrics['HighPlatform/transfer/first_front_events']=((s['front_support_event'].any(1))&(s['transfer_age']<=env.step_dt+1e-6)&m).sum().float()
++    first_event=s['front_support_event'].any(1)&(s['transfer_age']<=env.step_dt+1e-6)&m
++    metrics['HighPlatform/transfer/first_front_episode_time_s']=torch.where(first_event,env.episode_length_buf*env.step_dt,0.).sum()/first_event.sum().clamp_min(1)
++    metrics['HighPlatform/transfer/completed_duration_s']=completed_transfer_duration.sum()/newly_top.sum().clamp_min(1)
++    for label,phase_mask in (
++        ('single_front',transfer&(supported[:,:2].sum(1)==1)),
++        ('double_front',transfer&supported[:,:2].all(1)),
++        ('front_support_lost',transfer&~supported[:,:2].any(1)),
++        ('rear_swing',transfer&(transfer_phase==2)),('four_recovery',m&s['top'])):
++        den=phase_mask.sum().clamp_min(1);prefix='HighPlatform/transfer/'+label+'/'
++        good=phase_mask&support_valid;ngood=good.sum().clamp_min(1)
++        metrics[prefix+'env_count']=phase_mask.sum().float()
++        metrics[prefix+'support_geometry_valid_fraction']=good.sum()/den
++        metrics[prefix+'support_height_m']=torch.where(good,support_clearance,0.).sum()/ngood
++        metrics[prefix+'support_height_min_m']=torch.where(good.any(),torch.where(good,support_clearance,torch.inf).amin(),0.)
++        # Infrequent cross-environment quantile; trajectory P05 remains an
++        # offline evaluation metric, not an average of these batch quantiles.
++        if step % int(getattr(cfg,'transfer_diagnostic_interval_steps',50)) == 0:
++            samples=support_clearance[good]
++            metrics[prefix+'support_height_batch_p05_m']=torch.quantile(samples,.05) if samples.numel() else height.new_tensor(0.)
++        metrics[prefix+'height_cost']=torch.where(phase_mask,s['transfer_height_cost'],0.).sum()/den
++        metrics[prefix+'pitch_rate_max_rad_s']=torch.where(phase_mask,pitch_rate,0.).amax()
++        metrics[prefix+'elapsed_mean_s']=torch.where(phase_mask,s['transfer_age'],0.).sum()/den
++        metrics[prefix+'rear_leg_length_min_m']=torch.where(phase_mask.any(),torch.where(phase_mask[:,None],rear_length,torch.inf).amin(),0.)
++        tv=phase_mask&torque_rows
++        metrics[prefix+'rear_torque_valid_fraction']=tv.sum()/den
++        metrics[prefix+'rear_torque_near_limit_fraction']=torch.where(tv,near_limit,0.).sum()/tv.sum().clamp_min(1)
++        metrics[prefix+'wall_impact_events']=(s['wall_impact']&phase_mask).sum().float()
++        for j,name in enumerate(('hl_hipy','hl_knee','hr_hipy','hr_knee')):
++            values=robot.data.joint_pos[:,s['legs'][4+j]]
++            metrics[prefix+name+'_rad']=torch.where(phase_mask,values,0.).sum()/den
+     s['metrics']=metrics
+     return s
+ 
+ 
+ def clear_ledge_state(s,high):
++    for key in ('transfer_age','transfer_height_cost'):
++        if key in s:s[key][high]=0
+     for key in ('paid','events','front_frames','top_frames','restore_progress_frames','restore_frames','front','top',
+                 'recovered','success','success_event','recover_x','previous','previous_valid','active','minimum','crossed',
+                 'route_reward_paid','quality_success',
+@@ -630,3 +694,6 @@
+ 
+ 
+ def rear_transfer_stall_cost(env):return state(env)['rear_stall_cost']
++
++
++def transfer_height_cost(env):return state(env)['transfer_height_cost']
+--- before/v11_high_platform_core.py
++++ after/v11_high_platform_core.py
+@@ -25,6 +25,55 @@
+     current=torch.nan_to_num(current,nan=0.,posinf=0.,neginf=0.)
+     delta=(gamma*current-previous)*initialized[:,None,None]
+     return current,delta.mean(1)
++
++
++def transfer_support_height(root, bottom, loaded, front_on_top, active,
++                            single_min=.35, double_min=.38, scale=.10):
++    """Root height above an enclosing loaded contact triangle, NOT belly gap.
++
++    Only 3+ finite supports, spanning front/rear, enclosing root xy. Choose
++    the largest-area valid triangle; never extrapolate from swinging wheels.
++    Floors are provisional B-experiment envelopes, not feasible-height proofs.
++    """
++    if not 0 < single_min <= double_min or scale <= 0:
++        raise ValueError('Invalid platform transfer height envelope')
++    finite=torch.isfinite(bottom).all(-1)
++    loaded=loaded & finite
++    safe=torch.nan_to_num(bottom,nan=0.,posinf=0.,neginf=0.)
++    r=torch.nan_to_num(root,nan=0.,posinf=0.,neginf=0.)
++    planes=[];areas=[];valids=[]
++    for i,j,k in ((0,1,2),(0,1,3),(0,2,3),(1,2,3)):
++        a,b,c=safe[:,i],safe[:,j],safe[:,k]
++        u,v,w=b[:,:2]-a[:,:2],c[:,:2]-a[:,:2],r[:,:2]-a[:,:2]
++        det=u[:,0]*v[:,1]-u[:,1]*v[:,0]
++        denom=torch.where(det.abs()>1e-8,det,torch.ones_like(det))
++        s=(w[:,0]*v[:,1]-w[:,1]*v[:,0])/denom
++        t=(u[:,0]*w[:,1]-u[:,1]*w[:,0])/denom
++        ok=loaded[:,i]&loaded[:,j]&loaded[:,k]&(det.abs()>.01)
++        ok &= (s>=-1e-5)&(t>=-1e-5)&(s+t<=1+1e-5)
++        planes.append(a[:,2]+s*(b[:,2]-a[:,2])+t*(c[:,2]-a[:,2]))
++        areas.append(det.abs());valids.append(ok)
++    valid=torch.stack(valids,1)
++    area=torch.stack(areas,1)
++    slot=torch.where(valid,area,torch.full_like(area,-1.)).argmax(1)
++    plane=torch.stack(planes,1).gather(1,slot[:,None]).squeeze(1)
++    good=valid.any(1)&torch.isfinite(root).all(1)&(front_on_top & loaded[:,:2]).any(1)&active
++    clearance=torch.where(good,r[:,2]-plane,0.)
++    count=(front_on_top & loaded[:,:2]).sum(1)
++    lower=torch.where(count>=2,root.new_tensor(double_min),root.new_tensor(single_min))
++    cost=((lower-clearance).clamp_min(0)/scale).square().clamp_max(1)
++    return torch.where(good,cost,0.),clearance,good,lower
++
++
++def transfer_phase(front_paid, rear_supported, rear_loaded, top, mask):
++    """Memory arms transfer; current support alone describes unloading/swing."""
++    active=mask & front_paid.any(1) & ~top
++    phase=torch.zeros_like(top,dtype=torch.long)
++    phase=torch.where(active,1,phase)
++    phase=torch.where(active & (~rear_loaded).any(1),2,phase)
++    phase=torch.where(active & rear_supported.all(1),3,phase)
++    phase=torch.where(mask & top,4,phase)
++    return active,phase
+ 
+ 
+ def wall_contact_cost(centers,forces,height,face,velocity,previous_velocity,previous_valid,
+--- before/v11_high_platform_cfg.py
++++ after/v11_high_platform_cfg.py
+@@ -69,12 +69,24 @@
+     wall_approach_speed_mps: float=.15
+     stable_recovery_weight: float=2.5
+     rear_transfer_stall_weight: float=-.5
++    # B-only experiment: independently disable this term for equal-budget A0.
++    transfer_height_enabled: bool=True
++    transfer_height_weight: float=-.5
++    transfer_single_front_min_m: float=.35
++    transfer_double_front_min_m: float=.38
++    transfer_height_scale_m: float=.10
++    transfer_height_ramp_s: float=.15
++    transfer_diagnostic_interval_steps: int=50
+     platform_gate_mean_level: float=4.0
+ 
+ 
+ def install(cfg):
+     terrain=cfg.scene.terrain.terrain_generator
+     hp_cfg=cfg.single_platform
++    if not (0 < hp_cfg.transfer_single_front_min_m <= hp_cfg.transfer_double_front_min_m
++            and hp_cfg.transfer_height_scale_m > 0 and hp_cfg.transfer_height_ramp_s > 0
++            and hp_cfg.transfer_height_weight <= 0 and hp_cfg.transfer_diagnostic_interval_steps > 0):
++        raise ValueError('Invalid B-experiment transfer-height configuration')
+     if not 0<=hp_cfg.max_init_platform_level<len(hp_cfg.height_levels):
+         raise ValueError('Initial high-platform level is outside the height table')
+     lo,hi=hp_cfg.forward_command_range_mps
+@@ -155,6 +167,7 @@
+     cfg.rewards.high_platform_wall_squeeze=RewTerm(func=hp.wall_squeeze_cost,weight=cfg.single_platform.wall_squeeze_weight)
+     cfg.rewards.high_platform_stable_recovery=RewTerm(func=hp.stable_recovery_reward,weight=cfg.single_platform.stable_recovery_weight)
+     cfg.rewards.high_platform_rear_transfer_stall=RewTerm(func=hp.rear_transfer_stall_cost,weight=cfg.single_platform.rear_transfer_stall_weight)
++    cfg.rewards.high_platform_transfer_height=RewTerm(func=hp.transfer_height_cost,weight=cfg.single_platform.transfer_height_weight)
+     for name in vars(cfg.terminations):
+         term=getattr(cfg.terminations,name)
+         if isinstance(term,DoneTerm) and name not in ('time_out','illegal_contact'):

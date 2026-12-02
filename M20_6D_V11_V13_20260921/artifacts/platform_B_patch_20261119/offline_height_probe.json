@@ -1,0 +1,77 @@
+{
+  "scope": "Saved trace offline diagnostic, evaluator on masks and vertical contact only; horizontal-force rejection unavailable; no Isaac replay, no dynamic feasibility proof",
+  "results": [
+    {
+      "iteration": 8600,
+      "case": "platform50_50cm_v0.6",
+      "active_samples": 65,
+      "valid_fraction": 0.35384616255760193,
+      "cost_nonzero_fraction_of_active": 0.13846154510974884,
+      "clearance_min_m": 0.3620113134384155,
+      "unramped_cost_integral": 0.003688417375087738
+    },
+    {
+      "iteration": 8600,
+      "case": "platform50_50cm_v0.9",
+      "active_samples": 56,
+      "valid_fraction": 0.375,
+      "cost_nonzero_fraction_of_active": 0.125,
+      "clearance_min_m": 0.37040698528289795,
+      "unramped_cost_integral": 0.0006123099592514336
+    },
+    {
+      "iteration": 8600,
+      "case": "platform60_60cm_v0.6",
+      "active_samples": 61,
+      "valid_fraction": 0.2950819730758667,
+      "cost_nonzero_fraction_of_active": 0.09836065769195557,
+      "clearance_min_m": 0.3720587491989136,
+      "unramped_cost_integral": 0.000323917658533901
+    },
+    {
+      "iteration": 8600,
+      "case": "platform60_60cm_v0.9",
+      "active_samples": 44,
+      "valid_fraction": 0.3181818127632141,
+      "cost_nonzero_fraction_of_active": 0.0,
+      "clearance_min_m": 0.40082085132598877,
+      "unramped_cost_integral": 0.0
+    },
+    {
+      "iteration": 10200,
+      "case": "platform50_50cm_v0.6",
+      "active_samples": 78,
+      "valid_fraction": 0.5769230723381042,
+      "cost_nonzero_fraction_of_active": 0.012820512987673283,
+      "clearance_min_m": 0.3789405822753906,
+      "unramped_cost_integral": 2.2447115952672902e-06
+    },
+    {
+      "iteration": 10200,
+      "case": "platform50_50cm_v0.9",
+      "active_samples": 69,
+      "valid_fraction": 0.5072463750839233,
+      "cost_nonzero_fraction_of_active": 0.0,
+      "clearance_min_m": 0.3994786739349365,
+      "unramped_cost_integral": 0.0
+    },
+    {
+      "iteration": 10200,
+      "case": "platform60_60cm_v0.6",
+      "active_samples": 81,
+      "valid_fraction": 0.48148149251937866,
+      "cost_nonzero_fraction_of_active": 0.012345679104328156,
+      "clearance_min_m": 0.3780527710914612,
+      "unramped_cost_integral": 7.5833636401512194e-06
+    },
+    {
+      "iteration": 10200,
+      "case": "platform60_60cm_v0.9",
+      "active_samples": 69,
+      "valid_fraction": 0.47826087474823,
+      "cost_nonzero_fraction_of_active": 0.05797101557254791,
+      "clearance_min_m": 0.3487803339958191,
+      "unramped_cost_integral": 0.0031803527381271124
+    }
+  ]
+}

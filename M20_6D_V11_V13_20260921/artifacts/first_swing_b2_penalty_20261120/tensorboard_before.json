@@ -1,0 +1,15 @@
+{
+  "pid": 407416,
+  "cmd": "407416 python3 -c import json,subprocess,urllib.request from pathlib import Path lines=subprocess.check_output(['ps','-eo','pid,args'],text=True).splitlines() procs=[l for l in lines if '/tensorboard.main' in l and '--port 6006' in l] assert len(procs)==1,procs pid=int(procs[0].strip().split(None,1)[0]);cmd=procs[0].strip() try:tags=json.load(urllib.request.urlopen('http://127.0.0.1:6006/data/plugin/scalars/tags',timeout=5));err=None except Exception as e:tags={};err=repr(e) print(json.dumps(dict(pid=pid,cmd=cmd,visible=list(tags),error=err)))",
+  "visible": [
+    "v11_stair_review_resume4000_20261118_115124",
+    "V11_original",
+    "stair_B1_placement_load_trial500_resume11400_20261120_172159",
+    "high_platform_fresh_v11_platform_fresh_20261117_194852",
+    "high_platform_fresh_v11_platform_fresh_reapply_20261118_222356",
+    "stair_platform_resume8000_20261119_153921",
+    "stair_support_repaired_resume11400_20261120_133233",
+    "stair_first_swing_B2_penalty500_resume11899_20261120_191323"
+  ],
+  "error": null
+}

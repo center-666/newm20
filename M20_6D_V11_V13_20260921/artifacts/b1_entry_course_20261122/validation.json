@@ -1,0 +1,10 @@
+{
+  "v11_cpu_tests": 137,
+  "episode_metric_tests": 3,
+  "all_passed": true,
+  "platform_reward_functions_unchanged": true,
+  "foundation_reward_configuration_unchanged": true,
+  "server_modified": false,
+  "isaac_runtime_tested": false,
+  "network_dimensions_unchanged": true
+}

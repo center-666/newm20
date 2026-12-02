@@ -1,0 +1,31 @@
+{
+  "selected_iteration": 1000,
+  "selected_bundle": "DeepRobotics_M20\\M20_V11_HighPlatform_50_80cm_rough5cm_resume\\sim2sim_artifacts\\model_v11_1000_candidate",
+  "selection_basis": "Best fixed-scene MuJoCo stair traverse among tested V11 checkpoints: 8.32 s, terminal base height 1.05 m; other tested checkpoints were slower and/or finished lower.",
+  "task": "M20-Stair-Continuous-Landing-V11-v0",
+  "models": {
+    "1000": {
+      "bundle": "DeepRobotics_M20\\M20_V11_HighPlatform_50_80cm_rough5cm_resume\\sim2sim_artifacts\\model_v11_1000_candidate",
+      "checkpoint_sha256": "3c3615a28f817fc77cb3b1c116a15add87b0a885616dee06181e5e6299deb7f5",
+      "evaluation": "policy_terrain_validation_v11_model1000_30s.json"
+    },
+    "10000": {
+      "bundle": "DeepRobotics_M20\\M20_V11_HighPlatform_50_80cm_rough5cm_resume\\sim2sim_artifacts\\model_v11_10000_candidate",
+      "checkpoint_sha256": "e7a8ccbd5e90d22f7ed033ea7223c297bb5380619bce24c92e9a9bf5c25520ac",
+      "evaluation": "policy_terrain_validation_v11_model10000_30s.json"
+    },
+    "20000": {
+      "bundle": "DeepRobotics_M20\\M20_V11_HighPlatform_50_80cm_rough5cm_resume\\sim2sim_artifacts\\model_v11_20000_candidate",
+      "checkpoint_sha256": "28e91e7331f78b48a14bc6fe381b02e9c9ba9bc5a33bea9005742c59a08908df",
+      "evaluation": "policy_terrain_validation_v11_model20000_30s.json"
+    }
+  },
+  "workbench": "20261116_150226_623211_workbench",
+  "ui_default_bundle": "DeepRobotics_M20\\M20_V11_HighPlatform_50_80cm_rough5cm_resume\\sim2sim_artifacts\\model_v11_1000_candidate",
+  "all_terrain_pass_count": {
+    "1000": "7/14",
+    "10000": "7/14",
+    "20000": "7/14"
+  },
+  "warning": "Fixed deterministic MuJoCo checks only; platform sites were not passed and this is not sim2real validation."
+}

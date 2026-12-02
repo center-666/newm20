@@ -1,0 +1,9 @@
+{
+  "iteration": 79800,
+  "source_run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_rear_reach15_resume_to85999_20261126/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-26_07-46-58_stair_rear_reach15_resume_to85999_20261126",
+  "sha256": {
+    "checkpoint.pt": "bf8877a5f731171fc160f500d1135de4f2a781098c01aca9b3873cb125b26668",
+    "env.yaml": "0d8b5a65173e5b1fd04d68b5dbc96c7329217dfb49b09e9e929fd8cee2292f1f",
+    "agent.yaml": "3ba84c497d8405284f25940f2977ab78512e557141f2d47317c52af401fb286f"
+  }
+}

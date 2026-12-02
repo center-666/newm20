@@ -1,0 +1,13 @@
+{
+  "job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411",
+  "run": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/logs/rsl_rl/M20-V11-Platform-Foundation/v11_platform_credit_resume_20261117_140240",
+  "checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-16_12-36-33_global4_resume/model_4000.pt",
+  "checkpoint_iteration": 4000,
+  "remaining_iterations": 26000,
+  "target_iteration": 30000,
+  "save_interval": 200,
+  "num_envs": 8192,
+  "pid": 127669,
+  "resume": true,
+  "started_utc": "2026-11-17T06:05:05Z"
+}

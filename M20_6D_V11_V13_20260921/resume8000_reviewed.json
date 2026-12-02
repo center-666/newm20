@@ -1,0 +1,207 @@
+{
+  "job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_platform_resume8000_20261119_153921",
+  "release": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921",
+  "previous": {
+    "job": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/fresh_from_zero_reapply_20261118_222356",
+    "release": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921",
+    "task": "M20-HighPlatform-V11-Foundation-v0",
+    "run_name": "v11_platform_fresh_reapply_20261118_222356",
+    "container": "zxmulu-m20-python-20261118-142432-358405",
+    "num_envs": 8192,
+    "iterations": 30000,
+    "seed": 42,
+    "resume": false,
+    "actor_dim": 63,
+    "critic_dim": 568,
+    "state": "RUNNING",
+    "started_utc": "2026-11-18T14:25:34Z",
+    "source_task": "v11_stair_review_resume4000_20261118_115124",
+    "source_root": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921/source/rl_training",
+    "source_patch": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/stair_review_reapply_20261118_221326",
+    "smoke_status": "PASS",
+    "tensorboard": {
+      "url": "http://127.0.0.1:16006/#scalars",
+      "server": "127.0.0.1:6006",
+      "run_name": "high_platform_fresh_v11_platform_fresh_reapply_20261118_222356",
+      "logdir_alias": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/tensorboard_view/high_platform_fresh_v11_platform_fresh_reapply_20261118_222356",
+      "refresh_seconds": 10
+    },
+    "run_dir": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/fresh_from_zero_reapply_20261118_222356/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-18_14-25-40_v11_platform_fresh_reapply_20261118_222356",
+    "first_checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/fresh_from_zero_reapply_20261118_222356/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-18_14-25-40_v11_platform_fresh_reapply_20261118_222356/model_0.pt",
+    "verified_at_utc": "2026-11-18T14:29:07Z",
+    "removed_previous_tensorboard_run": {
+      "run_name": "high_platform_fresh_v11_platform_fresh_20261118_190410",
+      "tensorboard_alias_removed": true,
+      "event_files_removed": 1,
+      "model_checkpoints_removed": 12,
+      "run_metadata_preserved": true,
+      "log_directory": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_8192_20261118_190410/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-18_11-05-34_v11_platform_fresh"
+    }
+  },
+  "checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/fresh_from_zero_reapply_20261118_222356/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-18_14-25-40_v11_platform_fresh_reapply_20261118_222356/model_8000.pt",
+  "run_name": "stair_platform_resume8000_20261119_153921",
+  "task": "M20-HighPlatform-V11-Foundation-v0",
+  "num_envs": 8192,
+  "resume": true,
+  "resume_iteration": 8000,
+  "target_iteration": 30000,
+  "remaining_iterations": 22000,
+  "state": "RUNNING",
+  "started_local": "2026-11-19T15:39:21.412774+08:00",
+  "manifest": [
+    {
+      "path": "source/rl_training/rl_training/v11_high_platform.py",
+      "sha256": "bd50c72147d90f0958e54952211c8870e7acf707e39b983695fbc3808dc12582",
+      "before_sha256": "b85cab41ee290ecd009e893c113978bcb5111fe571e61b75c0147a644c8eaeaa"
+    },
+    {
+      "path": "source/rl_training/rl_training/v11_high_platform_core.py",
+      "sha256": "0955f908f0abe13a744423e1bdd153d7b84624f80fca26e8e2ce2962ae11c94b",
+      "before_sha256": "09053f913baca84b52844ab2d17e97a1459a0a7d57fb51b80c05238ba49bcac3"
+    },
+    {
+      "path": "source/rl_training/rl_training/v11_high_platform_cfg.py",
+      "sha256": "3c954d53bf5d047690bf28f569763518cd7780f41fdd7994a588f9de7d930127",
+      "before_sha256": "0f3d2d52f812802e125a9c97d39acdcccfcea9c5215ca39ceed2e4c28d5e4aee"
+    },
+    {
+      "path": "source/rl_training/rl_training/v11_platform_transition.py",
+      "sha256": "48de4937f5e37ccf9cbaae38e0a9955ab7fde0ded5096d1360aef2d3890960a1",
+      "before_sha256": "8a0111ffe03baed7a8c90cdc30f83d78f655112c4dcdd1756a59521845913884"
+    },
+    {
+      "path": "source/rl_training/rl_training/v11_platform_training_env.py",
+      "sha256": "febd4144edb183ce09a5b1ec0da25a584757fcf099b3afc3279b628ae9641597",
+      "before_sha256": "febd4144edb183ce09a5b1ec0da25a584757fcf099b3afc3279b628ae9641597"
+    },
+    {
+      "path": "source/rl_training/rl_training/v11_stair_episode_metrics.py",
+      "sha256": "50abba2304c13047c0080b4a8257da31ce8a951585b244f53bea0019934fa8d6",
+      "before_sha256": "bbee796b3fc794e171a4cecfeff21f598a6887fd8c74b733a428e6c1db4bbb46"
+    },
+    {
+      "path": "source/rl_training/rl_training/v11_edge_geometry.py",
+      "sha256": "bd71948016c81aff315298ddff23b96a5f0ddaf9f11bb35333ee94a5810f0e00",
+      "before_sha256": "bd71948016c81aff315298ddff23b96a5f0ddaf9f11bb35333ee94a5810f0e00"
+    },
+    {
+      "path": "source/rl_training/rl_training/v11_stair_entry.py",
+      "sha256": "b26fc688add41bea867e4398bcdbb51d9a8dbf90ec79fffeee27f3d101d36369",
+      "before_sha256": null
+    },
+    {
+      "path": "source/rl_training/rl_training/v11_terrain_tracker.py",
+      "sha256": "9b6f62aba0776b5b57898858b29eb4801d4b36cb9bebb5f5e9c576188e14b7b8",
+      "before_sha256": null
+    },
+    {
+      "path": "source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/mdp/v11_continuous.py",
+      "sha256": "4b4588d5936049ad7490c0c72deb1f94f65b53ccd7fba0b5e25a33d75527e148",
+      "before_sha256": "c6c0062a34e4b9951548f5ff112b41059cd9955ca69ff1d68fe685efc243559c"
+    },
+    {
+      "path": "source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/mdp/perceptive_spatial.py",
+      "sha256": "38ba267ec5d1f414d25ffea7df8c0b70cf53a70030cb17117574cfe1e5e32b50",
+      "before_sha256": "38ba267ec5d1f414d25ffea7df8c0b70cf53a70030cb17117574cfe1e5e32b50"
+    },
+    {
+      "path": "source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/config/wheeled/deeprobotics_m20/v11_continuous_env_cfg.py",
+      "sha256": "9fa4398b1550a41b930fc2d9f6e4b0ca27fc9bcad214dcf761798bb575430e7f",
+      "before_sha256": "e41846c694933f0f6882bb0ec4e463a54e8935ad87c87d0ba979d3e8e5b70c99"
+    },
+    {
+      "path": "source/rl_training/rl_training/tasks/manager_based/locomotion/velocity/config/wheeled/deeprobotics_m20/v11_platform_foundation_env_cfg.py",
+      "sha256": "a8f2cee43897701e7284410084f917d18ce147d47b60b769d442ed763aa5f46e",
+      "before_sha256": "7b9be0e01d50193ce450da8d481f72806ad34c1e3bc8c14587a00c891f9812e6"
+    },
+    {
+      "path": "scripts/tools/smoke_v11_platform_foundation.py",
+      "sha256": "6d6b5bec03276f7ebb2190e3911c0afe4c9076401a2cbf8ad3462fff8334096e",
+      "before_sha256": "9afaef5649ed9659a069799da386f24ac929b556ee8b5ac46a91de202410bc7b"
+    },
+    {
+      "path": "scripts/tools/test_v11_terrain_tracker.py",
+      "sha256": "13b49340da3cc9d6cb38305a860874c9d417b09bae8560fcc36d4ded4bb5e587",
+      "before_sha256": null
+    },
+    {
+      "path": "scripts/tools/test_v11_stair_entry.py",
+      "sha256": "aac5a601ebecf0e4ba0741896560f7006714962458487f89702e903d4ced0235",
+      "before_sha256": null
+    },
+    {
+      "path": "scripts/tools/test_v11_single_high_platform.py",
+      "sha256": "17af28df8643df12c01652d393350ab5e29627799b78945ac39ea04d2c7ba9e9",
+      "before_sha256": "5b8452cbb8a12853c2000d73693ba07726d6826bc98d527de75a90533ce9716a"
+    },
+    {
+      "path": "scripts/tools/test_v11_platform_style.py",
+      "sha256": "b4d5f9b3b2453181b5d4a6da8b3b65e168a7c242a7da0a0e4f652bc5bcf18556",
+      "before_sha256": null
+    },
+    {
+      "path": "scripts/tools/test_v11_stair_target_integration.py",
+      "sha256": "826b6051bf64231d04eaec24c6835b32ec223439b29a02f04a545a464b240bb2",
+      "before_sha256": null
+    },
+    {
+      "path": "scripts/tools/test_v11_platform_transition.py",
+      "sha256": "5188825b40744b9a847cc59519f6d370249907dd0b394e09bd80d73c59525c51",
+      "before_sha256": "5188825b40744b9a847cc59519f6d370249907dd0b394e09bd80d73c59525c51"
+    },
+    {
+      "path": "scripts/tools/test_terrain_episode_metrics.py",
+      "sha256": "f91a4c37c34ee002874bf872097f36cbc5094110638bc47787572d2e7742cead",
+      "before_sha256": "7c98dbc5eaf3e2a3d4807a72c2ef2d8f1fe2bd5d80ecdc806bf828bc66fcd6e2"
+    }
+  ],
+  "run_dir": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_platform_resume8000_20261119_153921/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-19_07-44-22_stair_platform_resume8000_20261119_153921",
+  "container": "zxmulu-m20-python-20261119-074353-374942",
+  "latest_verified_iteration": 8011,
+  "deleted_count": 58,
+  "kept": [
+    {
+      "name": "model_10000.pt",
+      "bytes": 7946434
+    },
+    {
+      "name": "model_12000.pt",
+      "bytes": 7946434
+    },
+    {
+      "name": "model_2000.pt",
+      "bytes": 7946037
+    },
+    {
+      "name": "model_6000.pt",
+      "bytes": 7946357
+    },
+    {
+      "name": "model_8000.pt",
+      "bytes": 7946357
+    },
+    {
+      "name": "model_0.pt",
+      "bytes": 7944846
+    },
+    {
+      "name": "model_4000.pt",
+      "bytes": 7946037
+    }
+  ],
+  "tensorboard_alias": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/tensorboard_view/stair_platform_resume8000_20261119_153921",
+  "source8000_sha256": "720a33dea1e8d36c51ad39c08b5dcfa2cedfd66ca954eb53c69e23334826ed00",
+  "tensorboard": {
+    "url": "http://127.0.0.1:16006/#scalars",
+    "run_name": "stair_platform_resume8000_20261119_153921",
+    "logdir_alias": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/v11_platform_global4_20261116_203411/tensorboard_view/stair_platform_resume8000_20261119_153921"
+  },
+  "iterations": 30000,
+  "seed": 42,
+  "actor_dim": 63,
+  "critic_dim": 568,
+  "verified_local": "2026-11-19T15:46:05.309924+08:00",
+  "source_root": "/mnt/afs2/zxmulu/isaac/onepolicy_releases/m20_v11_6d_20260921/source/rl_training",
+  "tensorboard_http_verified": true,
+  "first_checkpoint": "/mnt/afs2/zxmulu/isaac/onepolicy_jobs/stair_platform_resume8000_20261119_153921/logs/rsl_rl/M20-V11-Platform-Foundation/2026-11-19_07-44-22_stair_platform_resume8000_20261119_153921/model_8000.pt"
+}
